@@ -1,0 +1,104 @@
+/*
+ * @Author: liuyue
+ * @Date:  2022-03-30 15:00:50
+ * @LastEditors: linqibin
+ * @LastEditTime: 2025-05-15 17:31:13
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+html[theme='light'] {
+  .record-list {
+    --color-item-bg: #f3f4f7;
+  }
+}
+
+html[theme='dark'] {
+  .record-list {
+    --color-item-bg: transparent;
+  }
+}
+
+.record-container {
+  display: flex;
+  flex-direction: column;
+  // height: 220px;
+  height: calc(100% - 42px - 4.167vw - 1.042vw);
+  margin-top: 20px;
+  padding-right: 12px;
+  padding-left: 12px;
+  overflow: hidden;
+}
+.record-list {
+  animation: roll 10s linear infinite;
+  will-change: transform;
+  .item {
+    display: flex;
+    align-items: center;
+    padding: 0 9px;
+    overflow: hidden;
+    // color: var(--color-label);
+    font-weight: 400;
+    font-size: 14px;
+    font-family: PingFangSC-Regular, PingFang SC;
+    line-height: 46px;
+    white-space: nowrap;
+    // background: var(--color-item-bg);
+    border-bottom: 1px solid rgba(151, 151, 151, 0.14);
+    cursor: pointer;
+    div {
+      // display: inline-block;
+      margin-right: 6px;
+      &:nth-of-type(3) {
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        word-break: break-all;
+      }
+      &.icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 22px;
+        // width: 57px;
+        padding: 0 10px;
+        color: #f46143;
+        font-size: 12px;
+        font-family: PingFangSC-Regular, PingFang SC;
+        border: 1px solid #f46143;
+        border-radius: 13px;
+      }
+    }
+  }
+  &:hover {
+    animation-play-state: paused;
+  }
+}
+@keyframes roll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(0, -50%, 0);
+  }
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  width: calc(100% - 60px);
+  line-height: 46px;
+}
+.time {
+  width: 60px;
+  color: rgba(59, 57, 57, 0.4);
+  font-size: 12px;
+}
+
+html[theme='dark'] {
+  .time {
+    color: rgba(250, 250, 250, 0.4);
+  }
+}

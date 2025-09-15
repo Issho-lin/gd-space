@@ -1,0 +1,45 @@
+.bottom {
+  display: flex;
+  width: 100%;
+  height: calc(100vh - 450px);
+  min-height: 384.5px;
+  .b-left {
+    position: relative;
+    width: calc(40% - 25px);
+    height: 100%;
+    margin-right: 25px;
+    padding: 20px 0px;
+
+    .baseInfo {
+      position: relative;
+      margin-top: 12px;
+    }
+  }
+  .b-right {
+    position: relative;
+    width: 60%;
+    height: 100%;
+    padding: 20px 0;
+  }
+
+  .b-left,
+  .b-right {
+    .charts {
+      width: 100%;
+      height: calc(100% - 20px);
+      margin-top: 16px;
+      border: 1px solid #f2f2f2;
+    }
+  }
+}
+
+html[theme='dark'] {
+  .bottom {
+    .b-left,
+    .b-right {
+      .charts {
+        border: 1px solid #2a67b4;
+      }
+    }
+  }
+}

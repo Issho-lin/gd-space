@@ -1,0 +1,108 @@
+html[theme='light'] {
+  --color-logo-split: rgba(215, 215, 215, 0.85);
+  --bg-color: #fefeff;
+}
+html[theme='dark'] {
+  --color-logo-split: rgba(215, 215, 215, 0.28);
+  --bg-color: #0f2349;
+}
+
+.header {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 54px;
+  padding: 0 10px;
+  background: var(--bg-color) !important;
+  box-shadow: 2px 1px 4px 0px rgba(0, 0, 0, 0.05);
+
+  .header-left {
+    display: flex;
+    align-items: center;
+    float: left;
+    height: 100%;
+    color: var(--color-h3);
+
+    :global {
+      .icon-collapse {
+        font-size: 16px;
+        line-height: 54px;
+        cursor: pointer;
+      }
+    }
+
+    .name {
+      display: flex;
+      align-items: center;
+      min-width: 120px;
+      margin-left: 16px;
+      overflow: hidden;
+      font-weight: 600;
+      font-size: 16px;
+      white-space: nowrap;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      height: 48px;
+      margin-left: 10px;
+      &::after {
+        display: inline-block;
+        width: 1px;
+        height: 25px;
+        margin-left: 10px;
+        background: rgba(215, 215, 215, 0.85);
+        content: '';
+      }
+    }
+
+    .logo {
+      height: 27px;
+      image-rendering: -moz-crisp-edges;
+      image-rendering: -o-crisp-edges;
+      image-rendering: -webkit-optimize-contrast;
+      image-rendering: crisp-edges;
+      -ms-interpolation-mode: nearest-neighbor;
+    }
+  }
+
+  @media screen and (max-width: 1439px) {
+    .header-left {
+      .name {
+        // max-width: 140px;
+        line-height: 54px;
+      }
+    }
+  }
+
+  .header-right {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 16px;
+    color: var(--color-h3);
+    font-weight: 400;
+
+    font-size: 14px;
+    font-family: PingFangSC-Regular, PingFang SC;
+    cursor: pointer;
+
+    .username {
+      display: flex;
+      align-items: center;
+
+      .text {
+        margin-left: 8px;
+      }
+    }
+
+    :global {
+      .icon-dropdown {
+        margin-left: 8px;
+      }
+    }
+  }
+}

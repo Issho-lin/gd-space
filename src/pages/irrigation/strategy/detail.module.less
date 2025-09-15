@@ -1,0 +1,121 @@
+/*
+ * @Author: linqibin
+ * @Date: 2023-01-16 14:16:51
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-03-01 16:55:23
+ * @Description: 
+ * 
+ * Copyright (c) 2023 by 智慧空间研究院/金地空间科技, All Rights Reserved. 
+ */
+.content-box {
+  margin-bottom: 14px;
+  padding: 0 14px 16px;
+  border: 1px solid rgba(217, 217, 217, 0.6);
+  border-radius: 4px;
+  .h3 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 42px;
+    padding-right: 35px;
+    padding-left: 35px;
+    border-bottom: 1px solid rgba(rgba(151, 151, 151, 0.2));
+    .name {
+      flex: 1;
+      //   display: flex;
+      //   align-items: center;
+      //   justify-content: center;
+      color: var(--color-h3);
+      font-weight: 550;
+      font-size: 14px;
+      font-family: PingFangSC-Medium, PingFang SC;
+    }
+    .date {
+      //   flex: 3;
+      color: var(--color-label);
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      //   display: flex;
+      //   align-items: center;
+      //   padding-left: 80px;
+    }
+  }
+  .item {
+    .head,
+    .body {
+      display: flex;
+      align-items: center;
+      height: 52px;
+      padding-right: 35px;
+      // justify-content: space-between;
+      padding-left: 35px;
+      > span {
+        display: flex;
+        flex: 1;
+        align-items: center;
+        // text-align: center;
+        justify-content: center;
+        height: 100%;
+        color: var(--color-label);
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC-Regular, PingFang SC;
+        &:nth-of-type(2) {
+          flex: 2;
+        }
+      }
+    }
+    .body {
+      background: #f8fafd;
+      border-radius: 4px;
+      > span {
+        color: var(--color-theme-font);
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC-Regular, PingFang SC;
+        &.status {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          > i {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 72px;
+            height: 26px;
+            color: #c5c5c5;
+            font-weight: 400;
+            font-size: 14px;
+            font-family: PingFangSC-Regular, PingFang SC;
+            background: #f4f4f4;
+            border: 1px solid #c5c5c5;
+            border-radius: 13px;
+            &.open {
+              color: #74e0a3;
+              background: #f0fff7;
+              border-color: #74e0a3;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+html[theme='dark'] {
+  .content-box {
+    .item {
+      .body {
+        background: var(--color-drawer-card);
+        > span {
+          &.status {
+            > i {
+              background: transparent;
+            }
+          }
+        }
+      }
+    }
+  }
+}

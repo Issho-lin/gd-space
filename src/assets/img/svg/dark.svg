@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="165px" height="91px" viewBox="0 0 165 91" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>编组 4</title>
+    <g id="主页面" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="机房动环-切换风格" transform="translate(-1032.000000, -506.000000)">
+            <g id="编组-5" transform="translate(779.417824, 422.000000)">
+                <g id="编组-4" transform="translate(253.000000, 84.500000)">
+                    <rect id="矩形" fill="#093276" opacity="0.753231957" x="0" y="0" width="164" height="90"></rect>
+                    <rect id="矩形" fill="#093276" opacity="0.486467634" x="0" y="0" width="24.5" height="90"></rect>
+                    <rect id="矩形" fill="#093276" opacity="0.921084449" x="24.5" y="0" width="139.5" height="16"></rect>
+                    <rect id="矩形备份" fill="#FFFFFF" opacity="0.212379092" x="32.5" y="22" width="36.7287449" height="16" rx="2"></rect>
+                    <rect id="矩形备份-4" fill="#FFFFFF" opacity="0.212379092" x="32.5" y="42.5" width="79.5" height="40" rx="2"></rect>
+                    <rect id="矩形备份-5" fill="#FFFFFF" opacity="0.212379092" x="118.271255" y="42.5" width="36.7" height="40" rx="2"></rect>
+                    <rect id="矩形备份-2" fill="#FFFFFF" opacity="0.212379092" x="75.3856275" y="22" width="36.7287449" height="16" rx="2"></rect>
+                    <rect id="矩形备份-3" fill="#FFFFFF" opacity="0.212379092" x="118.271255" y="22" width="36.7287449" height="16" rx="2"></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,41 @@
+:global {
+  .task-overlay {
+    z-index: 800;
+    transition: none;
+    .ant-dropdown-menu-item {
+      padding: 10px 16px;
+      &:nth-of-type(1) {
+        position: relative;
+        &::before {
+          position: absolute;
+          bottom: 0px;
+          left: 16px;
+          display: block;
+          width: 113px;
+          height: 1px;
+          background-color: #dedede;
+          content: '';
+        }
+      }
+    }
+    .ant-dropdown-menu {
+      padding: 4px 0;
+      border-radius: 4px;
+    }
+    .ant-dropdown-menu-item,
+    .ant-dropdown-menu-submenu-title {
+      transition: none;
+    }
+  }
+}
+
+// .security-task {
+//   :global {
+//     .ant-switch-checked {
+//       // background-color: #f46143;
+//     }
+//     .ant-switch-checked:focus {
+//       box-shadow: 0 0 0 2px rgba(244, 97, 67, 0.2);
+//     }
+//   }
+// }

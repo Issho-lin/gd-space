@@ -1,0 +1,22 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-03-25 11:28:15
+ * @LastEditors: linqibin
+ * @LastEditTime: 2022-07-12 17:18:25
+ * @Description: 全局变量
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+:root {
+    --dark-tab-selected-color: #9AD0F3;
+    --dark-bread-normal-color: #BFC1CB;
+    --dark-bread-bold-color: #EFEFEF;
+    --dark-normal-font-color: #FFFFFF;
+    --dark-border-divider-color: #43637E;
+    --dark-page-main-bgc: #232738;
+    --dark-overview-border: 1px solid #5089B5;
+    --dark-overview-box-shadow: 1px solid inset 0px 1px 8px 0px rgba(42,129,170,0.4300);
+    --dark-tree-selected-color: #45B5FF;
+    --dark-tree-selected-bgc: #36435a;
+    --dark-body-bgc: #101119;
+}

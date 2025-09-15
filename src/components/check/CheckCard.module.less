@@ -1,0 +1,115 @@
+// .check-card {
+//   position: relative;
+//   display: flex;
+//   align-items: center;
+//   justify-content: center;
+//   width: fit-content;
+//   //   min-width: 62px;
+//   min-height: 32px;
+//   padding: 0 12px;
+//   overflow: hidden;
+//   color: #6b9df1;
+//   font-weight: 400;
+
+//   font-size: 12px;
+//   font-family: PingFangSC-Regular, PingFang SC;
+
+//   white-space: nowrap;
+
+//   background: #f8fafe;
+//   border: 1px solid #6b9df1;
+//   border-radius: 6px;
+
+//   cursor: pointer;
+// }
+
+// .active {
+//   color: #f8fafe;
+//   background: #6b9df1;
+//   &::after {
+//     position: absolute;
+//     right: -16px;
+//     bottom: -2px;
+//     z-index: 1;
+//     display: block;
+//     width: 36px;
+//     height: 14px;
+//     background: #f8fafe;
+//     transform: rotate(135deg);
+//     content: '';
+//   }
+
+//   .icon {
+//     position: absolute;
+//     right: -1px;
+//     bottom: -5px;
+//     z-index: 2;
+//     color: #6b9df1;
+//     transform: scale(0.7);
+//   }
+// }
+html[theme='light'] {
+  .check-card {
+    --color-item-bg: #f3f8ff;
+    --color-item-border: #f3f8ff;
+    --color-item-text: #6b9df1;
+  }
+}
+
+html[theme='dark'] {
+  .check-card {
+    --color-item-bg: transparent;
+    --color-item-border: #6b9df1;
+    --color-item-text: #6b9df1;
+  }
+}
+
+.check-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  min-height: 32px;
+  margin-bottom: 7px;
+  padding: 0 12px;
+  overflow: hidden;
+  color: var(--color-item-text);
+  font-weight: 400;
+
+  font-size: 12px;
+  font-family: PingFangSC-Regular, PingFang SC;
+
+  white-space: nowrap;
+  background: var(--color-item-bg);
+  border: 1px solid var(--color-item-border);
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  &.active {
+    color: #6b9df1;
+    border: 1px solid #6b9df1;
+
+    &::after {
+      position: absolute;
+      right: -16px;
+      bottom: -2px;
+      z-index: 1;
+      display: block;
+      width: 36px;
+      height: 14px;
+      background: #6b9df1;
+      transform: rotate(135deg);
+      content: '';
+    }
+
+    .icon {
+      position: absolute;
+      right: -1px;
+      bottom: -5px;
+      z-index: 2;
+      transform: scale(0.7);
+    }
+  }
+}

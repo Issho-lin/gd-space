@@ -1,0 +1,32 @@
+@import url('~@/style/mixins.less');
+
+.top {
+  padding-right: 16px;
+  padding-left: 16px;
+  background-color: var(--color-main-bg);
+  border-radius: 12px;
+}
+.content {
+  display: flex;
+  height: calc(100% - 90px);
+  margin-top: 10px;
+  .left {
+    width: 260px;
+    height: 100%;
+    margin-right: 10px;
+    padding: 30px 15px 20px 20px;
+    background-color: var(--color-main-bg);
+    // border-radius: 0px 12px 12px 0px;
+    border-radius: 12px;
+    box-shadow: 4px 4px 7px -1px rgba(0, 0, 0, 0.06);
+    .hideScrollBar();
+  }
+  .right {
+    position: relative;
+    flex: 1;
+    height: 100%;
+    overflow: hidden;
+    background-color: #fff;
+    border-radius: 12px;
+  }
+}

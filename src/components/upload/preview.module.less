@@ -1,0 +1,94 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-02-23 11:46:40
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-02-29 09:57:24
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+ html[theme=light] {
+  .selector {
+    --color-bg: #f2f7fb;
+  }
+}
+html[theme=dark] {
+  .selector {
+    --color-bg: #8ba6ce;
+  }
+}
+
+.uploader {
+  position: relative;
+  // width: 106px;
+  // height: 106px;
+}
+.selector {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background-color: var(--color-bg);
+  border: 1px dashed #dae9f6;
+  border-radius: 8px;
+  .preview-img {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .mask {
+      position: absolute;
+      top: 0;
+      left: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.4);
+      opacity: 0;
+      transition: opacity 300ms;
+      :global {
+        .icon-close {
+          position: absolute;
+          top: -9px;
+          right: -18px;
+          width: 18px;
+          height: 18px;
+          color: #fff;
+          font-size: 12px !important;
+          text-align: center;
+          background-color: #5c5c5c;
+          border-radius: 100%;
+        }
+      }
+      &.show-mask {
+        opacity: 1;
+      }
+      i {
+        cursor: pointer;
+        &:first-of-type {
+          margin-right: 10px;
+        }
+      }
+    }
+  }
+  :global {
+    .icon-add {
+      font-size: 20px !important;
+    }
+  }
+  .icon {
+    position: absolute;
+    right: 6px;
+    bottom: 6px;
+    pointer-events: none;
+  }
+}

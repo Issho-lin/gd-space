@@ -1,0 +1,116 @@
+@import url('~@/style/mixins.less');
+
+.tool {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 26px 14px;
+  background-color: var(--color-main-bg);
+  border-bottom: 1px solid var(--color-box-border);
+}
+
+.content {
+  width: 100%;
+  margin: auto;
+  // border: 1px solid #f2f7fb;
+  :global {
+    .ant-descriptions-view,
+    .ant-descriptions-item-label,
+    .ant-descriptions-item-content {
+      border-color: #f2f7fb;
+    }
+    .ant-descriptions-item-label {
+      border-bottom: 1px solid #fff;
+    }
+    .ant-descriptions-item-content {
+      border-bottom: 1px solid #f2f7fb;
+    }
+
+    .ant-descriptions-bordered .ant-descriptions-row {
+      border-bottom: 0;
+    }
+    .ant-descriptions-row:last-of-type {
+      .ant-descriptions-item-label,
+      .ant-descriptions-item-content {
+        border-bottom: 0;
+      }
+    }
+  }
+
+  :global {
+    .ant-table-body {
+      .customScrollBar(6px, #c3cbda, #F6F7FB);
+    }
+    .ant-table-cell-scrollbar {
+      width: 6px !important;
+    }
+  }
+  .MaterielStatic {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 30px;
+    margin-bottom: 20px;
+    padding: 6px 0;
+    background: var(--color-primary-bg);
+    border-left: 2px solid var(--color-primary);
+
+    .item {
+      display: flex;
+      justify-content: flex-start;
+      margin-left: 14px;
+      p {
+        margin-right: 12px;
+      }
+    }
+  }
+}
+
+.main {
+  border-top: 0 !important;
+}
+
+.help2 {
+  position: relative;
+  top: 4px;
+  left: -160px;
+}
+
+.record {
+  display: flex;
+  align-items: center;
+  max-width: 1280px;
+  margin: 10px auto 40px;
+  padding: 20px;
+  border: 1px solid #f2f7fb;
+  .customScrollXBar();
+  .action {
+    height: 22px;
+  }
+  .right-icon {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    margin: 10px;
+    color: rgb(229, 229, 229);
+    background: rgb(250, 250, 250);
+    border: 1px solid #e9e9e9;
+    border-radius: 100%;
+    :global {
+      .icon-next {
+        height: 16px;
+        line-height: 16px;
+      }
+    }
+  }
+}
+
+.action {
+  margin-top: 10px;
+  > a {
+    color: #ea5432;
+  }
+}

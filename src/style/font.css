@@ -1,0 +1,30 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-03-25 10:26:07
+ * @LastEditors: linqibin
+ * @LastEditTime: 2022-06-24 10:22:50
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+ 
+/* led字体 */
+@font-face {
+  font-family: 'Led Regular';
+  src: url('../assets/font/led.woff');
+}
+/* 苹方-简 常规 */
+/* @font-face {
+  font-family: 'PingFangSC-Regular';
+  src: url('../assets/font/PingFangSC-Regular.ttf');
+} */
+/* 苹方-简 细 */
+/* @font-face {
+  font-family: 'PingFangSC-Light';
+  src: url('../assets/font/PingFangSC-Light.ttf');
+} */
+/* 苹方-简 中粗 */
+/* @font-face {
+  font-family: 'PingFangSC-Semibold';
+  src: url('../assets/font/PingFangSC-Semibold.ttf');
+} */

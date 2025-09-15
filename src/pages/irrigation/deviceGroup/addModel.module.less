@@ -1,0 +1,201 @@
+@import url('~@/style/mixins.less');
+
+html[theme='light'] {
+  .add-form {
+    --color-transfer-bg: #ffffff;
+    --color-top-bg: #f2f7fb;
+  }
+}
+html[theme='dark'] {
+  .add-form {
+    --color-transfer-bg: #010d44;
+    --color-top-bg: #1a3790;
+  }
+}
+
+.add-form {
+  .transfer {
+    // width: 490px;
+    height: 429px;
+    background: var(--color-transfer-bg);
+    border: 1px solid var(--color-hr-border);
+    border-radius: 4px;
+
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      height: 46px;
+      padding: 0 20px;
+      color: #2f73e6;
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      background: var(--color-top-bg);
+      border-radius: 4px 4px 0px 0px;
+
+      .disabled {
+        color: #ccc;
+        cursor: not-allowed;
+      }
+
+      div {
+        cursor: pointer;
+      }
+    }
+
+    .data {
+      position: relative;
+      display: flex;
+      width: 100%;
+
+      :global {
+        .ant-checkbox-wrapper {
+          display: flex;
+          margin-bottom: 12px;
+        }
+      }
+
+      .title {
+        margin-bottom: 8px;
+        color: var(--color-h3);
+        font-weight: 600;
+        font-size: 14px;
+        font-family: PingFangSC-Medium, PingFang SC;
+      }
+
+      .source {
+        position: relative;
+        width: 50%;
+        height: 370px;
+        padding: 28px 0 0 43px;
+        border-right: 1px solid var(--color-hr-border);
+      }
+
+      .target {
+        position: relative;
+        width: 50%;
+        height: 370px;
+        padding: 28px 0 0 66px;
+      }
+
+      .noData {
+        position: absolute;
+        top: 46%;
+        left: 50%;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 304px;
+        transform: translate(-50%, -50%);
+        pointer-events: none;
+
+        img {
+          width: 120px;
+        }
+
+        .text {
+          color: #a3acc0;
+          font-size: 14px;
+        }
+      }
+
+      .operation {
+        position: absolute;
+        top: 40%;
+        left: 46%;
+
+        :global {
+          .ant-btn {
+            width: 34px !important;
+            min-width: 34px;
+            height: 34px !important;
+            margin-bottom: 18px;
+            color: #ea5532;
+            line-height: 34px;
+            background: #fef1ef;
+            border: 1px solid #ea5532;
+            border-radius: 100% !important;
+
+            span {
+              font-size: 18px;
+            }
+          }
+
+          .ant-btn[disabled],
+          .ant-btn[disabled]:hover,
+          .ant-btn[disabled]:focus,
+          .ant-btn[disabled]:active {
+            color: #d9d9d9;
+            text-shadow: none;
+            background: #ffffff;
+            border: 1px solid #d9d9d9;
+            box-shadow: none;
+          }
+        }
+      }
+    }
+
+    :global {
+      .ant-checkbox-group {
+        max-height: 260px;
+        overflow-y: auto;
+        .customScrollBar();
+      }
+    }
+  }
+}
+
+html[theme='dark'] {
+  .add-form {
+    .transfer {
+      .data {
+        .operation {
+          position: absolute;
+          top: 40%;
+          left: 45%;
+
+          :global {
+            .ant-btn {
+              width: 34px !important;
+              min-width: 34px;
+              height: 34px !important;
+              margin-bottom: 7px;
+              color: #ffffff;
+              line-height: 34px;
+              background: var(--color-primary);
+              border: 1px solid var(--color-primary);
+              border-radius: 100% !important;
+
+              span {
+                font-size: 18px;
+              }
+            }
+
+            .ant-btn[disabled],
+            .ant-btn[disabled]:hover,
+            .ant-btn[disabled]:focus,
+            .ant-btn[disabled]:active {
+              color: #d9d9d9;
+              text-shadow: none;
+              background: rgb(1, 13, 68);
+              border: 1px solid #d9d9d9;
+              box-shadow: none;
+            }
+          }
+        }
+      }
+
+      :global {
+        .ant-checkbox-group {
+          max-height: 260px;
+          overflow-y: auto;
+          .customScrollBar();
+        }
+      }
+    }
+  }
+}

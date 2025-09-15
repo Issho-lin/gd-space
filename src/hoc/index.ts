@@ -1,0 +1,6 @@
+export { default as withAMap } from './withAMap'
+export { default as withFullScreen } from './withFullScreen'
+export { default as withUpdatePass } from './withUpdatePass'
+export { default as withImport } from './withImport'
+export { default as withCamera } from './withCamera'
+export { default as withLinkAuth } from './withLinkAuth'

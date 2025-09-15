@@ -1,0 +1,45 @@
+html[theme='light'] {
+  .descriptions {
+    --color-border: #f2f7fb;
+    --color-label-bg: #f2f7fb;
+    --color-label-border: #fff;
+  }
+}
+
+html[theme='dark'] {
+  .descriptions {
+    --color-border: var(--color-box-border);
+    --color-label-bg: #1a3790;
+    --color-label-border: rgba(242, 242, 242, 0.1);
+  }
+}
+
+.descriptions {
+  border: 1px solid var(--color-border);
+  border-bottom: 0;
+  :global {
+    .ant-col {
+      display: flex;
+    }
+  }
+  .label,
+  .value {
+    padding: 12px 24px;
+  }
+  .label {
+    display: flex;
+    align-items: center;
+    width: 160px;
+    min-width: 160px;
+    white-space: nowrap;
+    background-color: var(--color-label-bg);
+    border-bottom: 1px solid var(--color-label-border);
+  }
+  .value {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    word-break: break-all;
+    border-bottom: 1px solid var(--color-border);
+  }
+}

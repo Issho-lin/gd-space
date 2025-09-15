@@ -1,0 +1,108 @@
+@import url('~@/style/mixins.less');
+
+html[theme=light] {
+  .content {
+    --color-bg: #ffffff;
+    --color-left-bg: #f2f7fb;
+  }
+}
+
+html[theme=dark] {
+  .content {
+    --color-bg: transparent;
+    --color-left-bg: var(--color-drawer-card);
+  }
+}
+
+.content {
+  display: flex;
+  min-height: 362px;
+  padding: 16px 20px;
+  background: var(--color-bg);
+  border: 1px solid var(--color-box-border);
+  border-radius: 4px;
+  .left {
+    width: 220px;
+    height: 430px;
+    margin-right: 10px;
+
+    // border: 1px solid #d9d9d9;
+    border-radius: 4px;
+
+    .title {
+      width: 56px;
+      height: 20px;
+      margin-bottom: 12px;
+      color: var(--color-h3);
+      font-weight: 500;
+      font-size: 14px;
+      font-family: PingFangSC, PingFang SC;
+      line-height: 20px;
+    }
+    .scrollview {
+      height: calc(100% - 42px);
+      padding-top: 20px;
+      padding-bottom: 20px;
+      background-color: var(--color-left-bg);
+      .customScrollBar(5px);
+    }
+  }
+  .play_type {
+    // margin-bottom: 20px;
+    label {
+      height: 20px;
+      color: var(--color-label);
+      font-weight: 500;
+      font-size: 14px;
+      font-family: PingFangSC, PingFang SC;
+      line-height: 20px;
+      .required {
+        color: red;
+      }
+    }
+  }
+  .right {
+    flex: 1;
+    .search {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      // .title {
+      //   font-weight: 550;
+      //   font-size: 14px;
+      // }
+      .input-group {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+      }
+    }
+    .tip {
+      padding-left: 10px;
+      color: #1e1e1e;
+      font-size: 14px;
+      transform: translateY(-45px);
+      pointer-events: none;
+      .num {
+        color: #ea5532;
+        font-weight: 600;
+      }
+    }
+    :global {
+      .ant-table-body {
+        .customScrollBar();
+      }
+    }
+  }
+}
+
+.table_check_box_container {
+  position: relative;
+}
+.check_all_with_table {
+  position: absolute;
+  top: 12px;
+  left: 9px;
+  z-index: 99;
+}

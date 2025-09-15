@@ -1,0 +1,61 @@
+@px: 1920/375px;
+
+.content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  // justify-content: center;
+  padding-top: 40 * @px;
+  background-image: url(~@/assets/img/webview/app.png), url(~@/assets/img/webview/stroke.png);
+  background-repeat: no-repeat;
+  background-position: center 60%, center 74%;
+  background-size: 261 * @px 437 * @px, contain;
+  .info {
+    position: absolute;
+    top: 8%;
+    left: 50%;
+    transform: translate(-50%, 0);
+  }
+  .logo {
+    width: 148 * @px;
+  }
+  // .title {
+  //   margin-bottom: 10 * @px;
+  //   color: #0d0d0d;
+  //   font-weight: 600;
+  //   font-size: 30 * @px;
+  //   line-height: 45 * @px;
+  //   text-align: center;
+  // }
+  // .desc {
+  //   color: #0d0d0d;
+  //   font-size: 14 * @px;
+  //   line-height: 17 * @px;
+  //   text-align: center;
+  // }
+  .tabs {
+    position: absolute;
+    top: 90%;
+    left: 50%;
+    transform: translate(-50%, 0);
+    .item {
+      display: flex;
+      align-items: center;
+      width: 200 * @px;
+      height: 40 * @px;
+      margin-bottom: 16 * @px;
+      padding-left: 40 * @px;
+      color: #000000;
+      font-size: 16 * @px;
+      // text-align: center;
+      border: 1px solid #000000;
+      border-radius: 22 * @px;
+      :global(.anticon) {
+        margin-right: 8 * @px;
+        font-size: 25 * @px;
+      }
+    }
+  }
+}

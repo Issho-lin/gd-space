@@ -1,0 +1,242 @@
+/*
+ * @Author: liuyue
+ * @Date: 2022-04-27 10:56:06
+ * @LastEditors: liuyue
+ * @LastEditTime: 2022-07-12 11:27:02
+ * @Description: 
+ *
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved.
+ */
+@import url('~@/style/mixins.less');
+
+.security-over-view {
+  background: #f2f3f5;
+  .hideScrollBar();
+
+  .content {
+    height: 100%;
+  }
+
+  :global {
+    .baseInfo {
+      padding: 0 24px;
+
+      .today {
+        color: #403e3e;
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC-Regular, PingFang SC;
+
+        .num {
+          margin-left: 7px;
+          font-weight: 600;
+          font-size: 20px;
+          font-family: PingFangSC-Semibold, PingFang SC;
+        }
+      }
+    }
+
+    .subTitle {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      color: #403e3e;
+      font-weight: 600;
+      font-size: 14px;
+      font-family: PingFangSC-Semibold, PingFang SC;
+
+      .level {
+        color: #3c3c3c;
+        font-size: 12px;
+      }
+    }
+  }
+
+  .top {
+    display: flex;
+    width: 100%;
+    height: percentage(400px / 829px);
+    min-height: 400px;
+    margin-bottom: 8px;
+    background: #ffffff;
+    border-radius: 4px;
+
+    .t-left {
+      position: relative;
+      width: 30%;
+      height: 100%;
+      padding: 20px 0;
+    }
+
+    .t-center {
+      position: relative;
+      width: 30%;
+      height: 100%;
+      padding: 20px 0 0px;
+
+      .baseInfo {
+        position: absolute;
+        top: 16px;
+        right: 0px;
+      }
+
+      &::after {
+        position: absolute;
+        top: 22px;
+        left: 0;
+        display: inline-block;
+        width: 1px;
+        height: 346px;
+        background-color: #d9d9d9;
+        content: '';
+      }
+    }
+
+    .t-right {
+      display: flex;
+      flex-direction: column;
+      width: 40%;
+      height: 100%;
+      padding: 20px 0px;
+    }
+  }
+
+  .bottom {
+    display: flex;
+    width: 100%;
+    height: percentage(420px / 829px);
+    min-height: 420px;
+    background: transparent;
+
+    .b-left {
+      position: relative;
+      width: 50%;
+      height: 100%;
+      padding: 20px 0;
+      background: #ffffff;
+      border-radius: 4px;
+
+      :global {
+        .right {
+          display: flex;
+          flex-direction: column;
+        }
+      }
+    }
+
+    .b-right {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      width: 50%;
+      height: 100%;
+      margin-left: 8px;
+      padding: 20px 0;
+      background: #ffffff;
+      border-radius: 4px;
+
+      :global {
+        .baseInfo {
+          position: absolute;
+          top: -33px;
+          right: 0px;
+        }
+
+        .ant-select,
+        .ant-select-focused {
+          margin-left: 0px !important;
+
+          .ant-select-selector {
+            padding: 0;
+            color: #3c3c3c;
+            font-weight: 600;
+            font-size: 16px;
+            font-family: PingFangSC-Semibold, PingFang SC;
+            border: none !important;
+            box-shadow: none !important;
+          }
+
+          .ant-select-arrow {
+            top: 60%;
+            display: block;
+            width: 0;
+            height: 0;
+            border-top: 4px solid #676464;
+            border-right: 3px solid transparent;
+            border-bottom: 4px solid transparent;
+            border-left: 3px solid transparent;
+            transform: none;
+
+            .ant-select-suffix {
+              display: none;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .darker {
+    background: #101119;
+
+    .top,
+    .b-left,
+    .b-right {
+      background-color: var(--dark-page-main-bgc);
+      border: var(--dark-overview-border);
+      border-radius: 6px;
+      box-shadow: var(--dark-overview-box-shadow);
+    }
+
+    .top .t-center::after {
+      background-color: #3c4156;
+    }
+
+    :global {
+      .subTitle {
+        color: #efefef;
+
+        .level {
+          color: #efefef;
+        }
+      }
+
+      .baseInfo {
+        .today {
+          color: #efefef;
+
+          .num {
+            color: #5bb6f0;
+          }
+        }
+      }
+
+      .ant-select .ant-select-selector {
+        color: #efefef !important;
+        background: transparent;
+      }
+
+      .noData {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 304px;
+        transform: translate(-50%, -50%);
+
+        img {
+          width: 120px;
+        }
+
+        .text {
+          color: #a3acc0;
+          font-size: 14px;
+        }
+      }
+    }
+  }
+}

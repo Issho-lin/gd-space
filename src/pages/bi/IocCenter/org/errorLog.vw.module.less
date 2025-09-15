@@ -1,0 +1,126 @@
+@import url('~@/style/mixins.less');
+
+.errorLog {
+  height: 210px;
+  overflow: hidden;
+  background: #1b243b;
+
+  :global {
+    .ant-table .ant-table-thead > tr > th {
+      height: 32px;
+      color: #fff;
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      line-height: 32px;
+      background: #364262 !important;
+      border-bottom: 1px solid rgba(44, 56, 88, 1);
+    }
+
+    .ant-table-cell-scrollbar {
+      background: #364262 !important;
+      border-bottom: 1px solid rgba(44, 56, 88, 1) !important;
+      box-shadow: unset !important;
+    }
+
+    .ant-table-tbody > tr.ant-table-row:hover > td {
+      background: #404351;
+    }
+
+    .ant-table-container table > thead > tr:first-child th:first-child {
+      border-top-left-radius: 0;
+    }
+
+    .ant-table-container table > thead > tr:first-child th:last-child {
+      border-top-right-radius: 0;
+    }
+
+    .ant-table-body {
+      .customScrollBar(6px, rgba(44, 56, 88, 1), #1b243b);
+    }
+
+    .ant-table-tbody > tr > td {
+      height: 32px;
+      color: #ffffff !important;
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      line-height: 32px;
+      background: #1b243b;
+      border-bottom: 1px solid rgba(44, 56, 88, 1) !important;
+    }
+
+    .ant-table {
+      border-color: #313547 !important;
+    }
+
+    .ant-table-tbody > tr {
+      &:hover td {
+        background: rgba(31, 45, 72, 1);
+      }
+    }
+
+    .ant-table-thead
+      > tr
+      > th:not(:last-child):not(.ant-table-selection-column):not(
+        .ant-table-row-expand-icon-cell
+      ):not([colspan])::before {
+      display: none;
+    }
+
+    .ant-empty-normal .ant-empty-image {
+      height: 40px;
+      margin-bottom: 8px;
+    }
+
+    .ant-empty-description {
+      font-size: 14px;
+    }
+
+    .ant-empty-normal {
+      margin: 32px 0;
+
+      @media screen and (max-width: 1280px) {
+        margin: 30px 0;
+      }
+    }
+
+    .ant-table-cell {
+      padding-top: 10px !important;
+      padding-bottom: 10px !important;
+    }
+
+    .ant-empty {
+      margin: 14px 0;
+
+      .ant-empty-image {
+        width: 90px;
+        height: 80px;
+        margin: auto;
+        background: url('~@/assets/img/ioc/empty.png');
+        background-repeat: no-repeat;
+        background-size: contain;
+
+        svg {
+          display: none;
+        }
+      }
+
+      .ant-empty-description {
+        color: #a3acc0 !important;
+        font-size: 14px;
+      }
+    }
+
+    .ant-table-empty {
+      td {
+        border-bottom: none !important;
+      }
+      .ant-table-tbody > tr {
+        &:hover td {
+          background: #1b243b;
+        }
+      }
+    }
+  }
+}

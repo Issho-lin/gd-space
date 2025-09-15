@@ -1,0 +1,101 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-03-18 08:37:58
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-03-22 16:56:57
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+@contentWidth: 1440 - 170 - 22;
+
+html[theme='light'] {
+  .access-over-view {
+    --color-split-border: rgba(151, 151, 151, 0.18);
+  }
+}
+html[theme='dark'] {
+  .access-over-view {
+    --color-split-border: var(--color-hr-border);
+  }
+}
+
+.access-over-view {
+  .hideScrollBar();
+}
+
+.top {
+  display: flex;
+  height: percentage(548 / 947);
+  min-height: 444px;
+  border-bottom: 1px solid var(--color-split-border);
+  // margin-bottom: 8px;
+  .t-left {
+    // display: flex;
+    width: percentage(507 / 1673);
+    // margin-right: 8px;
+    border-right: 1px solid var(--color-split-border);
+    .project-info {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      height: percentage(290 / 443);
+    }
+    .access-info {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      height: percentage(152 / 443);
+    }
+  }
+  .t-center {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: percentage(637 / 1673);
+    border-right: 1px solid var(--color-split-border);
+  }
+  .t-right {
+    // width: percentage(419 / @contentWidth);
+    // height: 100%;
+    width: percentage(525 / 1673);
+    border-radius: 4px;
+    .opoen-record {
+      display: flex;
+      flex-direction: column;
+      // height: 225px;
+      height: percentage(264 / 548);
+      // margin-bottom: 4px;
+      border-radius: 4px;
+    }
+    .open-type {
+      // height: 218px;
+      height: percentage(286 / 548);
+      padding-top: 23px;
+      border-radius: 4px;
+    }
+  }
+}
+.bottom {
+  display: flex;
+  height: percentage(399 / 947);
+  min-height: 324px;
+  .b-left {
+    position: relative;
+    width: percentage(965 / 1673);
+    // margin-right: 8px;
+    padding-top: 34px;
+    border-right: 1px solid var(--color-split-border);
+    border-radius: 4px;
+  }
+  .b-right {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: percentage(706 / 1673);
+    padding-top: 34px;
+    border-radius: 4px;
+  }
+}

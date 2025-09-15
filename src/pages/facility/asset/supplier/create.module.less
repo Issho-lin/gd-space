@@ -1,0 +1,58 @@
+.thead {
+  background-color: var(--color-box-header);
+  :global {
+    .ant-col {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 16px;
+    }
+  }
+}
+
+.tbody {
+  border: 1px solid var(--color-box-border);
+  .tr {
+    width: 100%;
+    // border-bottom: 1px solid #f2f7fb;
+    // &:last-of-type {
+    //     border-bottom: 0;
+    // }
+  }
+  .td {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 16px;
+  }
+  :global {
+    .ant-form-item {
+      width: 100%;
+      margin-bottom: 0 !important;
+    }
+    .file-uploader {
+      text-align: center;
+    }
+    .file-uploader .ant-upload-list {
+      min-width: unset;
+    }
+    .ant-upload-list-item-name {
+      max-width: 200px;
+      overflow: hidden;
+    }
+  }
+}
+
+.required {
+  display: flex;
+  align-items: center;
+  &::before {
+    display: inline-block;
+    margin-right: 4px;
+    color: #ff4d4f;
+    font-size: 14px;
+    font-family: SimSun, sans-serif;
+    line-height: 1;
+    content: '*';
+  }
+}

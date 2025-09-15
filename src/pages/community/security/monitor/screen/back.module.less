@@ -1,0 +1,102 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-04-06 08:38:36
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-02-29 14:36:00
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+.video-back {
+  .content {
+    display: flex;
+    margin-top: 14px;
+    .info {
+      width: 380px;
+      padding-left: 30px;
+      .device-name {
+        color: var(--color-h3);
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 25px;
+      }
+      .sub-title {
+        display: flex;
+        align-items: center;
+        height: 20px;
+        margin-top: 24px;
+        margin-bottom: 24px;
+        color: var(--color-h3);
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 20px;
+        &::before {
+          width: 3px;
+          height: 14px;
+          margin-right: 5px;
+          background: var(--color-primary);
+          content: '';
+        }
+      }
+      .form {
+        .form-item {
+          margin-bottom: 16px;
+          color: var(--color-label);
+        }
+      }
+    }
+    .video-player {
+      flex: 1;
+      // min-height: 628px;
+      min-height: 35vw;
+    }
+  }
+}
+
+.time-line {
+  &-item {
+    position: relative;
+    padding-bottom: 16px;
+    list-style-position: inside;
+    // padding-left: 13px;
+    list-style-type: disc;
+    &::marker {
+      margin-left: 20px;
+      color: #ea5532;
+    }
+    &::after {
+      position: absolute;
+      top: 16px;
+      left: 2px;
+      width: 1px;
+      height: calc(100% - 12px);
+      background-color: #e9e8e8;
+      content: '';
+    }
+    .time {
+      display: inline-block;
+      margin-bottom: 3px;
+      color: var(--color-label);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+    }
+    .desc {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-right: 46px;
+      padding-left: 20px;
+      color: var(--color-desc);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+      a {
+        color: #1046ff;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 20px;
+      }
+    }
+  }
+}

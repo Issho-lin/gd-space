@@ -1,0 +1,201 @@
+@import url('~@/style/mixins.less');
+
+.custom-tree {
+  background: transparent;
+
+  :global {
+    .ant-tree-switcher {
+      background: transparent;
+      .anticon-minus-square {
+        // background-color: #fff;
+        background-image: url(~@/assets/img/svg/collapse.svg);
+        background-size: 100%;
+        > svg {
+          opacity: 0;
+        }
+      }
+      .anticon-plus-square {
+        // background-color: #fff;
+        background-image: url(~@/assets/img/svg/expand.svg);
+        background-size: 100%;
+        > svg {
+          opacity: 0;
+        }
+      }
+    }
+    .ant-tree-icon__customize {
+      margin-right: 10px;
+    }
+    .ant-tree-title {
+      color: var(--color-label);
+      // max-width: 130px;
+      white-space: nowrap;
+      transition: all 300ms;
+      .lineEllipsis();
+    }
+    .level-1 .ant-tree-title {
+      color: var(--color-h3);
+      font-weight: 550;
+    }
+    .ant-tree-treenode {
+      width: 100%;
+      padding: 0;
+      padding-left: 6px;
+      border-radius: 4px;
+      // display: flex;
+    }
+    .ant-tree-node-content-wrapper {
+      display: flex;
+      flex: 1;
+      align-items: center;
+      padding-left: 10px;
+      line-height: 46px;
+      &.ant-tree-node-selected {
+        color: #ea5532;
+        background: transparent !important;
+        border-radius: 4px;
+      }
+      &:hover {
+        background-color: transparent;
+        .ant-tree-title {
+          color: #2f73e6;
+        }
+      }
+    }
+    .level-2 .ant-tree-node-content-wrapper {
+      padding-left: 30px;
+    }
+    .ant-tree-switcher {
+      width: auto;
+      line-height: 46px;
+    }
+    .ant-tree-switcher-noop {
+      opacity: 0;
+    }
+    .ant-tree-indent {
+      // margin-left: 10px;
+      transform: translateX(-5px);
+      // margin-right: 10px;
+      .ant-tree-indent-unit {
+        &::before {
+          position: absolute;
+          top: -16px;
+          right: 12px;
+          bottom: -4px;
+          display: block;
+          height: calc(100% + 40px);
+          border-right: 1px solid #d5d5d5;
+          content: ' ';
+        }
+        // margin-right: 10px;
+        &:last-of-type {
+          &::after {
+            position: absolute;
+            top: 10px;
+            right: -5px;
+            width: 18px;
+            height: 14px;
+            margin-left: -1px;
+            border-bottom: 1px solid #d5d5d5;
+            content: ' ';
+          }
+        }
+      }
+    }
+    .ant-tree-indent-unit-mid {
+      opacity: 0;
+    }
+    .ant-tree-indent-unit-end {
+      position: relative;
+      height: 100%;
+      //   &::before {
+      //     position: absolute;
+      //     height: calc(100% + 10px);
+      //     top: -10px;
+      //     right: 12px;
+      //     bottom: -4px;
+      //     display: block;
+      //     border-right: 1px solid #d9d9d9;
+      //     content: ' ';
+      //   }
+    }
+    .ant-tree-treenode-leaf-last {
+      .ant-tree-indent-unit {
+        &:last-of-type {
+          &::before {
+            height: 40px;
+          }
+        }
+      }
+    }
+    .level-2 .ant-tree-indent {
+      .ant-tree-indent-unit {
+        &:last-of-type {
+          &::after {
+            right: -18px;
+            width: 30px;
+          }
+        }
+      }
+    }
+    .last-group-3 {
+      .ant-tree-indent {
+        &-unit {
+          &:first-of-type {
+            opacity: 0;
+          }
+        }
+      }
+      &-child {
+        .ant-tree-indent {
+          &-unit {
+            &:first-of-type {
+              opacity: 0;
+            }
+          }
+        }
+      }
+    }
+    .last-group-4 {
+      .ant-tree-indent {
+        &-unit {
+          // &:first-of-type {
+          //   opacity: 0;
+          // }
+          &:nth-of-type(2) {
+            opacity: 0;
+          }
+        }
+      }
+    }
+  }
+}
+
+.node {
+  display: flex;
+  align-items: flex-start;
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .tag {
+    position: relative;
+    margin: 7px 0 7px 13px;
+    padding: 6px 26px;
+    color: #292929;
+    font-weight: 400;
+    font-size: 14px;
+    font-family: PingFangSC-Regular, PingFang SC;
+    line-height: 20px;
+    background: #f2f2f2;
+    border-radius: 6px;
+  }
+}
+html[theme='dark'] {
+  .node {
+    .tag {
+      color: #ffffff;
+      background: #2f76ff;
+    }
+  }
+}

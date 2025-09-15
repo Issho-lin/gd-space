@@ -1,0 +1,59 @@
+.chargeForm {
+  :global {
+    .ant-row {
+      justify-content: flex-end !important;
+      .add-button {
+        display: inline-block;
+        width: 20px;
+        height: 20px;
+        margin-left: 6px;
+        color: var(--color-label);
+        font-weight: 600;
+        font-size: 16px;
+        font-family: PingFangSC-Light, PingFang SC;
+        line-height: 16px;
+        text-align: center;
+        background: var(--color-drawer-card);
+        border: 1px solid #e0e0e0;
+        border-radius: 20px;
+        cursor: pointer;
+      }
+
+      .delete-button {
+        position: relative;
+        z-index: 9;
+        display: inline-block;
+        width: 20px;
+        height: 20px;
+        margin-left: 6px;
+        color: #606060;
+        font-weight: 600;
+        font-size: 20px;
+        font-family: PingFangSC-Light, PingFang SC;
+        line-height: 21px;
+        text-align: center;
+        background: #f0f0f0;
+        border: 1px solid #e0e0e0;
+        border-radius: 20px;
+        transform: translateY(5px);
+        cursor: pointer;
+
+        svg {
+          display: none;
+        }
+
+        &::after {
+          position: absolute;
+          top: 49%;
+          left: 36%;
+          display: inline-block;
+          width: 8px;
+          height: 2px;
+          line-height: 0px;
+          background-color: #606060;
+          content: '';
+        }
+      }
+    }
+  }
+}

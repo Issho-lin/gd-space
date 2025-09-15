@@ -1,0 +1,89 @@
+@px: 1920/375px;
+
+.header {
+  font-weight: 600;
+  font-size: 16 * @px;
+  line-height: 44 * @px;
+  text-align: center;
+  background-color: #e4ebf8;
+}
+.content {
+  height: calc(100vh - 44 * @px);
+  padding: 20 * @px;
+  overflow-y: auto;
+  font-size: 16 * @px;
+  background: linear-gradient(179deg, #e4ebf8 0%, rgba(255, 255, 255, 0.55) 100%);
+  :global {
+    .anticon-check-circle {
+      font-size: 80 * @px;
+    }
+  }
+  .success {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 30vh auto 0;
+    .tip {
+      margin-top: 20 * @px;
+    }
+  }
+}
+
+.card {
+  margin-bottom: 20 * @px;
+  padding: 16 * @px;
+  background-color: #fff;
+  border-radius: 6 * @px;
+  .upload {
+    margin-top: 40 * @px;
+  }
+  :global {
+    .ant-input-textarea .ant-input {
+      padding-left: 10 * @px;
+      font-size: 16 * @px;
+      background: #fafafa;
+    }
+    .ant-input,
+    .ant-input::placeholder {
+      font-size: 16 * @px;
+    }
+
+    .list-card-uploader .ant-upload-list-picture-card-container,
+    .list-card-uploader .ant-upload-select-picture-card {
+      width: 107 * @px;
+      height: 77 * @px;
+      border-radius: 8 * @px;
+    }
+  }
+}
+
+.item {
+  margin-bottom: 10 * @px;
+  padding: 6 * @px 16 * @px;
+  background-color: #fff;
+  border-radius: 6 * @px;
+}
+
+.rows {
+  display: flex;
+  align-items: center;
+  .label {
+    width: 120 * @px;
+  }
+  :global {
+    .anticon.ant-input-clear-icon,
+    .ant-input-clear-icon {
+      font-size: 16 * @px;
+    }
+  }
+}
+
+.button {
+  width: 100%;
+  height: 40 * @px;
+  margin-top: 60 * @px;
+  padding: 6.4 * @px 15 * @px;
+  font-size: 16 * @px;
+  border-radius: 4 * @px;
+}

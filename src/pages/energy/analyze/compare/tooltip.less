@@ -1,0 +1,80 @@
+/* ----------------------------------echart-tooltip-------------------------------- */
+.ec-tooltip-wrapper {
+  position: relative;
+  display: inline-block;
+  min-width: 138px;
+  padding: 10px 16px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 4px;
+  box-shadow: 1px 2px 5px 0px rgba(0, 0, 0, 0.24);
+}
+
+.ec-tooltip-title {
+  margin-bottom: 6px;
+  color: var(--color-label);
+  font-weight: 600;
+  font-size: 14px;
+  font-family: PingFangSC-Regular, PingFang SC;
+}
+
+.ec-tooltip-label-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 6px;
+
+  &:nth-of-type(1) {
+    margin-top: 0px;
+  }
+}
+
+.ec-tooltip-label {
+  color: var(--color-label);
+  font-weight: 400;
+  font-size: 12px;
+  font-family: PingFangSC-Regular, PingFang SC;
+}
+
+.ec-tooltip-text {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--color-label);
+  font-weight: 400;
+  font-size: 12px;
+  font-family: PingFangSC-Regular, PingFang SC;
+}
+
+.ec-tooltip-lossRate {
+  margin-left: 20px;
+}
+
+.ec-tooltip-point {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 4px;
+  border-radius: 8px;
+}
+
+html[theme='dark'] {
+  .ec-tooltip-wrapper {
+    background: linear-gradient(360deg, #020433 0%, #0b1761 100%);
+
+    border-image: linear-gradient(180deg, rgba(53, 212, 250, 1), rgba(47, 120, 255, 1)) 1 1;
+    box-shadow: 2px 1px 13px -1px #2290ee;
+    opacity: 0.87;
+  }
+
+  // .ec-tooltip-title {
+  //   color: #fff;
+  // }
+
+  // .ec-tooltip-label {
+  //   color: #fff;
+  // }
+
+  .ec-tooltip-text {
+    color: #4886ff;
+  }
+}

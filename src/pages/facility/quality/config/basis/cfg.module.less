@@ -1,0 +1,81 @@
+.basicMange {
+  .oparate {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-bottom: 16px;
+  }
+
+  .main {
+    .item {
+      position: relative;
+      width: 100%;
+      margin-bottom: 20px;
+      border: 1px solid #e9e9e9;
+
+      .title {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        height: 40px;
+        padding: 5px 20px;
+        color: #595959;
+        font-size: 12px;
+        font-family: PingFangSC-Medium;
+        background: #fafafa;
+        border-bottom: 1px solid #e9e9e9;
+      }
+
+      .content {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 20px;
+        color: #595959;
+        font-size: 12px;
+
+        .subItem {
+          display: flex;
+          align-items: center;
+          margin-left: 20px;
+
+          span {
+            white-space: nowrap;
+          }
+        }
+
+        :global {
+          span.ant-radio + * {
+            font-size: 12px;
+          }
+
+          .ant-switch,
+          .ant-input {
+            margin: 0 8px;
+          }
+
+          .ant-select {
+            margin-left: 8px;
+          }
+        }
+      }
+
+      .table {
+        padding: 20px;
+        color: #595959;
+        font-size: 12px;
+      }
+
+      .addPerson {
+        display: flex;
+        align-items: center;
+
+        .select {
+          margin-right: 8px;
+          color: #1d53aa;
+        }
+      }
+    }
+  }
+}

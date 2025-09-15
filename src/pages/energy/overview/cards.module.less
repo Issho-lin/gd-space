@@ -1,0 +1,87 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 201px;
+  margin-top: 20px;
+  padding: 0 16px;
+  background: #f9fbff;
+  border: 1px solid #e6efff;
+  border-radius: 6px;
+  box-shadow: 4px 4px 7px -1px rgba(0, 0, 0, 0.05);
+  &_extra {
+    display: flex;
+    align-items: center;
+    height: 58px;
+    padding: 0 14px;
+    border-top: 1px solid rgba(240, 240, 240, 1);
+  }
+  &_body {
+    display: flex;
+    padding-top: 28px;
+    padding-left: 16px;
+    .icon_box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 65px;
+      height: 65px;
+      background: #e5eef7;
+      border-radius: 17px;
+      box-shadow: 4px 4px 7px -1px rgba(0, 0, 0, 0.05), inset -1px -1px 4px 0px #d2e2f2,
+        inset 2px 2px 3px -1px #ffffff;
+    }
+    .info {
+      display: flex;
+      flex-direction: column;
+      margin-left: 24px;
+      .value {
+        height: 42px;
+        font-weight: 600;
+        font-size: 22px;
+        font-family: DINAlternate, DINAlternate;
+        line-height: 42px;
+        .unit {
+          font-size: 16px;
+        }
+      }
+    }
+  }
+}
+
+.label {
+  height: 20px;
+  color: rgba(23, 23, 23, 0.54);
+  font-weight: 400;
+  font-size: 14px;
+  font-family: PingFangSC, PingFang SC;
+  font-style: normal;
+  line-height: 20px;
+  text-align: left;
+}
+
+.value {
+  height: 28px;
+  color: #0e0e0e;
+  font-weight: 400;
+  font-family: PingFangSC, PingFang SC;
+  font-style: normal;
+  line-height: 28px;
+  text-align: left;
+}
+
+html[theme='dark'] {
+  .card {
+    background: var(--color-panel-bg);
+    border: 0;
+    &_extra {
+      border-top: 1px solid var(--color-hr-border);
+    }
+    .label {
+      color: var(--color-label);
+    }
+    .value {
+      color: var(--color-value);
+    }
+  }
+}

@@ -1,0 +1,68 @@
+.checkDrawer {
+  .basic {
+    width: 100%;
+    height: fit-content;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 20px 32px;
+    background: var(--color-drawer-card);
+    border-radius: 8px;
+
+    .item {
+      display: flex;
+      align-items: center;
+      height: 40px;
+
+      .label {
+        min-width: fit-content;
+        color: var(--color-label);
+      }
+
+      .value {
+        //超出换行省略...
+        overflow: hidden;
+        color: var(--color-theme-font);
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        word-break: break-all;
+      }
+    }
+  }
+
+  .title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .main {
+    position: relative;
+    width: 100%;
+    padding-bottom: 60px;
+    // height: calc(100vh - 90px);
+
+    .content {
+      width: 100%;
+      // height: calc(100% - 40px);
+    }
+  }
+
+  .operation {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+
+    z-index: 9;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 100%;
+    height: 40px;
+    padding-top: 30px;
+    padding-right: 40px;
+
+    padding-bottom: 30px;
+    background-color: var(--color-panel-bg);
+  }
+}

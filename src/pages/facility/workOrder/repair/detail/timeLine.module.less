@@ -1,0 +1,16 @@
+@import url('~@/style/mixins.less');
+
+.time-line {
+  // flex: 1;
+  height: calc(100% - 56px);
+  padding: 20px;
+  .customScrollBar();
+  .title {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 550;
+    .time {
+      font-weight: 400;
+    }
+  }
+}

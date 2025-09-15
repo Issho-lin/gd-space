@@ -1,0 +1,77 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-03-30 09:44:33
+ * @LastEditors: linqibin
+ * @LastEditTime: 2022-05-30 11:32:23
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+.webcam-icon {
+  // -webkit-text-stroke: 1px rgb(255, 255, 255);
+  transition: all 200ms;
+  &.active {
+    // color: #3d93fd !important;
+    font-size: 30px !important;
+    // -webkit-text-stroke: 1px #52c41a;
+  }
+  &:hover {
+    font-size: 30px !important;
+  }
+}
+.map-container {
+  position: relative;
+  .left-tree {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 99;
+    height: 100%;
+    padding-top: 20px;
+    padding-right: 10px;
+    padding-left: 10px;
+    background-color: rgba(0, 0, 0, 0.7);
+    .customScrollBar();
+    :global {
+      .ant-tree {
+        color: #ffffff;
+        background-color: transparent;
+      }
+      .ant-tree .ant-tree-node-content-wrapper:hover {
+        background-color: transparent;
+      }
+      .ant-tree-treenode {
+        // width: 100%;
+        // margin: 1px 0;
+        // padding: 0;
+        // padding-left: 6px;
+        // border-radius: 4px;
+        &.ant-tree-treenode-selected {
+          color: #ea6732;
+          background: transparent;
+        }
+        .ant-tree-node-content-wrapper {
+          &.ant-tree-node-selected {
+            background: transparent;
+          }
+        }
+        .ant-tree-node-content-wrapper {
+          line-height: 24px;
+        }
+        .ant-tree-switcher {
+          width: auto;
+          line-height: 24px;
+        }
+        .ant-tree-indent-unit {
+          width: 12px;
+        }
+        .ant-tree-title {
+          max-width: 180px;
+          .multLineEllipsis(1);
+        }
+      }
+    }
+  }
+}

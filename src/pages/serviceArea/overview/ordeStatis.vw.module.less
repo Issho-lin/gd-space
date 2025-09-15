@@ -1,0 +1,42 @@
+.circle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  // background-color: #fff;
+  border: 3px solid #ccc;
+  border-radius: 50%;
+  cursor: pointer;
+  user-select: none;
+  .label {
+    font-size: 12px;
+  }
+  .value {
+    font-weight: 600;
+    font-size: 22px;
+  }
+  &:first-of-type {
+    color: #71a8fd;
+    border-color: #71a8fd;
+  }
+  &:nth-of-type(2) {
+    color: #6cd4e5;
+    border-color: #6cd4e5;
+  }
+  &:nth-of-type(3) {
+    color: #f4ce6a;
+    border-color: #f4ce6a;
+  }
+  &:nth-of-type(4) {
+    color: #f9906b;
+    border-color: #f9906b;
+  }
+}
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding-top: 20px;
+}

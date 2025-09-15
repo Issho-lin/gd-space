@@ -1,0 +1,31 @@
+@import url('~@/style/mixins.less');
+
+.integration-video-player {
+  .hideScrollBar();
+  .ant-modal-header {
+    margin-bottom: 0;
+    background-color: #000000 !important;
+    border-radius: 0 !important;
+    // border-bottom: 0;
+  }
+  .ant-modal-close {
+    color: #ffffff !important;
+  }
+  .ant-modal-content {
+    border-radius: 0 !important;
+    @media screen and (max-width: 1439px) {
+      height: calc(100vh - 30px);
+      transform: scale(0.75);
+    }
+  }
+  .ant-modal-body {
+    height: 502px;
+    max-height: unset;
+    padding: 1px;
+    overflow-y: hidden;
+    background-color: #000000 !important;
+  }
+  video {
+    width: 100%;
+  }
+}

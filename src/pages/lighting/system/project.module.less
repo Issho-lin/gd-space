@@ -1,0 +1,51 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-03-30 12:05:13
+ * @LastEditors: linqibin
+ * @LastEditTime: 2023-03-16 16:35:44
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+:global {
+  .project-menu {
+    max-height: 330px;
+    .customScrollBar(4px);
+  }
+}
+
+.cur-name {
+  position: relative;
+  display: flex;
+  align-items: center;
+  // max-width: 180px;
+  // width: 240px;
+  height: 32px;
+  // margin: auto;
+  margin-bottom: 10px;
+  padding-left: 20px;
+  color: #3b3939;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 22px;
+  background-color: rgba(229, 238, 247, 1);
+  // background: #f4f4f4;
+  border-radius: 4px;
+  cursor: pointer;
+  .triangle(bottom, 3px, #676464);
+  .cur-name-span {
+    max-width: 80%;
+    .lineEllipsis();
+  }
+  .icon {
+    position: absolute;
+    left: 10px;
+  }
+  &::after {
+    top: 12px;
+    right: 18px;
+    left: unset;
+  }
+}

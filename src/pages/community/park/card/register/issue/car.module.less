@@ -1,0 +1,51 @@
+
+
+html[theme=light] {
+  .add:not([disabled]) {
+    color: #f78d5c;
+    background-color: #fff;
+    border-color: #f78d5c;
+  }
+  .add-more {
+    background: #fef2f0;
+  }
+}
+.add:not([disabled]) {
+  margin-top: 24px;
+  margin-bottom: 14px;
+  margin-left: 80px;
+}
+.add {
+  i {
+    font-weight: 500;
+    font-size: 12px;
+  }
+}
+.add-more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 32px;
+  color: var(--color-primary);
+  font-weight: 400;
+  font-size: 14px;
+  font-family: PingFangSC-Regular, PingFang SC;
+  
+  border: 1px dashed var(--color-primary);
+  border-radius: 6px;
+  // transition: all 300ms;
+  &:hover {
+    color: var(--color-primary);
+    // border: 1px solid #f46143;
+  }
+  > i {
+    margin-right: 2px;
+    font-weight: 600;
+  }
+}
+.tool {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 18px;
+}

@@ -1,0 +1,65 @@
+@import url('~@/style/mixins.less');
+
+.tree {
+  background-color: transparent;
+  :global {
+    .ant-tree-node-content-wrapper.ant-tree-node-selected {
+      color: var(--color-primary);
+      background-color: transparent;
+    }
+  }
+}
+.left-tree {
+  position: absolute;
+  top: 50%;
+  left: 20px;
+  z-index: 180;
+  min-width: 200px;
+  height: 95%;
+  padding-top: 30px;
+  padding-right: 23px;
+  padding-left: 23px;
+  background-color: rgba(0, 0, 0, 0.65);
+  border-radius: 8px;
+  transform: translateY(-50%);
+  .hideScrollBar();
+  :global {
+    .ant-tree {
+      color: #ffffff;
+      background-color: transparent;
+    }
+    .ant-tree .ant-tree-node-content-wrapper:hover {
+      background-color: transparent;
+    }
+    .ant-tree-treenode {
+      // width: 100%;
+      // margin: 1px 0;
+      // padding: 0;
+      // padding-left: 6px;
+      // border-radius: 4px;
+      &.ant-tree-treenode-selected {
+        color: #ea6732;
+        background: transparent;
+      }
+      .ant-tree-node-content-wrapper {
+        &.ant-tree-node-selected {
+          background: transparent;
+        }
+      }
+      .ant-tree-node-content-wrapper {
+        line-height: 24px;
+      }
+      .ant-tree-switcher {
+        width: auto;
+        line-height: 24px;
+      }
+      .ant-tree-indent-unit {
+        width: 12px;
+      }
+      .ant-tree-title {
+        max-width: 180px;
+        .multLineEllipsis(1);
+      }
+    }
+  }
+}

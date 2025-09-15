@@ -1,0 +1,97 @@
+/*
+ * @Author: linqibin
+ * @Date: 2021-11-29 09:20:44
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-03-11 16:57:59
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0;
+  // padding-right: 6px;
+  &.without-breadcrumbs {
+    justify-content: flex-end;
+    margin-bottom: 16px;
+  }
+  .left {
+    display: flex;
+    // align-items: center;
+    height: 100%;
+    &::before {
+      width: var(--icon-title-before-width);
+      height: 18px;
+      margin-top: 24px;
+      margin-right: 8px;
+      background: var(--icon-title-before);
+      content: '';
+    }
+    :global {
+      .ant-breadcrumb {
+        height: 25px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        line-height: 25px;
+        // margin-left: 12px;
+        // padding-top: 10px;
+        li {
+          color: #959494 !important;
+          font-size: 14px;
+          &:last-of-type {
+            color: var(--color-h3) !important;
+            font-weight: 600;
+            font-size: 16px;
+            font-family: PingFangSC-Semibold, PingFang SC;
+          }
+        }
+      }
+    }
+  }
+  .right {
+    display: flex;
+    :global {
+      .ant-form-inline {
+        .ant-form-item {
+          margin-right: 0;
+          margin-left: 8px;
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 1439px) {
+  .title {
+    &.twolines-layout {
+      display: block;
+      .right {
+        display: flex;
+        justify-content: flex-end;
+        margin-bottom: 16px;
+      }
+    }
+  }
+}
+
+html[theme='dark'] {
+  .left {
+    :global {
+      .ant-breadcrumb {
+        > span {
+          color: #ffffff !important;
+          font-size: 12px;
+          &:last-of-type {
+            color: #ffffff !important;
+            font-weight: 600;
+            font-size: 18px;
+            font-family: PingFangSC-Semibold, PingFang SC;
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-01-18 16:11:06
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-02-28 17:49:36
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+.status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 22px;
+  border: 1px solid #74e0a3;
+  border-radius: 13px;
+  &.green {
+    color: #74e0a3;
+    background: #f0fff7;
+    border: 1px solid #74e0a3;
+  }
+  &.red {
+    color: #ee765d;
+    background: #fdeeeb;
+    border: 1px solid #ee765d;
+  }
+  &.grey {
+    color: #c5c5c5;
+    background: #f4f4f4;
+    border: 1px solid #c5c5c5;
+  }
+  &.blue {
+    color: #578eeb;
+    background: #f4f8ff;
+    border: 1px solid #578eeb;
+  }
+  &.yellow {
+    color: #ffa944;
+    background: #fff4e7;
+    border: 1px solid #ffa944;
+  }
+}
+
+html[theme=dark] {
+  .status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 22px;
+    border: 1px solid #74e0a3;
+    border-radius: 13px;
+    &.green {
+      color: #74e0a3;
+      background: transparent;
+      border: 1px solid #74e0a3;
+    }
+    &.red {
+      color: #ee765d;
+      background: transparent;
+      border: 1px solid #ee765d;
+    }
+    &.grey {
+      color: #c5c5c5;
+      background: transparent;
+      border: 1px solid #c5c5c5;
+    }
+    &.blue {
+      color: #578eeb;
+      background: transparent;
+      border: 1px solid #578eeb;
+    }
+    &.yellow {
+      color: #ffa944;
+      background: transparent;
+      border: 1px solid #ffa944;
+    }
+  }
+}

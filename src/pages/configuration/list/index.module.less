@@ -1,0 +1,33 @@
+.card-color {
+  background: #f7fbff;
+  border-color: #e6efff;
+  box-shadow: 4px 4px 7px -1px rgba(0, 0, 0, 0.05);
+  :global {
+    .ant-card-actions {
+      background-color: transparent;
+      border-color: #e6efff;
+    }
+    .ant-card-head {
+      border-color: #e6efff;
+    }
+    .ant-card-actions > li > span:hover {
+      color: unset;
+    }
+  }
+}
+
+html[theme='dark'] {
+  .card-color {
+    background: var(--color-panel-bg);
+    border-color: var(--color-box-border);
+    :global {
+      .ant-card-actions {
+        background-color: transparent;
+        border-color: rgba(230, 239, 255, 0.3);
+      }
+      .ant-card-head {
+        border-color: rgba(230, 239, 255, 0.3);
+      }
+    }
+  }
+}

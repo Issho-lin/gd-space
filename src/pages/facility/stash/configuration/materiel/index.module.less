@@ -1,0 +1,41 @@
+@import url('~@/style/mixins.less');
+
+html[theme=light] {
+  .stashMateriel {
+    --color-bg: #f2f7fb;
+  }
+}
+html[theme=dark] {
+  .stashMateriel {
+    --color-bg: var(--color-main-card);
+  }
+}
+
+.stashMateriel {
+  display: flex;
+  height: calc(100vh - 240px);
+
+  .tree {
+    position: relative;
+    width: 280px;
+    margin-right: 20px;
+    padding: 10px;
+    background-color: var(--color-bg);
+    border-radius: 8px;
+    height: 100%;
+    .customScrollBar();
+
+    :global {
+      .ant-tree-list-holder-inner {
+        overflow-x: auto;
+        background-color: var(--color-bg) !important;
+      }
+    }
+  }
+
+  .content {
+    width: calc(100% - 300px);
+    height: 100%;
+    .customScrollBar();
+  }
+}

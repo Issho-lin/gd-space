@@ -1,0 +1,97 @@
+@px: 1920/750px;
+
+.activity-code-layout {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  height: 100vh;
+  padding-top: 80 * @px;
+  background-color: #f8f8f8;
+  background-image: linear-gradient(180deg, #eb5734 0%, rgba(234, 86, 51, 0) 100%);
+  background-repeat: no-repeat;
+  background-position: center 0;
+  background-size: 750 * @px 670 * @px;
+  .card {
+    box-sizing: border-box;
+    width: 695 * @px;
+    margin: 24 * @px auto;
+    padding: 22 * @px;
+    background-color: #ffffff;
+    background-image: url('https://minio.gemdale-st.com:9001/applet/images/visitor/shadow.png');
+    background-repeat: no-repeat;
+    background-position: top right;
+    background-size: 206 * @px 80 * @px;
+    border-radius: 28 * @px;
+    box-shadow: 0 * @px 4 * @px 8 * @px 0 * @px rgba(84, 145, 238, 0.09);
+    &_item {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      box-sizing: border-box;
+      padding: 40 * @px 10 * @px;
+      /* prettier-ignore */
+      border-bottom: 1Px solid rgba(241, 241, 241, 0.5);
+      &:last-of-type {
+        border-bottom: 0;
+      }
+      .label {
+        width: 200 * @px;
+        color: #9a9898;
+        font-weight: 400;
+        font-size: 26 * @px;
+        // height: 60px;
+        font-family: PingFangSC, PingFang SC;
+        font-style: normal;
+        // line-height: 60px;
+        text-align: left;
+      }
+      .value {
+        // min-height: 60px;
+        // line-height: 60px;
+        width: calc(100% - 220 * @px);
+        color: #333333;
+        font-size: 26 * @px;
+        text-align: right;
+      }
+    }
+    .title {
+      display: flex;
+      align-items: center;
+      height: 37 * @px;
+      padding: 10 * @px;
+      color: #333333;
+      font-weight: 600;
+      font-size: 28 * @px;
+      font-family: AlibabaPuHuiTi_2_95_ExtraBold;
+      font-style: normal;
+      line-height: 37 * @px;
+      text-align: left;
+      &::before {
+        display: block;
+        width: 8 * @px;
+        height: 27 * @px;
+        margin-right: 12 * @px;
+        background: #ef886f;
+        content: '';
+      }
+    }
+  }
+  .qrcode {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 360 * @px;
+    height: 360 * @px;
+    margin: 60 * @px auto;
+    background: #ffffff;
+    /* prettier-ignore */
+    border: 1Px solid rgba(244, 137, 93, 0.41);
+    border-radius: 6 * @px;
+  }
+  .activity_time {
+    margin: 40 * @px 0;
+    color: #333333;
+    font-size: 24 * @px;
+    text-align: center;
+  }
+}

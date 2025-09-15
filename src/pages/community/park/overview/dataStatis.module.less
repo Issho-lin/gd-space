@@ -1,0 +1,93 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-03-18 15:37:34
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-03-25 15:30:15
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+html[theme='light'] {
+  .data-statis {
+    --color-panel-label: #808080;
+    --color-panel: #f8fafd;
+    // --color-panel-num: #060606;
+  }
+}
+html[theme='dark'] {
+  .data-statis {
+    --color-panel-label: #ffffffc9;
+    --color-panel: var(--color-panel-bg);
+    // --color-panel-num: var(--color-primary);
+  }
+}
+
+.data-statis {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+
+  .item {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: calc((100% - 64px) / 5);
+    height: 100%;
+    margin-right: 16px;
+    background: var(--color-panel);
+    border-radius: 12px;
+    box-shadow: 4px 4px 7px -1px rgba(0, 0, 0, 0.06);
+    &:nth-last-of-type(1) {
+      margin-right: 0;
+    }
+    .icon {
+      width: 66px;
+      height: 66px;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: contain;
+
+      &.projectNum {
+        background-image: url('~@/assets/img/community/park/projectNum.png');
+      }
+      &.parkingTotal {
+        background-image: url('~@/assets/img/community/park/parkinglot.png');
+      }
+      &.parkingLot {
+        background-image: url('~@/assets/img/community/park/parkingspace.png');
+      }
+      &.online {
+        background-image: url('~@/assets/img/community/park/online.png');
+      }
+      &.offline {
+        background-image: url('~@/assets/img/community/park/offline.png');
+      }
+      &.dayFlowTotal {
+        background-image: url('~@/assets/img/community/park/dayFlowTotal.png');
+      }
+      &.parkingRate {
+        background-image: url('~@/assets/img/community/park/parkingRate.png');
+      }
+    }
+
+    .info {
+      display: flex;
+      flex-direction: column;
+
+      .name {
+        color: var(--color-panel-label);
+        font-weight: 400;
+        font-size: 16px;
+        font-family: PingFangSC-Regular, PingFang SC;
+      }
+
+      .value {
+        color: var(--color-panel-num);
+        font-weight: bold;
+        font-size: 26px;
+        font-family: DINAlternate-Bold, DINAlternate;
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+html[theme='light'] {
+  .title {
+    --color-card-bg: #f2f7fb;
+  }
+}
+
+html[theme='dark'] {
+  .title {
+    --color-card-bg: #0c205f;
+  }
+}
+
+.title {
+  position: absolute;
+  top: 0;
+  z-index: 1;
+  width: 145px;
+  padding-top: 10px;
+  color: var(--color-h3);
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 40px;
+  background-color: var(--color-card-bg);
+}
+
+.tree-container {
+  padding-top: 20px;
+}
+
+.table_check_box_container {
+  position: relative;
+}
+.check_all_with_table {
+  position: absolute;
+  top: 12px;
+  left: 9px;
+  z-index: 99;
+}
+
+.selected_count {
+  transform: translateY(-42px);
+  pointer-events: none;
+  &_num {
+    color: #ea5532;
+    font-weight: 600;
+  }
+}

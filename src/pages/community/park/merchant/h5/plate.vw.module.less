@@ -1,0 +1,177 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-03-10 10:31:21
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-02-23 10:38:42
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@px: 1920/375px;
+// @themeColor: #0084ff;
+@themeColor: #f46143;
+
+.noselect {
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.license-plate {
+  .cph-box {
+    position: relative;
+    width: (315 * @px);
+    height: (180 * @px);
+    margin: (65 * @px) auto;
+    background-color: #fff;
+    border-radius: (5 * @px);
+    .title {
+      color: #fff;
+      font-weight: normal;
+      font-size: (18 * @px);
+      line-height: (50 * @px);
+      text-align: center;
+      background-color: @themeColor;
+      border-top-left-radius: (5 * @px);
+      border-top-right-radius: (5 * @px);
+    }
+  }
+  .cph-wrap {
+    position: absolute;
+    top: (94 * @px);
+    right: (15 * @px);
+    left: (15 * @px);
+    display: flex;
+    justify-content: flex-start;
+    min-height: (40 * @px);
+    font-size: (18 * @px);
+    line-height: (40 * @px);
+    .input {
+      position: relative;
+      z-index: 99;
+      width: (29.5 * @px);
+      height: (40 * @px);
+      margin-right: (7 * @px);
+      color: #000;
+      text-align: center;
+      background-color: #fff;
+      border: 1px solid #999999;
+      border-radius: (2 * @px);
+      &:first-of-type {
+        margin-left: 0;
+      }
+      &:nth-of-type(8) {
+        margin-right: 0;
+      }
+      &:last-child {
+        &::before {
+          content: null;
+        }
+      }
+    }
+    .active {
+      width: (29.5 * @px);
+      height: (40 * @px);
+      background-color: rgba(244, 97, 67, 0.1);
+      //   background-color: #cfd3dd;
+      border-color: @themeColor;
+    }
+  }
+  .cph-wrap-shadow {
+    z-index: 0;
+    background-color: #fff;
+    .input {
+      color: @themeColor;
+      font-size: (18 * @px);
+    }
+  }
+  .keyboard-wrap {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    // padding: (0 2 * @px) 0;
+    background: #cfd3dd;
+    transform: translateY(100%);
+    transition: all 300ms ease-in;
+    animation: rise 300ms ease-in;
+    &.show-keyboard {
+      transform: translateY(0);
+    }
+  }
+  .keyboard {
+    position: relative;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    span {
+      width: calc(10% - 4 * @px);
+      height: (46 * @px);
+      // margin: (0 2 * @px) (8 * @px);
+      font-size: (16 * @px);
+      line-height: (46 * @px);
+      text-align: center;
+      background: #fff;
+      border-radius: (4 * @px);
+      // box-shadow: 0 1px (2 * @px) #666;
+      &:active {
+        // background-color: #000;
+        opacity: 0.5;
+      }
+    }
+    > div {
+      display: flex;
+    }
+    .k-del {
+      position: absolute;
+      right: (2 * @px);
+      display: block;
+      width: (40 * @px);
+      // background: #abb1bd url('~@/assets/img/community/park/h5/k-del.svg') no-repeat center
+      //   center/60%;
+      > i {
+        font-size: (22 * @px) !important;
+      }
+    }
+    .k-done {
+      position: absolute;
+      right: (2 * @px);
+      display: block;
+      width: (60 * @px);
+      color: #fff;
+      background-color: @themeColor;
+      &.k-done2 {
+        left: (2 * @px);
+        width: (40 * @px);
+      }
+    }
+  }
+  .close-key {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: (10 * @px);
+    padding-right: (10 * @px);
+    line-height: (40 * @px);
+    background-color: #fff;
+  }
+  .close-key a {
+    display: block;
+    width: (40 * @px);
+    height: (40 * @px);
+    color: #000;
+    font-size: (16 * @px);
+    text-align: center;
+    text-decoration: none;
+  }
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,59 @@
+<!--
+ * @Author: linqibin
+ * @Date: 2023-05-05 09:54:43
+ * @LastEditors: linqibin
+ * @LastEditTime: 2025-01-03 09:17:59
+ * @Description: 
+ * 
+ * Copyright (c) 2023 by 智慧空间研究院/金地空间科技, All Rights Reserved. 
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <link rel="icon" type="image/svg+xml" href="./src/assets/img/title.png" />
+  <link rel="stylesheet" href="/loading.css">
+  <link rel="stylesheet" href="/g.alicdn/aliplayer-min.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title></title>
+  <meta name="theme-color" content="#242424" />
+</head>
+
+<body>
+  <div id="root">
+    <section class="init-box">
+      <div class="init-loading">
+        <div class="init-loading-rect"></div>
+        <div class="init-loading-rect"></div>
+        <div class="init-loading-rect"></div>
+        <div class="init-loading-rect"></div>
+        <div class="init-loading-rect"></div>
+      </div>
+    </section>
+  </div>
+  <script type="module" src="/src/main.tsx"></script>
+  <script defer src="/font_symbol.js"></script>
+  <script defer src="/g.alicdn/aliplayer-min.js"></script>
+  <script defer src="/hk/h5player.min.js"></script>
+  <script defer src="/h265player/missile.js"></script>
+  <script defer src="/h265player/h265webjs-v20221106.js"></script>
+  <script defer src="/easyplayerJs/easyplayer-pro.js"></script>
+  <script defer src="/ezuikit/ezuikit.js"></script>
+  <script defer
+    src="https://webapi.amap.com/maps?callback=___onAPILoaded&v=2.0&key=6428d35f14c2c9d291b54eb1115babaf&plugin=AMap.Geocoder"></script>
+  <script>
+    window._AMapSecurityConfig = {
+      securityJsCode: '823a06a0fe087c6b6bdc6906f3046966',
+    }
+    function ___onAPILoaded() {
+      var evt = new Event("AMap_Loaded", { "bubbles": true, "cancelable": false });
+      document.dispatchEvent(evt)
+    }
+  </script>
+</body>
+
+</html>

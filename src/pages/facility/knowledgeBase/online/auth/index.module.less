@@ -1,0 +1,107 @@
+@import url('~@/style/mixins.less');
+
+.main {
+  display: flex;
+  height: 100%;
+  .left {
+    width: 220px;
+    height: 100%;
+    border-right: 1px solid #f2f7fb;
+    .title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 4px;
+      padding-right: 10px;
+      font-weight: 550;
+      font-size: 15px;
+      line-height: 46px;
+      i {
+        cursor: pointer;
+      }
+    }
+    .list {
+      height: calc(100% - 50px);
+      .customScrollBar();
+      .item {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-right: 10px;
+        padding-left: 14px;
+        line-height: 36px;
+        cursor: pointer;
+        &.active {
+          color: #f46143;
+          background-color: #fef2ef;
+          &::before {
+            position: absolute;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background-color: #f46143;
+            content: '';
+          }
+        }
+      }
+    }
+  }
+  .right {
+    flex: 1;
+    height: 100%;
+    padding: 16px 0 0 16px;
+    .customScrollBar();
+    .title {
+      margin-bottom: 16px;
+      padding-right: 10px;
+      font-weight: 550;
+      font-size: 15px;
+    }
+    .person-list {
+      margin-bottom: 40px;
+      padding: 16px;
+      border: 1px solid #f2f7fb;
+    }
+    .thead {
+      background-color: #f2f7fb;
+      :global {
+        .ant-col {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          padding: 12px 16px;
+        }
+      }
+    }
+
+    .tbody {
+      border: 1px solid #f2f7fb;
+      .tr {
+        width: 100%;
+        // border-bottom: 1px solid #f2f7fb;
+        // &:last-of-type {
+        //     border-bottom: 0;
+        // }
+      }
+      .td {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 16px;
+      }
+      :global {
+        .ant-form-item {
+          width: 100%;
+          margin-bottom: 0 !important;
+        }
+        .file-uploader {
+          text-align: center;
+        }
+        .file-uploader .ant-upload-list {
+          min-width: unset;
+        }
+      }
+    }
+  }
+}

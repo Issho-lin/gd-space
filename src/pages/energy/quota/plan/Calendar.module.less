@@ -1,0 +1,55 @@
+.calender-header {
+  .input {
+    margin: 0 20px;
+    font-weight: 600;
+    font-size: 18px;
+  }
+}
+.month-day-cell {
+  height: 100px;
+  padding: 20px;
+  text-align: left;
+}
+:global {
+  .month-calendar {
+    thead {
+      tr {
+        th {
+          line-height: 32px !important;
+          text-align: center;
+        }
+      }
+    }
+    tbody {
+      td {
+        border-right: 1px solid var(--color-box-border);
+        &:first-of-type {
+          border-left: 1px solid var(--color-box-border);
+        }
+      }
+      tr {
+        border-bottom: 1px solid var(--color-box-border);
+        &:first-of-type {
+          border-top: 1px solid var(--color-box-border);
+        }
+      }
+    }
+  }
+}
+
+.year-day-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+}
+
+.weekend {
+  color: #1d39c4;
+  background-color: #f0f5ff;
+}
+.holiday {
+  color: #0958d9;
+  background-color: #e6f4ff;
+}

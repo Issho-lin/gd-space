@@ -1,0 +1,25 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-04-28 15:45:08
+ * @LastEditors: liuyue
+ * @LastEditTime: 2022-07-12 14:22:27
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+.filter {
+  display: flex;
+  align-items: center;
+  height: 50px;
+  padding-left: 24px;
+  background: #ffffff;
+  border-radius: 6px;
+}
+
+:global(.darker) {
+  .filter {
+    background: #232738;
+    border: 1px solid #5089b5;
+    box-shadow: inset 0px 1px 8px 0px rgba(42, 129, 170, 0.43);
+  }
+}

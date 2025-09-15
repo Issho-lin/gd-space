@@ -1,0 +1,48 @@
+.container {
+  display: flex;
+  align-items: center;
+  // justify-content: space-between;
+  width: 100%;
+  // height: 120px;
+  margin-top: 30px;
+  :global {
+    .icon-pre_screen,
+    .icon-next_screen {
+      transform: translateY(-30px);
+      cursor: pointer;
+    }
+  }
+}
+.cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: 25%;
+  height: 160px;
+  margin-right: 10px;
+  margin-left: 10px;
+  border-radius: 4px;
+  .video {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100px;
+    overflow: hidden;
+    background-color: #191919;
+    border-radius: 4px;
+  }
+  .name {
+    margin-top: 6px;
+  }
+  .empty {
+    height: 60%;
+  }
+  .device_name {
+    position: absolute;
+    bottom: 10px;
+    left: 20px;
+    color: #ffffff;
+  }
+}

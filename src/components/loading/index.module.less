@@ -1,0 +1,18 @@
+.loading_box {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+html[theme='dark'] {
+  .loading_box {
+    background-color: rgba(1, 25, 70, 0.274);
+  }
+}

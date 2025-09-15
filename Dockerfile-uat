@@ -1,0 +1,6 @@
+FROM nginx:1.18.0
+COPY dist /usr/share/nginx/dist
+COPY zutai /usr/share/nginx/zutai
+COPY nginx-uat.conf /etc/nginx/nginx.conf
+COPY server-uat.conf /etc/nginx/conf.d/default.conf
+RUN cd /usr/share/nginx/ && chown -R root:nginx dist zutai && mkdir -p /etc/nginx/ssl

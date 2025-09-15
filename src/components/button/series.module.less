@@ -1,0 +1,35 @@
+.button-series {
+  display: flex;
+  align-items: center;
+  // height: 32px;
+}
+
+:global {
+  .button-series-overlay {
+    .ant-btn-link {
+      margin: 0 !important;
+      padding: 0 !important;
+      color: var(--color-label);
+      border-color: transparent !important;
+    }
+    .ant-dropdown-menu-item {
+      padding: 10px 24px;
+    }
+    .ant-dropdown-menu {
+      padding: 0;
+      border-radius: 6px;
+    }
+  }
+}
+.overlay-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin-left: 8px;
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+  border-radius: 4px;
+  cursor: pointer;
+}

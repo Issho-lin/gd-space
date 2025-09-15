@@ -1,0 +1,103 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-08-15 11:24:12
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-03-05 16:45:26
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+.audit-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 22px;
+  color: var(--color-theme-font);
+  font-weight: 400;
+  font-size: 14px;
+  border-radius: 4px;
+  &.pending {
+    color: #ffffff;
+    background: #f9a314;
+  }
+  &.resolve {
+    color: #ffffff;
+    background: #2ea63f;
+  }
+  &.reject {
+    color: #ffffff;
+    background: #b5b2b2;
+  }
+}
+
+.sub-dev-status {
+  display: flex;
+  align-items: center;
+  color: var(--color-theme-font);
+  &::before {
+    width: 8px;
+    height: 8px;
+    margin-right: 8px;
+    border-radius: 50%;
+    content: '';
+  }
+  &.green {
+    &::before {
+      background-color: #74e0a3;
+    }
+  }
+  &.yellow {
+    &::before {
+      background-color: #ffa944;
+    }
+  }
+  &.red {
+    &::before {
+      background-color: #ee765d;
+    }
+  }
+  &.grey {
+    color: #9a9a9a;
+    &::before {
+      background-color: #d7d7d7;
+    }
+  }
+}
+
+.run-status {
+  padding: 1px 22px;
+  font-weight: 400;
+  font-size: 14px;
+  font-family: PingFangSC-Regular, PingFang SC;
+  border-radius: 13px;
+  &.green {
+    color: #74e0a3;
+    background: #f0fff7;
+    border: 1px solid #74e0a3;
+  }
+  &.grey {
+    color: #9a9a9a;
+    background: #f8fafd;
+    border: 1px solid #9a9a9a;
+  }
+}
+html[theme=dark] {
+  .audit-status {
+    &.pending {
+      color: #ffffff;
+      background: #f9a314;
+    }
+    &.resolve {
+      color: #ffffff;
+      background: #2ea63f;
+    }
+    &.reject {
+      color: #ffffff;
+      background: #b5b2b2;
+    }
+  }
+  .run-status {
+    background: transparent;
+  }  
+}

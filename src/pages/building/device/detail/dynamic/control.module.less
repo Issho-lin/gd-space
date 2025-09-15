@@ -1,0 +1,124 @@
+.control {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 541px;
+  background: #f2f7fb;
+  .left {
+    width: percentage(194 / 790);
+    margin-right: 22px;
+    .big_card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 354px;
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0px 2px 8px 0px rgba(0, 0, 0, 0.03);
+      .icon {
+        margin-bottom: 74px;
+      }
+      .tip {
+        height: 20px;
+        margin-bottom: 36px;
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC, PingFang SC;
+        font-style: normal;
+        line-height: 20px;
+        text-align: left;
+      }
+    }
+  }
+  .right {
+    display: flex;
+    justify-content: space-between;
+    width: percentage(434 / 790);
+    .right_item {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      width: percentage(206 / 434);
+      height: 354px;
+      .small_card {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 110px;
+        padding: 0 24px;
+        background: #ffffff;
+        border-radius: 10px;
+        box-shadow: 0px 2px 8px 0px rgba(0, 0, 0, 0.03);
+        .icon {
+          width: 54px;
+          height: 54px;
+        }
+        .tip {
+          display: block;
+          margin-bottom: 40px;
+        }
+        .mode {
+          display: flex;
+          width: 80px;
+          height: 24px;
+          color: #74e0a3;
+          font-size: 13px;
+          border: 1px solid #74e0a3;
+          border-radius: 13px;
+          &.disabled {
+            > span {
+              cursor: not-allowed;
+              opacity: 0.65;
+            }
+          }
+          > span {
+            flex: 1;
+            line-height: 22px;
+            text-align: center;
+            cursor: pointer;
+            &:first-of-type {
+              border-radius: 13px 0 0 13px;
+            }
+            &:last-of-type {
+              border-radius: 0 13px 13px 0;
+            }
+            &.active {
+              color: #ffffff;
+              background-color: #74e0a3;
+            }
+          }
+          // background: #74E0A3;
+          // border-radius: 13px 0px 0px 13px;
+        }
+      }
+    }
+  }
+}
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 84px;
+  height: 84px;
+  background: #cde5f8;
+  border-radius: 50%;
+}
+html[theme='dark'] {
+  .control {
+    background: rgba(97, 153, 246, 0.12);
+    .left {
+      .big_card {
+        background: rgba(97, 153, 246, 0.2);
+      }
+    }
+    .right {
+      .small_card {
+        background: rgba(97, 153, 246, 0.2);
+      }
+    }
+    .icon {
+      background: rgba(97, 153, 246, 0.5);
+    }
+  }
+}

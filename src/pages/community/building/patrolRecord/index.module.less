@@ -1,0 +1,474 @@
+/*
+ * @Author: liuyue
+ * @Date: 2022-04-28 14:35:18
+ * @LastEditors: liuyue
+ * @LastEditTime: 2023-06-08 10:56:26
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+.patrolRecord {
+  height: 100%;
+
+  .record {
+    display: flex;
+    width: 100%;
+    height: calc(100% - 85px);
+    min-height: 740px;
+    // min-height: 660px;
+    border: 1px solid #d9d9d9;
+    border-radius: 6px;
+
+    .left {
+      display: flex;
+      flex-direction: column;
+      width: 277px;
+      height: 100%;
+      background: #f2f2f2;
+      border-radius: 6px;
+
+      :global {
+        div {
+          height: fit-content;
+        }
+      }
+
+      .inspection {
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        width: 100%;
+        height: 55px;
+        line-height: 55px;
+
+        :global {
+          .ant-btn {
+            width: 207px;
+            height: 32px;
+            color: #3b3939;
+            font-size: 14px;
+            line-height: 32px;
+            text-align: center;
+            background: #ffffff;
+            border: 1px solid #d9d9d9;
+            border-radius: 4px;
+          }
+        }
+      }
+
+      .baseInfo {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        width: 100%;
+        height: 66px;
+        margin-top: 23px;
+        margin-bottom: 6px;
+        padding-left: 36px;
+
+        .total {
+          margin-bottom: 6px;
+          color: #3b3939;
+          font-weight: 400;
+          font-size: 13px;
+          font-family: PingFangSC-Regular, PingFang SC;
+
+          .num {
+            font-weight: 600;
+            font-size: 16px;
+          }
+        }
+
+        .detailed {
+          display: flex;
+          align-items: center;
+          color: #3b3939;
+          font-weight: 400;
+          font-size: 13px;
+          font-family: PingFangSC-Regular, PingFang SC;
+
+          .error {
+            margin-right: 30px;
+          }
+
+          .error,
+          .nomal {
+            .point {
+              display: inline-block;
+              width: 6px;
+              height: 6px;
+              vertical-align: middle;
+              background: #ff4446;
+              border-radius: 6px;
+            }
+          }
+
+          .nomal {
+            .point {
+              background: #2ea63f;
+            }
+          }
+        }
+      }
+
+      .list {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding-top: 8px;
+        padding-bottom: 8px;
+        .customScrollBar(0px, #c3cbda, transparent);
+
+        .item {
+          position: relative;
+          margin-left: 10px;
+          background: #f2f2f2;
+          border-radius: 8px 0px 0px 8px;
+          cursor: pointer;
+
+          .main {
+            position: relative;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            width: 269px;
+            height: 96px;
+            padding: 10px 15px 10px 24px;
+
+            &::after {
+              position: absolute;
+              bottom: 0;
+              left: 9px;
+              display: block;
+              width: 245px;
+              height: 1px;
+              background: #e4e2e2;
+              content: '';
+            }
+
+            .name {
+              width: 175px;
+              overflow: hidden;
+              color: #3b3939;
+              font-weight: 600;
+              font-size: 14px;
+              font-family: PingFangSC-Semibold, PingFang SC;
+              white-space: nowrap;
+              text-overflow: ellipsis;
+              word-break: break-all;
+
+              :global {
+                .iconfont {
+                  margin-right: 6px;
+                  font-weight: 400;
+                  font-size: 16px;
+                }
+              }
+            }
+
+            .type,
+            .time {
+              color: #908f8f;
+              font-weight: 400;
+              font-size: 12px;
+              font-family: PingFangSC-Regular, PingFang SC;
+            }
+
+            .errorStatus,
+            .nomalStatus {
+              position: absolute;
+              top: 15px;
+              right: 15px;
+              width: 51px;
+              height: 24px;
+              color: #ff4446;
+              font-weight: 400;
+              font-size: 14px;
+              font-family: PingFangSC-Regular, PingFang SC;
+              text-align: center;
+              border: 1px solid rgba(255, 68, 70, 0.4);
+              border-radius: 13px;
+
+              .point {
+                display: inline-block;
+                width: 6px;
+                height: 6px;
+                margin-right: 3px;
+                vertical-align: middle;
+                background: #ff4446;
+                border-radius: 6px;
+              }
+            }
+
+            .nomalStatus {
+              color: #2ea63f;
+              border: 1px solid rgba(46, 166, 63, 0.4);
+            }
+          }
+
+          &.item_select {
+            background: #ffffff;
+
+            &::after {
+              position: absolute;
+              top: -8px;
+              right: 0px;
+              z-index: 2;
+              display: block;
+              width: 8px;
+              height: 8px;
+              background-color: #fff;
+              transform: unset;
+              content: '';
+              pointer-events: none;
+            }
+
+            &::before {
+              position: absolute;
+              right: 0;
+              bottom: -8px;
+              z-index: 2;
+              display: block;
+              width: 8px;
+              height: 8px;
+              background-color: #fff;
+              transform: unset;
+              content: '';
+              pointer-events: none;
+            }
+
+            .main {
+              &::after {
+                position: absolute;
+                top: 0px;
+                left: 100%;
+                z-index: 1;
+                z-index: 3;
+                display: block;
+                width: 16px;
+                height: 16px;
+                background-color: #f2f2f2;
+                border-radius: 100%;
+                transform: translate(-113%, -100%);
+                content: '';
+                pointer-events: none;
+              }
+
+              &::before {
+                position: absolute;
+                right: 0;
+                bottom: 0px;
+                z-index: 1;
+                z-index: 3;
+                display: block;
+                width: 16px;
+                height: 16px;
+                background-color: #f2f2f2;
+                border-radius: 100%;
+                transform: translate(-13%, 100%);
+                content: '';
+                pointer-events: none;
+              }
+            }
+          }
+
+          // &:nth-last-of-type(1) {
+          //   &.item_select {
+          //     &::before {
+          //       width: 0;
+          //       height: 0;
+          //     }
+
+          //     .main {
+          //       &::before {
+          //         width: 0;
+          //         height: 0;
+          //       }
+          //     }
+          //   }
+          // }
+        }
+
+        .nodata {
+          margin-top: 30px;
+        }
+      }
+    }
+
+    .right {
+      position: relative;
+      flex: 1;
+      padding: 27px 23px;
+      overflow: hidden;
+
+      .title {
+        margin-bottom: 20px;
+        color: #3b3939;
+        font-weight: 600;
+        font-size: 18px;
+        font-family: PingFangSC-Semibold, PingFang SC;
+
+        :global {
+          .iconfont {
+            margin-right: 6px;
+            font-weight: 400;
+            font-size: 19px !important;
+          }
+        }
+      }
+
+      .baseInfo {
+        display: flex;
+        margin-bottom: 13px;
+
+        .item {
+          margin-right: 113px;
+          color: #908f8f;
+          font-weight: 400;
+          font-size: 14px;
+          font-family: PingFangSC-Regular, PingFang SC;
+
+          .num,
+          .errorNum {
+            color: #3b3939;
+            font-weight: 600;
+            font-size: 16px;
+            font-family: PingFangSC-Semibold, PingFang SC;
+          }
+
+          .errorNum {
+            color: #f46143;
+          }
+
+          &:nth-last-of-type(1) {
+            margin-right: 0;
+          }
+        }
+      }
+
+      :global {
+        .ant-table-body {
+          .customScrollBar(6px, #5e6878, #232738);
+          .customScrollXBar(6px, #5e6878, #232738);
+        }
+      }
+    }
+  }
+}
+
+:global(.darker) {
+  .record {
+    border: 1px solid #475774;
+
+    .left {
+      background: #373c4e;
+
+      .inspection {
+        :global {
+          .ant-btn {
+            color: #ffffff !important;
+            background: linear-gradient(180deg, #80b1e5 0%, #6c9bcf 100%) !important;
+            border: 1px solid #9acef0 !important;
+          }
+        }
+      }
+
+      .baseInfo .total {
+        color: #c4d4ec;
+
+        .num {
+          color: #5bb6f0;
+        }
+      }
+
+      .baseInfo .detailed {
+        color: #c4d4ec;
+      }
+
+      .list {
+        .item {
+          background: #373c4e;
+
+          .main {
+            &::after {
+              background: #43637e !important;
+            }
+          }
+
+          .name {
+            color: #c4d4ec !important;
+          }
+
+          .type,
+          .time {
+            color: #bfc1cb;
+          }
+        }
+
+        .item_select {
+          background: #232738 !important;
+
+          &::after {
+            background-color: #232738 !important;
+          }
+
+          &::before {
+            background-color: #232738 !important;
+          }
+
+          .main {
+            &::after {
+              background-color: #373c4e !important;
+            }
+
+            &::before {
+              background-color: #373c4e !important;
+            }
+          }
+
+          .name {
+            color: #ffffff !important;
+          }
+        }
+      }
+    }
+
+    .right {
+      .title {
+        color: #ffffff;
+      }
+
+      .baseInfo .item {
+        color: #bfc1cb;
+
+        .num {
+          color: #5bb6f0;
+        }
+      }
+    }
+  }
+}
+
+:global(.darker) {
+  .patrolRecord {
+    :global {
+      .ant-table-thead
+        > tr
+        > th:not(:last-child):not(.ant-table-selection-column):not(.ant-table-row-expand-icon-cell):not([colspan])::before {
+        position: absolute;
+        top: 50%;
+        right: 0;
+        z-index: 999;
+        width: 3px;
+        height: 232px;
+        background: #364262 !important;
+        transform: translateY(-50%);
+        transition: background-color 0.3s;
+        content: '';
+      }
+    }
+  }
+}

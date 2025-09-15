@@ -1,0 +1,168 @@
+/*
+ * @Author: linqibin
+ * @Date: 2021-12-08 11:11:34
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-03-07 14:55:47
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+.add-form {
+  :global {
+    .ant-radio-wrapper {
+      margin-right: 40px !important;
+    }
+    .ant-form {
+      > .ant-row {
+        &:first-of-type {
+          padding-left: 22px;
+        }
+      }
+      .ant-input-group {
+        .ant-input {
+          border-top-right-radius: 0 !important;
+          border-bottom-right-radius: 0 !important;
+        }
+      }
+    }
+  }
+  .line {
+    width: 638px;
+    height: 1px;
+    margin-bottom: 10px;
+    margin-left: 14px;
+    background-color: var(--color-hr-border);
+  }
+  .remove {
+    margin-bottom: 5px;
+    padding-right: 30px;
+    line-height: 22px;
+    text-align: right;
+    i {
+      cursor: pointer;
+    }
+  }
+}
+
+.edit-form {
+  .title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    // padding-left: 30px;
+    color: var(--color-h3);
+    font-weight: 600;
+    font-size: 14px;
+    font-family: PingFangSC-Semibold, PingFang SC;
+  }
+  .house-form {
+    width: 578px;
+    margin-top: 16px;
+    margin-bottom: 30px;
+    padding: 24px 24px 0;
+    border: 1px solid var(--color-box-border);
+    &.is-text {
+      padding-bottom: 24px;
+      :global {
+        .ant-form-item {
+          margin-bottom: 5px !important;
+        }
+      }
+    }
+    :global {
+      .ant-input-group {
+        .ant-input {
+          border-top-right-radius: 0 !important;
+          border-bottom-right-radius: 0 !important;
+        }
+      }
+      .ant-form-item {
+        margin-bottom: 16px !important;
+        &.ant-form-item-has-error {
+          margin-bottom: 0 !important;
+        }
+      }
+    }
+  }
+  .resident-edit {
+    .resident-info {
+      .resident-card {
+        width: 578px;
+        height: 119px;
+        margin-top: 12px;
+        background: var(--color-drawer-card);
+      }
+    }
+    .resident-form {
+      margin-top: 16px;
+      .form-item {
+        width: 578px;
+        margin-bottom: 12px;
+        padding-top: 10px;
+        padding-left: 16px;
+        background: var(--color-drawer-card);
+        .remove {
+          margin-bottom: 5px;
+          padding-right: 10px;
+          line-height: 22px;
+          text-align: right;
+          i {
+            cursor: pointer;
+          }
+        }
+        :global {
+          .ant-form-item {
+            &.ant-form-item-has-error {
+              margin-bottom: 8px !important;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .edit-icon {
+    margin-right: 8px;
+  }
+
+  .is-text {
+    .form-item {
+      padding-top: 20px !important;
+      padding-bottom: 20px;
+    }
+    :global {
+      .ant-form-item {
+        margin-bottom: 5px;
+      }
+    }
+  }
+}
+
+.button-item {
+  margin-top: 8px;
+
+  button {
+    i {
+      font-weight: 500;
+      font-size: 12px;
+    }
+  }
+}
+html[theme='light'] {
+  .button-item {
+    button:not([disabled]) {
+      color: #f78d5c;
+      background-color: #fff;
+      border-color: #f78d5c;
+    }
+  }
+}
+html[theme='dark'] {
+  .button-item {
+    button:not([disabled]) {
+      color: var(--color-primary) !important;
+      background-color: transparent;
+      border-color: var(--color-primary);
+    }
+  }
+}

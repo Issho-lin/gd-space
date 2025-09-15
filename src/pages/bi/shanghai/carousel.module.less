@@ -1,0 +1,117 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-03-30 16:58:23
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-12-31 10:20:11
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+html[theme='light'] {
+  .split_header {
+    --color-header-bg: #ffffff;
+  }
+  .content {
+    --color-content-bg: rgba(0, 0, 0, 0.5);
+  }
+}
+
+html[theme='dark'] {
+  .split_header {
+    --color-header-bg: var(--color-main-card);
+    :global {
+      .iconfont {
+        color: #3358c9 !important;
+      }
+    }
+  }
+  .content {
+    --color-content-bg: #0d2464;
+  }
+}
+
+.split_header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  padding-right: 24px;
+  padding-left: 20px;
+  color: var(--color-h3);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  background-color: var(--color-header-bg);
+  .icons {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    :global {
+      .iconfont {
+        margin-left: 24px;
+        cursor: pointer;
+      }
+    }
+  }
+}
+.content {
+  padding: 0 !important;
+  background-color: var(--color-content-bg) !important;
+  .hideScrollBar();
+  &.full-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 99;
+    width: 100vw;
+    height: 100vh !important;
+    margin-top: 0 !important;
+    margin-left: 0 !important;
+    border-radius: 0;
+  }
+}
+
+:global {
+  #split-screen-content {
+    width: 100% !important;
+  }
+}
+
+.cell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  .empty {
+    height: 107px;
+  }
+  .device_name {
+    position: absolute;
+    bottom: 10px;
+    left: 20px;
+    color: #ffffff;
+  }
+}
+
+.full-layout {
+  height: calc(100vh - 54px) !important;
+  margin: 0 !important;
+  border-radius: 0;
+}
+
+.header {
+  position: relative !important;
+  z-index: unset !important;
+}
+
+html[theme='light'] {
+  .back {
+    --color-font: #2e78fe;
+    --color-bg: #e2e9f7;
+    --color-transparent: #ffffff;
+  }
+}

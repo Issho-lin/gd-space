@@ -1,0 +1,41 @@
+@import url('@/style/mixins.less');
+
+.layout-with-top {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  height: calc(100vh - 64px - 32px);
+  margin: 16px;
+  padding: 20px 0;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 4px 3px 11px 2px rgba(0, 0, 0, 0.04);
+  .hideScrollBar();
+}
+
+.top {
+  padding-right: 20px;
+  padding-left: 20px;
+}
+
+.mainContent {
+  flex: 1;
+  width: 100%;
+  padding: 40px 20px 20px;
+  background-color: #fff;
+  border-radius: 6px;
+  .customScrollBar();
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+.noGap {
+  .mainContent {
+    margin-top: 0;
+    border-radius: 0;
+    .content {
+      border-radius: 0 !important;
+    }
+  }
+}

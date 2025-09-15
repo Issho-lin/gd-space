@@ -1,0 +1,200 @@
+.report {
+  height: fit-content;
+
+  .top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    //padding: 0 75px 0 33px;
+    width: 1160px;
+    height: 50px;
+    margin: auto;
+
+    :global {
+      .iconfont {
+        cursor: pointer;
+      }
+
+      // .ant-btn {
+      //   // width: 84px;
+      //   height: 30px;
+      //   color: #403e3e;
+      //   font-weight: 400;
+      //   font-size: 14px;
+      //   font-family: PingFangSC-Regular, PingFang SC;
+      //   line-height: 30px;
+      //   text-align: center;
+      //   background: #ffffff;
+      //   border: 1px solid #bfbfbf;
+      //   border-radius: 6px;
+      // }
+    }
+
+    .title {
+      display: flex;
+      align-items: center;
+
+      span {
+        margin-left: 6px;
+        color: #3b3939;
+        font-weight: 400;
+        font-size: 16px;
+        font-family: PingFangSC-Regular, PingFang SC;
+      }
+
+      :global {
+        .icon-back {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 23px;
+          height: 23px;
+          background: #ffe9e5;
+          border-radius: 50%;
+          cursor: pointer;
+        }
+      }
+    }
+  }
+
+  .main {
+    // width: auto;
+    width: 1160px;
+    height: fit-content;
+    min-height: 760px;
+    // margin: 0 75px;
+    margin: auto;
+    margin-bottom: 16px;
+    padding: 0 70px 20px;
+    border: 1px solid #d4d4d4;
+
+    .title {
+      width: 100%;
+      height: 110px;
+      color: #3b3939;
+      font-weight: 600;
+      font-size: 20px;
+      font-family: PingFangSC-Semibold, PingFang SC;
+      line-height: 118px;
+      text-align: center;
+    }
+
+    .top {
+      width: 100%;
+      height: fit-content;
+      margin: auto;
+      padding: 0 0 10px 0;
+      color: #3b3939;
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      border-bottom: 1px solid #efefef;
+    }
+
+    .center {
+      display: flex;
+      align-items: center;
+      height: 125px;
+
+      .info {
+        flex: 1;
+
+        .item {
+          display: flex;
+
+          .label {
+            width: 70px;
+            color: #757171;
+            font-weight: 400;
+            font-size: 14px;
+            font-family: PingFangSC-Regular, PingFang SC;
+            text-align: right;
+          }
+
+          .value {
+            flex: 1;
+            color: #3b3939;
+            font-weight: 400;
+            font-size: 14px;
+            font-family: PingFangSC-Regular, PingFang SC;
+          }
+
+          &:nth-of-type(1) {
+            margin-bottom: 10px;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 1380px) {
+  .report {
+    .main,
+    .top {
+      width: 900px;
+    }
+  }
+}
+
+:global(.darker) {
+  .report .top .title span {
+    color: #c4d4ec;
+  }
+
+  .report .main {
+    background: #ffffff;
+    border: 1px solid #d4d4d4;
+  }
+
+  .report .top .title :global .icon-back {
+    color: #fff !important;
+    background: #7bb3da !important;
+  }
+
+  .report {
+    :global {
+      .ant-table-row {
+        background: #eeeded !important;
+        border-bottom: 1px solid #d4d4d4;
+      }
+
+      .ant-table-thead > tr > th {
+        color: #757171;
+        background: #eeeded !important;
+        border-bottom: 1px solid #d4d4d4;
+      }
+
+      .ant-table-tbody > tr.ant-table-row:hover > td {
+        background: #fafafa;
+      }
+
+      .ant-table-tbody > tr > td {
+        color: #3b3939;
+        background: #ffffff;
+        border-bottom: 1px solid #d4d4d4;
+      }
+
+      .ant-table-thead
+        > tr
+        > th:not(:last-child):not(.ant-table-selection-column):not(.ant-table-row-expand-icon-cell):not([colspan])::before {
+        background: #eeeded !important;
+      }
+
+      .ant-table-tbody > tr.ant-table-placeholder:hover > td {
+        background: #fafafa;
+      }
+
+      .ant-empty .ant-empty-image {
+        width: unset !important;
+        height: unset !important;
+        margin: auto;
+        background: unset !important;
+      }
+
+      .ant-empty .ant-empty-image svg {
+        display: block !important;
+      }
+    }
+  }
+}

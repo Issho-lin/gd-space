@@ -1,0 +1,78 @@
+.radio-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  min-width: 40px;
+  min-height: 32px;
+  margin-bottom: 10px;
+  padding: 0 12px;
+  overflow: hidden;
+  color: #6b9df1;
+  font-weight: 400;
+
+  font-size: 12px;
+  font-family: PingFangSC-Regular, PingFang SC;
+
+  white-space: nowrap;
+  background: #f3f8ff;
+  border: 1px solid #f3f8ff;
+  border-radius: 6px;
+
+  cursor: pointer;
+}
+
+.active {
+  border: 1px solid #6b9df1;
+
+  &::after {
+    position: absolute;
+    right: -16px;
+    bottom: -2px;
+    z-index: 1;
+    display: block;
+    width: 36px;
+    height: 14px;
+    background: #6b9df1;
+    transform: rotate(135deg);
+    content: '';
+  }
+
+  .icon {
+    position: absolute;
+    right: -1px;
+    bottom: -5px;
+    z-index: 2;
+    transform: scale(0.7);
+  }
+}
+
+html[theme='dark'] {
+  .radio-card {
+    color: #ffffff;
+
+    background: #0d1b61;
+
+    border: 1px solid rgba(46, 126, 254, 0.47);
+  }
+
+  .active {
+    // background: linear-gradient(180deg, #2e78fe 0%, #2e7cfd 100%);
+
+    border: 2px solid var(--color-primary);
+
+    &::after {
+      background-color: var(--color-primary);
+    }
+
+    :global {
+      .iconfont {
+        color: #ffffff !important;
+      }
+      .icon-confirm {
+        color: #ffffff !important;
+      }
+    }
+  }
+}

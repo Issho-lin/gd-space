@@ -1,0 +1,134 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-03-21 21:56:10
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-03-26 10:28:21
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+@contentWidth: 1440 - 170 - 22;
+
+.park-overview {
+  .hideScrollBar();
+}
+
+.bg {
+  position: relative;
+  // padding-top: 30px;
+  // background: var(--color-main-bg);
+  // border-radius: 12px;
+  // box-shadow: 3px 2px 7px 0px rgba(0, 0, 0, 0.05);
+}
+
+.top {
+  display: flex;
+  width: 100%;
+  height: 120px;
+  margin-bottom: 36px;
+}
+
+.left {
+  display: inline-block;
+  width: calc(((100% - 64px) / 5) * 2 + 16px);
+  height: calc(100% - 156px);
+  // margin-right: 16px;
+  vertical-align: top;
+
+  .l-top {
+    width: 100%;
+    // height: calc((100% - 16px) * 0.55);
+    height: percentage(358 / 721);
+    min-height: 304px;
+    // min-height: 340px;
+    // margin-bottom: 16px;
+    border-right: 1px solid var(--color-hr-border);
+    border-bottom: 1px solid var(--color-hr-border);
+    .bg;
+  }
+
+  .l-bottom {
+    width: 100%;
+    height: percentage(361 / 721);
+    min-height: 306px;
+    padding-top: 28px;
+    // min-height: 290px;
+    border-right: 1px solid var(--color-hr-border);
+    .bg;
+  }
+}
+
+.right {
+  display: inline-block;
+  width: calc(((100% - 64px) / 5) * 3 + 32px);
+  height: calc(100% - 156px);
+
+  .r-top {
+    width: 100%;
+    height: percentage(358 / 721);
+    min-height: 304px;
+    padding-top: 28px;
+    // min-height: 340px;
+    // margin-bottom: 16px;
+    border-bottom: 1px solid var(--color-hr-border);
+
+    .bg;
+
+    .incontent {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: calc(100% - 30px);
+    }
+
+    .pay-static {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 35%;
+      height: 100%;
+
+      .subtitle {
+        margin-top: 30px;
+        color: var(--color-label);
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC-Regular, PingFang SC;
+      }
+    }
+
+    .income-chart {
+      width: 65%;
+      height: 100%;
+    }
+  }
+
+  .r-bottom,
+  .r-b-right {
+    display: flex;
+    width: 100%;
+    height: percentage(361 / 721);
+    min-height: 306px;
+    // min-height: 290px;
+
+    .r-b-left,
+    .r-b-right {
+      width: 50%;
+      height: 100%;
+      padding-top: 28px;
+      .bg;
+    }
+    .r-b-right {
+      flex-direction: column;
+    }
+
+    .r-b-left {
+      // margin-right: 16px;
+      border-right: 1px solid var(--color-hr-border);
+    }
+  }
+}

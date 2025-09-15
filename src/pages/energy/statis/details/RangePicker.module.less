@@ -1,0 +1,25 @@
+.range_picker {
+  height: 32px;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  transition: border 0.2s, box-shadow 0.2s, background 0.2s;
+  &:hover {
+    border-color: #f77d5c;
+  }
+  &:focus {
+    border-color: #ea5532;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.01);
+  }
+}
+html[theme='dark'] {
+  .range_picker {
+    border-color: #2c4cae;
+    &:hover {
+      border-color: #f77d5c;
+    }
+    &:focus {
+      border-color: #ca4b2e;
+      box-shadow: 0 0 0 1px #ea5532;
+    }
+  }
+}

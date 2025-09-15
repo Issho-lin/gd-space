@@ -1,0 +1,26 @@
+html[theme='light'] {
+  .upload-button,
+  .upload-button:focus {
+    height: 32px;
+    background: #fef2f0;
+    border: 1px dashed #f46143;
+    border-radius: 6px;
+    > span {
+      margin-left: 0 !important;
+      color: #f46143;
+    }
+  }
+}
+html[theme='dark'] {
+  .upload-button,
+  .upload-button:focus {
+    height: 32px;
+    background: transparent;
+    border: 1px dashed var(--color-primary);
+    border-radius: 6px;
+    > span {
+      margin-left: 0 !important;
+      color: var(--color-primary);
+    }
+  }
+}

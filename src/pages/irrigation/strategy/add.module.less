@@ -1,0 +1,73 @@
+html[theme='light'] {
+  .content-box {
+    --color-bg: #ffffff;
+    --color-border: #d9d9d9;
+    --color-title-bg: #f2f7fb;
+  }
+}
+
+html[theme='dark'] {
+  .content-box {
+    --color-bg: transparent;
+    --color-border: var(--color-hr-border);
+    --color-title-bg: #1a3790;
+  }
+}
+
+.content-box {
+  width: 100%;
+  min-height: 280px;
+  margin-bottom: 14px;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  .title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 46px;
+    padding: 0 18px 0 26px;
+    color: var(--color-h3);
+    font-weight: 500;
+    font-size: 14px;
+    font-family: PingFangSC-Medium, PingFang SC;
+    background: var(--color-title-bg);
+    border-radius: 4px 4px 0px 0px;
+  }
+  .content {
+    padding-top: 30px;
+    padding-right: 20px;
+    padding-bottom: 30px;
+    padding-left: 10px;
+    :global {
+      .ant-form-item-required {
+        &::before {
+          display: none !important;
+        }
+      }
+    }
+  }
+  .delete {
+    margin-right: 4px;
+  }
+  .delete-icon {
+    display: inline-block;
+    margin-top: 6px;
+    margin-left: 10px;
+    color: #2f73e6;
+    cursor: pointer;
+  }
+  :global {
+    .ant-checkbox-wrapper {
+      margin-left: 24px;
+      // margin-bottom: 10px;
+      &:first-of-type,
+      &:nth-of-type(6) {
+        margin-left: 0;
+      }
+      &:nth-of-type(-n + 5) {
+        margin-bottom: 14px;
+      }
+    }
+  }
+}

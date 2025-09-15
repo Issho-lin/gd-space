@@ -1,0 +1,177 @@
+@import url('~@/style/mixins.less');
+.panel {
+  position: fixed;
+  right: 8px;
+  bottom: 13px;
+  z-index: 9;
+  width: 428px;
+  height: 69px;
+  padding: 0 1px 0 24px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 3px 4px 12px 0px rgba(0, 0, 0, 0.17);
+
+  :global {
+    .ant-progress-bg {
+      height: 4px !important;
+    }
+  }
+
+  .allInfo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+    padding-right: 24px;
+
+    .status {
+      display: flex;
+      align-items: center;
+      color: #333333;
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+
+      .icon {
+        position: relative;
+        width: 28px;
+        height: 28px;
+        margin-right: 11px;
+        background-image: url('~@/assets/img/uploadPanel/loading_bg.png');
+        background-repeat: no-repeat;
+        background-size: contain;
+
+        &::after {
+          position: absolute;
+          top: 0;
+          left: 0;
+          display: inline-block;
+
+          width: 28px;
+          height: 28px;
+          background-image: url('~@/assets/img/uploadPanel/loading_upper.png');
+          background-repeat: no-repeat;
+          background-size: contain;
+
+          animation: rotate 2s linear infinite;
+          content: '';
+        }
+
+        &.completed {
+          background-image: url('~@/assets/img/uploadPanel/completed.png');
+
+          &::after {
+            display: none;
+          }
+        }
+      }
+    }
+
+    .operate {
+      display: flex;
+
+      .item {
+        width: 24px;
+        height: 24px;
+        margin-left: 25px;
+        background-repeat: no-repeat;
+        background-size: contain;
+        cursor: pointer;
+        transition: background 300ms linear;
+
+        &.suspende {
+          background-image: url('~@/assets/img/uploadPanel/suspende.png');
+
+          &:hover {
+            background-image: url('~@/assets/img/uploadPanel/suspende_hover.png');
+          }
+        }
+
+        &.unfold {
+          background-image: url('~@/assets/img/uploadPanel/unfold.png');
+
+          &:hover {
+            background-image: url('~@/assets/img/uploadPanel/unfold_hover.png');
+          }
+        }
+
+        &.start {
+          background-image: url('~@/assets/img/uploadPanel/start.png');
+
+          &:hover {
+            background-image: url('~@/assets/img/uploadPanel/start_hover.png');
+          }
+        }
+
+        &.cancelAndClose,
+        &.close {
+          background-image: url('~@/assets/img/uploadPanel/close.png');
+
+          &:hover {
+            background-image: url('~@/assets/img/uploadPanel/close_hover.png');
+          }
+        }
+      }
+    }
+
+    .progress {
+      position: absolute;
+      bottom: 0;
+      width: calc(100% - 40px);
+    }
+  }
+
+  .fileDetail,
+  .tip {
+    display: none;
+  }
+
+  &.unfold {
+    height: calc(100% - 113px);
+
+    .allInfo {
+      .progress {
+        display: none;
+      }
+
+      .operate .item {
+        &.unfold {
+          background-image: url('~@/assets/img/uploadPanel/fold.png');
+
+          &:hover {
+            background-image: url('~@/assets/img/uploadPanel/fold_hover.png');
+          }
+        }
+      }
+    }
+
+    .fileDetail {
+      display: block;
+
+      max-height: calc(100% - 100px);
+      margin-top: 8px;
+      overflow-y: auto;
+      .customScrollBar(4px);
+    }
+
+    .tip {
+      display: block;
+      margin-top: 26px;
+      color: #999999;
+      font-weight: 400;
+      font-size: 12px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      text-align: center;
+    }
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(-360deg);
+  }
+}

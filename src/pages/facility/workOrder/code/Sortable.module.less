@@ -1,0 +1,31 @@
+.before {
+  position: relative;
+  &::before {
+    position: absolute;
+    top: 0;
+    left: -8px;
+    z-index: 3;
+    width: 2px;
+    height: 100%;
+    background-color: #4f7aff;
+    content: '';
+  }
+}
+.after {
+  position: relative;
+  &::after {
+    position: absolute;
+    top: 0;
+    right: -8px;
+    z-index: 5;
+    width: 2px;
+    height: 100%;
+    background-color: #4f7aff;
+    content: '';
+  }
+}
+
+.drag-item {
+  margin-right: 16px;
+  margin-bottom: 16px;
+}

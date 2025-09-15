@@ -1,0 +1,44 @@
+@import url('~@/style/mixins.less');
+
+.time-slot-selector {
+  display: flex;
+  flex-direction: column;
+  max-width: 80%;
+  margin: auto;
+  margin-top: 40px;
+  user-select: none; /* 禁止文字选中 */
+  .customScrollXBar(6px, #c5dff8, transparent);
+}
+
+.time-labels,
+.time-slots {
+  display: flex;
+  flex-direction: row;
+}
+
+.time-label,
+.time-slot {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  min-width: 100px;
+  height: 30px;
+  padding: 0 10px;
+  color: #757171;
+  border: 1px solid #e6f0f8;
+}
+
+.time-slot {
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.time-slot.booked {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.time-slot.selected {
+  background-color: rgb(42, 100, 201);
+}

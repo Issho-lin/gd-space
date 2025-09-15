@@ -1,0 +1,234 @@
+/*
+ * @Author: linqibin
+ * @Date: 2021-12-14 09:57:32
+ * @LastEditors: liuyue
+ * @LastEditTime: 2025-01-23 15:23:23
+ * @Description:
+ *
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved.
+ */
+@import url('~@/style/mixins.less');
+
+html[theme='light'] {
+  .header-tool {
+    --color-text: #333333;
+    --color-arrow: #33b9fb;
+  }
+}
+
+html[theme='dark'] {
+  .header-tool {
+    --color-text: #dbd9d9;
+    --color-arrow: #dbd9d9;
+  }
+}
+
+.header-tool {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  color: var(--color-text);
+  :global {
+    .ant-btn {
+      margin-right: 15px;
+      color: #2f88fd !important;
+      font-size: 14px;
+      background: #ffffff !important;
+      border: 1px solid rgba(47, 136, 253, 0.5) !important;
+      border-radius: 6px;
+
+      span {
+        margin-left: 3px;
+        font-weight: 600;
+      }
+      &:nth-of-type(2) {
+        position: relative;
+        margin-right: 30px;
+        &::after {
+          position: absolute;
+          top: 2px;
+          left: calc(100% + 8px);
+          display: inline-block;
+          width: 1px;
+          height: 25px;
+          margin-left: 10px;
+          background: rgba(215, 215, 215, 0.85);
+          content: '';
+        }
+      }
+    }
+  }
+  .tool-icon {
+    height: 54px;
+    margin-right: 20px;
+    font-size: 20px !important;
+    line-height: 54px;
+    cursor: pointer;
+    &.active {
+      color: #e76631;
+    }
+  }
+  .tool-out-icon {
+    height: 54px;
+    margin-right: 20px;
+    font-weight: 300;
+    font-size: 18px !important;
+    line-height: 54px;
+    cursor: pointer;
+    &.active {
+      color: #e76631;
+    }
+  }
+  .tool-icon-notify {
+    color: var(--color-text);
+    font-size: 20px !important;
+    cursor: pointer;
+    &.active {
+      color: #e76631;
+    }
+  }
+  a {
+    height: 54px;
+    margin-right: 20px;
+    line-height: 57px;
+    .tool-icon {
+      margin-right: 0;
+      color: var(--color-text);
+    }
+  }
+  .username {
+    display: flex;
+    height: 54px;
+    margin-left: 10px;
+    font-size: 14px;
+    line-height: 54px;
+    cursor: pointer;
+    .text {
+      max-width: 130px;
+      margin-right: 10px;
+      .lineEllipsis();
+      @media screen and (max-width: 1670px) {
+        max-width: 110px;
+      }
+      @media screen and (max-width: 1500px) {
+        max-width: 70px;
+      }
+    }
+    .arrow {
+      color: var(--color-arrow);
+    }
+  }
+}
+
+:global {
+  .user-overlay {
+    width: 189px;
+    .ant-dropdown-menu {
+      border-radius: 6px;
+      .ant-dropdown-menu-item {
+        padding: 13px 0 13px 25px;
+        line-height: 20px;
+        .ant-dropdown-menu-title-content {
+          a,
+          div {
+            color: var(--color-label);
+            font-size: 14px;
+          }
+        }
+        .ant-dropdown-menu-item-icon {
+          margin-right: 12px;
+          color: var(--color-label);
+        }
+      }
+    }
+  }
+}
+
+.skin {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  &_checked {
+    display: none;
+  }
+  &_name {
+    margin-top: 10px;
+  }
+  &.active {
+    img {
+      border: 3px solid #f46143;
+    }
+    .skin_checked {
+      position: absolute;
+      right: 19px;
+      bottom: 25px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 16px;
+      height: 16px;
+      color: #ffffff;
+      font-weight: 600;
+      background: #f46143;
+      border-radius: 50%;
+    }
+  }
+}
+
+.guide {
+  // border-bottom: 1px dashed rgba(255, 255, 255, 0.6);
+  position: relative;
+  margin-bottom: 10px;
+  padding: 20px !important;
+  &::after {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 157px;
+    height: 0;
+    border-bottom: 1px dashed rgba(151, 151, 151, 0.37);
+    transform: translateX(-50%);
+    content: '';
+  }
+  .button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    // width: 150px;
+    height: 36px;
+    color: var(--color-label);
+    font-weight: 500;
+    font-size: 14px;
+    font-family: PingFangSC-Semibold, PingFang SC;
+    border: 1px solid var(--color-label);
+    border-radius: 6px;
+    .icon {
+      margin-right: 6px;
+    }
+  }
+}
+
+html[theme='dark'] {
+  .header-tool {
+    :global {
+      .ant-btn {
+        color: #ffffff !important;
+        background: #2f88fd !important;
+        border: 1px solid rgba(47, 136, 253, 0.5) !important;
+
+        .iconfont {
+          color: #ffffff !important;
+        }
+      }
+    }
+  }
+  .guide {
+    .button {
+      color: #31a3fc;
+      background: linear-gradient(90deg, #33c1fb 0%, #2e78fe 100%);
+      border: none;
+    }
+  }
+}

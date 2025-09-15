@@ -1,0 +1,97 @@
+:global {
+  .meeting-components-time-select {
+    margin-top: 36px;
+    padding: 0 158px;
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-left: 8px;
+      .label {
+        height: 21px;
+        color: #333333;
+        font-weight: 500;
+        font-size: 14px;
+        font-family: PingFangSC, PingFang SC;
+        font-style: normal;
+        line-height: 21px;
+        text-align: center;
+      }
+      .legend {
+        display: flex;
+        align-items: center;
+        height: 21px;
+        color: #333333;
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC, PingFang SC;
+        font-style: normal;
+        text-align: center;
+        &-item {
+          display: flex;
+          align-items: center;
+          margin-left: 38px;
+          &::before {
+            width: 16px;
+            height: 16px;
+            margin-right: 16px;
+            background: #dfdfdf;
+            content: '';
+          }
+          &.my-item {
+            &::before {
+              background: #ef6f48;
+            }
+          }
+        }
+      }
+    }
+    .body {
+      display: flex;
+      height: auto;
+      margin-top: 14px;
+      background: #ffffff;
+      border: 1px solid #f1f1f1;
+      &-title {
+        display: flex;
+        align-items: center;
+        box-sizing: border-box;
+        width: 70px;
+        height: auto;
+        padding: 10px;
+        color: #333333;
+        font-weight: 600;
+        font-size: 14px;
+        font-family: PingFangSC, PingFang SC;
+        font-style: normal;
+        text-align: center;
+        background: #f1f1f1;
+      }
+      &-content {
+        display: grid;
+        flex: 1;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+        .item {
+          height: 40px;
+          margin-bottom: -1px;
+          color: #333333;
+          font-weight: 400;
+          font-size: 14px;
+          font-family: PingFangSC, PingFang SC;
+          font-style: normal;
+          line-height: 40px;
+          text-align: center;
+          border-bottom: 1px solid #f1f1f1;
+          cursor: pointer;
+          &.disabled {
+            background-color: #dfdfdf;
+          }
+          &.selected {
+            color: #ffffff;
+            background-color: #ef6f48;
+          }
+        }
+      }
+    }
+  }
+}

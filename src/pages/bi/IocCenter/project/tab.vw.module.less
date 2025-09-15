@@ -1,0 +1,32 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-06-07 14:40:36
+ * @LastEditors: linqibin
+ * @LastEditTime: 2022-06-13 18:25:26
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+.tabs {
+  position: absolute;
+  top: 10px;
+  right: 22px;
+  display: flex;
+  &-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 24px;
+    // width: 44px;
+    padding: 0 8px;
+    color: #646c83;
+    font-weight: 400;
+    font-size: 14px;
+    background: #262e43;
+    cursor: pointer;
+    &.active {
+      color: #ffffff;
+      background: #386287;
+    }
+  }
+}

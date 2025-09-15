@@ -1,0 +1,96 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-03-31 09:03:42
+ * @LastEditors: linqibin
+ * @LastEditTime: 2023-01-10 11:09:57
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+.progress {
+  position: relative;
+  height: 24px;
+  background: #2f2f2f;
+  cursor: pointer;
+  .cancelUserSelect();
+  .time-line {
+    position: relative;
+    display: flex;
+    height: 100%;
+    &-item {
+      flex: 1;
+      color: #b7b7b7;
+      line-height: 24px;
+      text-align: center;
+    }
+    &-split {
+      position: absolute;
+      top: 0;
+      left: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      height: 7px;
+      &-item {
+        width: 1px;
+        height: 7px;
+        background-color: #424242;
+      }
+    }
+  }
+  .pointer {
+    position: absolute;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 8px;
+    height: 8px;
+    background-color: #ea5532;
+    border-radius: 50%;
+    transform: translateX(-4px);
+    cursor: pointer;
+    &::before {
+      position: absolute;
+      top: 70%;
+      left: 50%;
+      width: 2px;
+      height: 19px;
+      background-color: #ea5532;
+      transform: translateX(-50%);
+      content: '';
+    }
+    .cur {
+      position: absolute;
+      top: -4px;
+      left: 0;
+      color: #ffffff;
+      font-size: 12px;
+      transform: translate(-50%, -100%);
+    }
+  }
+  .hover-time {
+    position: absolute;
+    top: -25px;
+    left: 0;
+    display: none;
+    padding: 1px 6px;
+    color: #ffffff;
+    font-size: 12px;
+    background-color: rgba(66, 66, 66, 0.5);
+    border-radius: 2px;
+    transform: translateY(-100%);
+  }
+  &:hover {
+    .hover-time {
+      display: block;
+    }
+  }
+  .rec-area-block {
+    position: absolute;
+    height: 24px;
+    background-color: rgba(234, 85, 50, 0.5);
+  }
+}

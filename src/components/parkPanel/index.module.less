@@ -1,0 +1,196 @@
+.parkPanel {
+  width: 100%;
+  height: fit-content;
+  margin-top: 10px;
+  padding: 53px 100px 16px 32px;
+  background: #f2f7fb;
+
+  background-image: url('~@/assets/img/common/park.png');
+  background-repeat: no-repeat;
+  background-position: right -35px bottom -20px;
+  background-size: 369px 93px;
+  border-radius: 8px;
+
+  .item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+
+    &.redStyle {
+      .value,
+      .subValue {
+        color: #f46143;
+      }
+
+      .value {
+        font-weight: 600;
+      }
+    }
+  }
+
+  :global {
+    .ant-col {
+      display: flex;
+    }
+  }
+
+  .label {
+    display: inline-block;
+    margin-right: 5px;
+    color: #757171;
+    font-weight: 400;
+    font-size: 14px;
+    font-family: PingFangSC-Regular, PingFang SC;
+  }
+
+  .value {
+    display: inline-block;
+    flex: 1;
+
+    overflow: hidden;
+    color: #3b3939;
+    font-weight: 400;
+    font-size: 14px;
+    font-family: PingFangSC-Regular, PingFang SC;
+
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    word-break: break-all;
+  }
+
+  .subValue {
+    margin-left: 5px;
+    font-size: 12px;
+  }
+
+  .plate {
+    .label {
+      position: absolute;
+      top: -26px;
+      font-size: 12px;
+    }
+
+    .value {
+      .plateStr {
+        display: inline-block;
+        width: 25px;
+        height: 33px;
+        margin-right: 2px;
+        color: #3b3939;
+        font-weight: 600;
+
+        font-size: 20px;
+        font-family: PingFangSC-Semibold, PingFang SC;
+        line-height: 33px;
+        text-align: center;
+        background: #ffffff;
+        border: 1px solid #cde4f4;
+        border-radius: 3px;
+      }
+    }
+  }
+}
+
+html[theme='dark'] {
+  .parkPanel {
+    width: 100%;
+    height: fit-content;
+    margin-top: 10px;
+    padding: 53px 100px 16px 32px;
+    // background: #f2f7fb;
+    background: #1a3790;
+
+    background-image: url('~@/assets/img/common/park_dark.png');
+    background-repeat: no-repeat;
+    background-position: right -35px bottom -20px;
+    // background-size: 369px 93px;
+    background-size: 50%;
+    border-radius: 8px;
+
+    .item {
+      position: relative;
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+      // background-color: #2D4DB1;
+
+      &.redStyle {
+        .value,
+        .subValue {
+          color: #f46143;
+        }
+
+        .value {
+          font-weight: 600;
+        }
+      }
+    }
+
+    :global {
+      .ant-col {
+        display: flex;
+      }
+    }
+
+    .label {
+      display: inline-block;
+      margin-right: 5px;
+      // color: #757171;
+      color: rgba(255, 255, 255, 0.6);
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+    }
+
+    .value {
+      display: inline-block;
+      flex: 1;
+
+      overflow: hidden;
+      // color: #3b3939;
+      color: #ffffff;
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      word-break: break-all;
+    }
+
+    .subValue {
+      margin-left: 5px;
+      font-size: 12px;
+    }
+
+    .plate {
+      .label {
+        position: absolute;
+        top: -26px;
+        font-size: 12px;
+      }
+
+      .value {
+        .plateStr {
+          display: inline-block;
+          width: 25px;
+          height: 33px;
+          margin-right: 2px;
+          // color: #3b3939;
+          color: #ffffff;
+          font-weight: 600;
+
+          font-size: 20px;
+          font-family: PingFangSC-Semibold, PingFang SC;
+          text-align: center;
+          background-color: #2d4db1;
+          // background: #ffffff;
+          // background-color: transparent;
+          border: 1px solid #435eae;
+          border-radius: 3px;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-03-25 10:47:35
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-03-08 17:16:23
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+ body {
+  /* font-family: Microsoft Yahei, Helvetica Neue, Helvetica, Tahoma, Arial, Hiragino Sans GB,
+    WenQuanYi Micro Hei, sans-serif; */
+  /* font-family: PingFangSC-Regular, PingFang SC; */
+  /* font-family: PingFangSC-Light, PingFang SC; */
+  font-family: PingFang SC, "Segoe UI", "Lucida Grande", Helvetica, Arial, "Microsoft YaHei", "SimSun", "Tahoma", sans-serif!important;
+  color: #3B3939;
+  font-weight: 400;
+  /* min-width: 1360px; */
+  overflow-x: auto;
+  overflow-y: hidden;
+  background-color: #e5eef7;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+i {
+  font-style: normal;
+}
+p {
+  margin: 0;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+}
+
+a,
+a:hover {
+  color: var(--color-link);
+}
+
+/* ---------------------text-over-ellipsis------------------- */
+.text-over-ellipsis {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  word-break: break-all;
+}
+
+/* ---------------------form-text-item--------------------- */
+.gd-form-text-item label, .gd-form-text-item div {
+  min-height: unset;
+}
+.gd-form-text-item {
+  margin-bottom: 12px !important;
+}
+
+.primary-text {
+  color: var(--color-primary);
+}

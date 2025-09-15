@@ -1,0 +1,100 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-01-05 09:43:02
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-03-25 09:28:26
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+.left-layout-tree {
+  position: absolute;
+  left: 0;
+  width: 260px;
+  height: 100%;
+  padding-right: 12px;
+  padding-bottom: 52px;
+  padding-left: 10px;
+  overflow: auto;
+  background-color: #fff;
+  border-radius: 6px;
+  .customScrollBar(4px);
+
+  .all {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+    margin-bottom: 13px;
+    padding-left: 10px;
+    font-size: 16px;
+    line-height: 60px;
+    border-bottom: 1px solid #d9d9d9;
+    cursor: pointer;
+
+    i {
+      margin-right: 8px;
+    }
+  }
+}
+
+.leftListModel {
+  :global {
+    .ant-modal-content {
+      width: 590px;
+
+      .ant-modal-body {
+        height: 258px;
+        padding: 43px;
+
+        .ant-form-item {
+          margin-bottom: 24px !important;
+        }
+      }
+    }
+  }
+}
+
+.indextModel {
+  :global {
+    .ant-modal-body {
+      height: 290px;
+      padding: 46px 0 50px;
+    }
+  }
+}
+
+:global {
+  .ant-modal-body {
+    .ant-form-item {
+      .ant-form-item-label > label {
+        color: #757171;
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC-Regular, PingFang SC;
+      }
+
+      .ant-input {
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC-Regular, PingFang SC;
+      }
+    }
+  }
+}
+
+html[theme='dark'] {
+  .left-layout-tree {
+    background: var(--color-bg-left-layout);
+
+    .all {
+      color: var(--color-label);
+
+      i {
+        color: var(--color-label) !important;
+      }
+    }
+  }
+}

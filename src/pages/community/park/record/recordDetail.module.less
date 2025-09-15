@@ -1,0 +1,127 @@
+/*
+ * @Author: liuyue
+ * @Date: 2022-02-24 14:48:50
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-02-29 10:13:54
+ * @Description:
+ *
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved.
+ */
+
+.record-detail {
+  position: relative;
+  margin-bottom: 32px;
+
+  .content {
+    width: 100%;
+
+    .label {
+      display: inline-block;
+      color: var(--color-label);
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+    }
+
+    .value {
+      color: var(--color-theme-font);
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+    }
+
+    .large {
+      color: #f46143;
+      font-weight: 600;
+      font-size: 16px;
+      font-family: PingFangSC-Semibold, PingFang SC;
+    }
+
+    .line {
+      width: 100%;
+      height: 1px;
+      margin-top: 20px;
+      margin-bottom: 20px;
+      background-color: #d9d9d9;
+    }
+
+    .imgItem {
+      display: inline-block;
+      width: 226px;
+      height: 160px;
+      margin-bottom: 16px;
+      margin-left: 24px;
+      color: var(--color-label);
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      text-align: center;
+      background: var(--color-no-picture);
+      border-radius: 8px;
+
+      .img {
+        width: 226px;
+        height: 160px;
+        overflow: hidden;
+      }
+
+      .nodata {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 226px;
+        height: 160px;
+        margin-bottom: 12px;
+        line-height: 120px;
+        text-align: center;
+        background: var(--color-no-picture);
+        border-radius: 8px;
+      }
+    }
+
+    .subtitle {
+      margin-top: 24px;
+      color: #383939;
+      font-weight: 600;
+      font-size: 14px;
+      font-family: PingFangSC-Semibold, PingFang SC;
+      border-bottom: 1px solid #d9d9d9;
+    }
+
+    :global {
+      .ant-row {
+        width: 100%;
+        margin-right: 0;
+        margin-left: 0;
+      }
+    }
+  }
+
+  :global {
+    .ant-carousel {
+      margin-bottom: 12px !important;
+      overflow: hidden;
+      border-radius: 8px;
+    }
+
+    .ant-carousel .slick-dots li {
+      width: 6px;
+      height: 6px;
+      background: #d9dadd;
+      border-radius: 6px;
+      opacity: 1;
+    }
+
+    .ant-carousel .slick-dots li.slick-active {
+      background: #ea5532;
+    }
+
+    .ant-carousel .slick-dots li.slick-active button,
+    .ant-carousel .slick-dots li button {
+      width: 6px;
+      height: 6px;
+      border-radius: 6px;
+      opacity: 0;
+    }
+  }
+}

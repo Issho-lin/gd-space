@@ -1,0 +1,49 @@
+// @import "antd/es/input-number/style/index.less";
+
+.qnn-react-cron {
+  width: 100%;
+  margin-bottom: 16px;
+  padding: 20px;
+  background-color: var(--color-drawer-card);
+  border-radius: 4px;
+  outline: none;
+  // box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  .Tabs {
+    .ant-tabs-nav-wrap {
+      padding-left: 12px;
+    }
+    .ant-tabs-tabpane {
+      padding-left: 12px;
+    }
+  }
+  .overview {
+    flex-wrap: nowrap;
+    max-width: 18vw;
+  }
+  .cron-exp-box {
+    position: relative;
+    padding: 20px;
+    border: 1px solid var(--color-box-border);
+    &-title {
+      position: absolute;
+      top: -12px;
+      padding: 0 10px;
+      font-weight: 550;
+      font-size: 16px;
+      background-color: var(--color-drawer-card);
+    }
+  }
+  .cron-run-loading {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(255, 255, 255, 0.4);
+    transform: unset;
+  }
+}

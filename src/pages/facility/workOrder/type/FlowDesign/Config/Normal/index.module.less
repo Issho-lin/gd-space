@@ -1,0 +1,43 @@
+.label {
+  font-weight: 600;
+  &.required {
+    &::after {
+      display: inline-block;
+      margin-left: 6px;
+      color: red;
+      content: '*';
+    }
+  }
+}
+
+.help {
+  color: #c0c4cc;
+}
+
+.resolve {
+  display: flex;
+  align-items: center;
+  &::before {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    margin-right: 6px;
+    background-color: #1890ff;
+    border-radius: 50%;
+    content: '';
+  }
+}
+
+.reject {
+  display: flex;
+  align-items: center;
+  &::before {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    margin-right: 6px;
+    background-color: #ff4d4f;
+    border-radius: 50%;
+    content: '';
+  }
+}

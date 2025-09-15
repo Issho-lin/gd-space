@@ -1,0 +1,42 @@
+/*
+ * @Author: linqibin
+ * @Date: 2024-01-19 10:14:36
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-02-29 16:16:35
+ * @Description: 
+ * 
+ * Copyright (c) 2024 by 智慧空间研究院/金地空间科技, All Rights Reserved. 
+ */
+.title {
+  display: flex;
+  align-items: center;
+  padding-top: 14px;
+  color: #3b3939;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 22px;
+  .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 23px;
+    height: 23px;
+    margin-right: 10px;
+    background: #ffe9e5;
+    border-radius: 50%;
+    cursor: pointer;
+    :global {
+      .icon-back {
+        color: var(--color-primary) !important;
+      }
+    }
+  }
+}
+
+html[theme=dark] {
+  .title {
+    .icon {
+      background: rgba(66, 131, 241, 0.5);
+    }
+  }
+}

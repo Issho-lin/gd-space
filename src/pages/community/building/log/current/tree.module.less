@@ -1,0 +1,144 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-04-27 14:34:31
+ * @LastEditors: linqibin
+ * @LastEditTime: 2022-07-12 11:52:53
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+.tree {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: calc(100% - 54px);
+  padding: 14px;
+  .customScrollBar(4px, #e5e5e5, #ffffff);
+  :global {
+    .ant-tree-icon__customize {
+      margin-right: 10px;
+    }
+    .ant-tree-title {
+      max-width: 130px;
+      white-space: nowrap;
+      .lineEllipsis();
+    }
+    .ant-tree-treenode {
+      width: 100%;
+      margin: 1px 0;
+      padding: 0;
+      padding-left: 6px;
+      border-radius: 4px;
+      // display: flex;
+    }
+    .ant-tree-node-content-wrapper {
+      display: flex;
+      flex: 1;
+      align-items: center;
+      line-height: 36px;
+      // padding-left: 10px;
+      &.ant-tree-node-selected {
+        color: #ea5532;
+        background: #faf2f0;
+        border-radius: 4px;
+      }
+    }
+    .ant-tree-switcher {
+      width: auto;
+      line-height: 36px;
+    }
+    .ant-tree-switcher-noop {
+      opacity: 0;
+    }
+    .ant-tree-indent {
+      // margin-left: 10px;
+      transform: translateX(10px);
+      // margin-right: 10px;
+      .ant-tree-indent-unit {
+        margin-right: 10px;
+        &:last-of-type {
+          &::after {
+            position: absolute;
+            top: 5px;
+            right: 2px;
+            width: 10px;
+            height: 14px;
+            margin-left: -1px;
+            border-bottom: 1px solid #d9d9d9;
+            content: ' ';
+          }
+        }
+      }
+    }
+    .ant-tree-indent-unit-mid {
+      opacity: 0;
+    }
+    .ant-tree-indent-unit-end {
+      position: relative;
+      height: 100%;
+      &::before {
+        position: absolute;
+        top: 0;
+        right: 12px;
+        bottom: -4px;
+        display: block;
+        border-right: 1px solid #d9d9d9;
+        content: ' ';
+      }
+    }
+    .ant-tree-treenode-leaf-last {
+      .ant-tree-indent-unit {
+        &:last-of-type {
+          &::before {
+            height: 19px;
+          }
+        }
+      }
+    }
+    .last-group-3 {
+      .ant-tree-indent {
+        &-unit {
+          &:first-of-type {
+            opacity: 0;
+          }
+        }
+      }
+      &-child {
+        .ant-tree-indent {
+          &-unit {
+            &:first-of-type {
+              opacity: 0;
+            }
+          }
+        }
+      }
+    }
+    .last-group-4 {
+      .ant-tree-indent {
+        &-unit {
+          // &:first-of-type {
+          //   opacity: 0;
+          // }
+          &:nth-of-type(2) {
+            opacity: 0;
+          }
+        }
+      }
+    }
+  }
+}
+
+:global(.darker) {
+  .tree {
+    .customScrollBar(4px, #5e6878, transparent);
+    :global {
+      .ant-tree-node-content-wrapper {
+        &.ant-tree-node-selected {
+          background: var(--dark-tree-selected-bgc);
+        }
+      }
+    }
+  }
+}

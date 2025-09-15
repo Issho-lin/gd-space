@@ -1,0 +1,82 @@
+@import url('~@/style/mixins.less');
+
+.focusDevice {
+  width: 100%;
+  height: 198px;
+  padding: 20px 20px 6px;
+  overflow: hidden;
+  background: rgba(29, 38, 62, 0.7);
+
+  .scrollBox {
+    position: relative;
+    display: flex;
+    max-width: 100%;
+    height: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    .customScrollXBar(6px, rgba(75, 102, 138, 1), rgba(54, 61, 81, 1));
+  }
+
+  .item {
+    max-width: 193px;
+    margin-right: 12px;
+
+    &:nth-last-of-type(1) {
+      margin-right: 0px;
+    }
+
+    .video {
+      position: relative;
+      width: 193px;
+      height: 132px;
+      background: #101729;
+      border: 1px solid #2b344c;
+
+      .icon {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        display: block;
+        width: 38px;
+        height: 38px;
+        background: url('~@/assets/img/ioc/openVideo.png');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: contain;
+        transform: translate(-50%, -50%);
+        cursor: pointer;
+      }
+    }
+
+    .name {
+      margin-top: 6px;
+      color: #a3acc0;
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      .lineEllipsis();
+    }
+  }
+
+  .noData {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 304px;
+    transform: translate(-50%, -50%);
+
+    img {
+      width: 120px;
+    }
+
+    .text {
+      color: #a3acc0;
+      font-size: 14px;
+    }
+  }
+}

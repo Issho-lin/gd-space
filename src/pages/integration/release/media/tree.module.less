@@ -1,0 +1,40 @@
+.tree {
+  :global {
+    .ant-tree-node-content-wrapper.ant-tree-node-selected {
+      color: var(--color-primary);
+      background-color: transparent;
+    }
+  }
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 20px;
+  margin-bottom: 16px;
+  color: #232323;
+  font-weight: 550;
+  font-size: 14px;
+  font-family: PingFangSC-Medium, PingFang SC;
+  line-height: 20px;
+  .tool {
+    display: flex;
+    align-items: center;
+    :global {
+      .iconfont {
+        margin-right: 8px;
+        cursor: pointer;
+        &:last-of-type {
+          margin-right: 0;
+        }
+      }
+    }
+  }
+  .all {
+    cursor: pointer;
+    &.active {
+      color: var(--color-primary);
+    }
+  }
+}

@@ -1,0 +1,231 @@
+/*
+ * @Author: liuyue
+ * @Date: 2022-05-27 09:20:30
+ * @LastEditors: liuyue
+ * @LastEditTime: 2023-03-27 17:57:04
+ * @Description:
+ *
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved.
+ */
+@import url('~@/style/mixins.less');
+
+.IOC {
+  pointer-events: all;
+
+  :global {
+    .amap-marker {
+      .mapMarker {
+        width: 46px;
+        height: 46px;
+        overflow: hidden;
+        fill: currentColor;
+
+        &.active {
+          transform: scale(1.3);
+        }
+      }
+    }
+
+    .amap-controlbar {
+      right: 430px !important;
+      bottom: 230px !important;
+      opacity: 0.9;
+    }
+  }
+}
+
+&.security {
+  :global {
+    .amap-controlbar {
+      bottom: 40px !important;
+    }
+  }
+
+  .maplegend {
+    bottom: 50px !important;
+  }
+}
+
+.maplegend {
+  position: absolute;
+  bottom: 240px;
+  left: 50%;
+  z-index: 3;
+  width: fit-content;
+  width: fit-content;
+  max-width: 800px;
+  height: fit-content;
+  padding: 10px 20px;
+  padding: 16px 50px 2px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 50px;
+  transform: translateX(-50%);
+
+  transition: all linear 200ms;
+
+  .mapLegendItem {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    margin-right: 24px;
+    margin-bottom: 14px;
+    font-size: 30px !important;
+    line-height: 30px;
+    cursor: pointer;
+
+    &:nth-last-of-type(1) {
+      margin-right: 0px;
+    }
+
+    &:nth-of-type(13n) {
+      margin-right: 0px;
+    }
+  }
+}
+
+.markerPop {
+  position: absolute;
+  z-index: 4;
+  width: 317px;
+
+  height: 210px;
+  padding: 13px 20px;
+  overflow: hidden;
+  background: rgba(8, 13, 23, 0.78);
+  border: 1px solid rgba(96, 132, 235, 0.2);
+  border-radius: 13px;
+  box-shadow: 3px 3px 4px 0px rgba(96, 132, 235, 0.36);
+
+  &.videoPop {
+    height: 276px;
+  }
+
+  &.accessPop {
+    width: 230px;
+    height: 80px;
+  }
+
+  .title {
+    display: inline-block;
+    max-width: 120px;
+    overflow: hidden;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 16px;
+    font-family: PingFangSC-Semibold, PingFang SC;
+
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    word-break: break-all;
+  }
+
+  .spaceName {
+    color: #5e72e8;
+    font-weight: 400;
+    font-size: 14px;
+    font-family: PingFangSC-Regular, PingFang SC;
+  }
+
+  .icon {
+    position: absolute;
+    top: 13px;
+    right: 20px;
+    display: flex;
+    display: flex;
+    display: inline-block;
+    align-items: center;
+    justify-content: space-around;
+
+    width: 66px;
+    height: 24px;
+
+    // color: #27f070;
+    // font-weight: 400;
+    // font-size: 12px;
+    // font-family: PingFangSC-Regular, PingFang SC;
+    // text-align: center;
+    // border: 1px solid #27f070;
+    // border-radius: 11px;
+
+    // &.offLine {
+    //   color: rgba(244, 41, 41, 1);
+    //   border: 1px solid rgba(244, 41, 41, 1);
+    // }
+  }
+
+  .video {
+    width: 277px;
+    height: 189px;
+    margin-top: 6px;
+    margin-bottom: 8px;
+    background: #101729;
+  }
+
+  .deviceRunData {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    height: 126px;
+    margin: auto;
+    scrollbar-width: thin;
+    .customScrollBar(5px, #5e72e8, transparent);
+
+    &.only {
+      justify-content: center;
+    }
+
+    .deviceRunDataItem {
+      position: relative;
+      display: inline-block;
+      width: 50%;
+      margin-bottom: 16px;
+
+      &:nth-of-type(2n-1) {
+        &::after {
+          position: absolute;
+          top: 10px;
+          right: 0;
+          display: block;
+          width: 1px;
+          height: 42px;
+          background-color: #979797;
+          opacity: 0.29;
+          content: '';
+        }
+      }
+
+      &:nth-last-of-type(1) {
+        &::after {
+          display: none;
+        }
+      }
+
+      .val {
+        color: #ffffff;
+        font-weight: 600;
+        font-size: 20px;
+        font-family: PingFangSC-Semibold, PingFang SC;
+        text-align: center;
+      }
+
+      .name {
+        overflow: hidden;
+        color: #717782;
+        font-weight: 400;
+        font-size: 12px;
+        font-family: PingFangSC-Regular, PingFang SC;
+        white-space: nowrap;
+        text-align: center;
+        text-overflow: ellipsis;
+        word-break: break-all;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 1440px) {
+  .markerPop {
+    transform: scale(0.9);
+  }
+}

@@ -1,0 +1,127 @@
+.roomType_nomal,
+.roomType_selected {
+  position: relative;
+  margin-right: 10px;
+  padding: 10px 20px;
+  overflow: hidden;
+  color: #222222;
+  font-size: 14px;
+  background: #f3f8ff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.roomType_selected {
+  border: 1px solid #6b9df1;
+
+  &::after {
+    position: absolute;
+    right: -16px;
+    bottom: -2px;
+    z-index: 1;
+    display: block;
+    width: 36px;
+    height: 14px;
+    background: #6b9df1;
+    transform: rotate(135deg);
+    content: '';
+  }
+
+  .icon {
+    position: absolute;
+    right: -4px;
+    bottom: 0px;
+    z-index: 2;
+    width: 16px;
+    height: 16px;
+    transform: scale(0.7);
+  }
+}
+
+:global {
+  .time-status-table {
+    .ant-table-cell {
+      padding: 0 !important;
+      &:first-of-type {
+        padding: 16px !important;
+      }
+    }
+  }
+}
+
+.range_0 {
+  border-top-left-radius: 6px;
+  border-bottom-left-radius: 6px;
+}
+.range_2 {
+  border-top-right-radius: 6px;
+  border-bottom-right-radius: 6px;
+}
+.range_0,
+.range_1,
+.range_2 {
+  position: relative;
+  cursor: pointer;
+  i {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    font-size: 16px !important;
+    transform: translateY(-50%);
+  }
+}
+
+.datepicker {
+  input {
+    width: 120px !important;
+    color: #1b81ed !important;
+    font-weight: bold;
+    font-size: 21px !important;
+    line-height: 50px !important;
+    cursor: pointer;
+  }
+}
+
+.legends {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+  .status,
+  .status_0,
+  .status_1,
+  .status_2,
+  .status_3 {
+    display: flex;
+    align-items: center;
+    &::before {
+      display: block;
+      width: 10px;
+      height: 10px;
+      margin: 0 6px 0 24px;
+      background-color: #dddddd;
+      content: '';
+    }
+  }
+  .status_0 {
+    &::before {
+      background-color: #ffffff;
+      border: 1px solid #dddddd;
+    }
+  }
+  .status_1 {
+    &::before {
+      background-color: #c6f29e;
+    }
+  }
+  .status_2 {
+    &::before {
+      background-color: #faea93;
+    }
+  }
+  .status_3 {
+    &::before {
+      background-color: #93d9fa;
+    }
+  }
+}

@@ -1,0 +1,121 @@
+@import url('~@/style/mixins.less');
+
+.step_box {
+  width: 1200px;
+  margin: auto;
+}
+.content {
+  width: 100%;
+  margin: 40px auto 0;
+}
+
+html[theme='light'] {
+  .second_step {
+    --color-check-item-bg: #f5f7fa;
+  }
+}
+html[theme='dark'] {
+  .second_step {
+    --color-check-item-bg: rgba(51, 79, 166, 0.2);
+  }
+}
+
+.second_step {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  margin: auto;
+  &_left,
+  &_right {
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+    height: 500px;
+    overflow: hidden;
+    border: 1px solid var(--color-box-border);
+    border-radius: 8px;
+    .title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 46px;
+      padding: 0 12px;
+      font-weight: 600;
+      background-color: var(--color-box-header);
+      border-bottom: 1px solid var(--color-box-border);
+    }
+    .scroll_view {
+      flex: 1;
+      padding: 10px 20px 10px;
+      .customScrollBar();
+      :global {
+        .ant-checkbox-group {
+          width: 100%;
+        }
+      }
+    }
+    .sub_title {
+      font-weight: 600;
+      line-height: 40px;
+      border-bottom: 1px solid var(--color-box-border);
+    }
+    .list {
+      width: 100%;
+      padding: 16px 0;
+      &_item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 36px;
+        padding: 0 16px;
+        border-radius: 4px;
+        cursor: pointer;
+        transition: all 200ms;
+        .action {
+          opacity: 0;
+          transition: all 200ms;
+        }
+        &:hover {
+          background-color: var(--color-check-item-bg);
+          .action {
+            opacity: 1;
+          }
+        }
+      }
+    }
+  }
+  &_center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    button {
+      margin: 10px 0;
+    }
+  }
+  @media screen and (max-width: 1280px) {
+    .second_step_left,
+    .second_step_right {
+      width: 300px;
+    }
+  }
+}
+
+.tips {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 30px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 6px 16px;
+  background: var(--color-primary-bg);
+  border-left: 2px solid var(--color-primary);
+}
+
+html[theme='light'] {
+  .tips {
+    color: #979797;
+  }
+}

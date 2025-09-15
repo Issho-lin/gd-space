@@ -1,0 +1,61 @@
+html[theme=light] {
+  .content-box {
+    --color-bg: #ffffff;
+    --color-title-bg: #f2f7fb;
+    --color-add-btn: #f4f8ff;
+  }
+}
+
+html[theme=dark] {
+  .content-box {
+    --color-bg: transparent;
+    --color-title-bg: #1a3790;
+    --color-add-btn: transparent;
+  }
+}
+
+
+.content-box {
+  width: 100%;
+  background: var(--color-bg);
+  border: 1px solid var(--color-box-border);
+  border-radius: 4px;
+  .title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 46px;
+    padding: 0 18px 0 26px;
+    color: var(--color-h3);
+    font-weight: 500;
+    font-size: 14px;
+    font-family: PingFangSC-Medium, PingFang SC;
+    background: var(--color-title-bg);
+    border-radius: 4px 4px 0px 0px;
+  }
+  .content {
+    padding: 10px;
+    :global {
+      .ant-form-item-required {
+        &::before {
+          display: none !important;
+        }
+      }
+    }
+  }
+}
+
+.detail-form {
+  :global {
+    .ant-form-item {
+      margin-bottom: 10px !important;
+    }
+  }
+}
+
+.label {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding-left: 34px;
+  line-height: 32px;
+}

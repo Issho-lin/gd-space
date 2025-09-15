@@ -1,0 +1,64 @@
+/*
+ * @Author: linqibin
+ * @Date: 2023-01-06 17:05:45
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-03-04 08:56:44
+ * @Description: 
+ * 
+ * Copyright (c) 2023 by 智慧空间研究院/金地空间科技, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+.passenger-flow {
+  background-color: var(--color-bg-layout) !important;
+  .hideScrollBar();
+}
+
+.content {
+  .top,
+  .bottom {
+    display: flex;
+    justify-content: space-between;
+
+    &_left,
+    &_right,
+    &_center {
+      position: relative;
+      width: calc(33% - 6px);
+      height: calc((100vh - 194px) / 2 - 12px);
+      // height: calc(484px - 14px);
+      min-height: 359px;
+      padding-top: 22px;
+      background: var(--color-main-card);
+      border-radius: 12px;
+      box-shadow: 4px 4px 7px -1px rgba(0, 0, 0, 0.06);
+
+      :global {
+        .ant-picker {
+          position: absolute;
+          right: 130px;
+          background-color: rgba(229, 238, 247, 0.38);
+          border: none;
+          box-shadow: none;
+          transform: translateY(-88%);
+        }
+      }
+    }
+
+    .top {
+      padding-top: 22px;
+
+      &_left {
+        width: calc(30% - 8px);
+      }
+
+      &_right {
+        width: calc(70% - 8px);
+      }
+    }
+  }
+
+  .bottom {
+    margin-top: 16px;
+  }
+}

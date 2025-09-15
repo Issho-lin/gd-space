@@ -1,0 +1,35 @@
+@import url('~@/style/mixins.less');
+
+.integration-audio-player {
+  .hideScrollBar();
+  .ant-modal-header {
+    background-color: transparent !important;
+    border-bottom: 0;
+    border-radius: 0 !important;
+  }
+  .ant-modal-content {
+    background: transparent !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    @media screen and (max-width: 1439px) {
+      height: calc(100vh - 30px);
+      transform: scale(0.75);
+    }
+  }
+  .ant-modal-body {
+    max-height: unset;
+    padding: 0;
+    background-color: transparent !important;
+  }
+  .ant-modal-close {
+    border-radius: 50% !important;
+    // background: rgba(221, 218, 216, 0.4);
+    transform: translateX(200%);
+    .ant-modal-close-x {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-image: unset;
+    }
+  }
+}

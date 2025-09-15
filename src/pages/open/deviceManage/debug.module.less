@@ -1,0 +1,169 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-01-05 17:14:15
+ * @LastEditors: liuyue
+ * @LastEditTime: 2024-03-04 15:08:27
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+.device-debug {
+  padding: 15px 20px;
+
+  .title {
+    display: flex;
+    align-items: center;
+    margin-bottom: 36px;
+    color: #3b3939;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22px;
+
+    .icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 23px;
+      height: 23px;
+      margin-right: 6px;
+      background: #ffe9e5;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+  }
+
+  .name {
+    margin-top: 4px;
+    margin-bottom: 16px;
+    color: #3b3939;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .request-area {
+    height: 592px;
+    padding: 12px;
+    background: #f7f7f7;
+    border: 1px solid #d9d9d9;
+    border-radius: 6px;
+  }
+
+  .response-area {
+    height: 592px;
+    padding: 12px;
+    background: #f7f7f7;
+    border: 1px solid #d9d9d9;
+    border-radius: 6px;
+
+    .table-body {
+      height: 473px;
+      overflow: auto;
+      background: #ffffff;
+      border: 1px solid #d9d9d9;
+      border-radius: 4px;
+    }
+
+    :global {
+      .ant-table-wrapper {
+        background: transparent;
+
+        .ant-table-placeholder {
+          display: none;
+        }
+
+        .ant-table-tbody > tr > td {
+          border-bottom: none;
+        }
+
+        .ant-table-tbody > tr.ant-table-row:hover > td {
+          background: transparent;
+        }
+      }
+    }
+  }
+
+  .button-group {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 16px;
+
+    button {
+      margin-left: 16px;
+    }
+  }
+
+  .bar {
+    height: 42px;
+    // margin-bottom: 13px;
+    // padding-left: 22px;
+    padding: 0 12px;
+    overflow: hidden;
+    color: #3a3939;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 42px;
+    background: #f7f7f7;
+
+    // border: 1px solid #d9d9d9;
+    span {
+      margin-right: 85px;
+    }
+
+    :global {
+      .ant-table-thead > tr > th {
+        background: #f7f7f7 !important;
+      }
+    }
+  }
+}
+
+html[theme='dark'] {
+  .list-title,
+  .function-define .title .text {
+    color: var(--color-h3) !important;
+  }
+
+  .all-list,
+  .selected-list {
+    background: #010d44;
+
+    .name {
+      color: var(--color-h3) !important;
+    }
+
+    .info {
+      color: var(--color-label) !important;
+    }
+  }
+
+  .device-debug .name {
+    color: var(--color-label) !important;
+  }
+
+  .device-debug .bar {
+    :global {
+      .ant-table-thead > tr > th {
+        background: #010d44 !important;
+      }
+    }
+  }
+
+  .request-area,
+  .response-area {
+    background: #010d44;
+    border: none;
+
+    .bar,
+    .table-body {
+      background: #010d44;
+      border: none;
+    }
+  }
+}
+
+html[theme='dark'] {
+  .title {
+    color: var(--color-h3) !important;
+  }
+}

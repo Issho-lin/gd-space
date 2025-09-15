@@ -1,0 +1,13 @@
+@import url('~@/style/mixins.less');
+
+.filter-form {
+  :global {
+    .ant-select-multiple {
+      .ant-select-selector {
+        height: 32px;
+        overflow: auto;
+        .hideScrollBar();
+      }
+    }
+  }
+}

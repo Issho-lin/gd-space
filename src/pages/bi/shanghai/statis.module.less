@@ -1,0 +1,62 @@
+.statis {
+  position: absolute;
+  top: 98px;
+  left: 50%;
+  z-index: 2;
+  display: flex;
+  width: auto;
+  transform: translateX(-50%);
+  transition: all 300ms ease-in-out;
+  &.collapsed {
+    top: -110px;
+  }
+  &_item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 236px;
+    height: 110px;
+    margin: 0 17px;
+    padding: 0 24px 0 28px;
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 13px;
+    backdrop-filter: blur(4px);
+  }
+  .info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    // background: rgba(255, 255, 255, 0.54);
+    background: #ffffff;
+    border-radius: 50%;
+    opacity: 0.54;
+  }
+  &_label {
+    height: 22px;
+    color: rgba(255, 255, 255, 0.6);
+    font-weight: 400;
+    font-size: 16px;
+    font-family: PingFangSC, PingFang SC;
+    font-style: normal;
+    line-height: 22px;
+    text-align: left;
+  }
+  &_value {
+    height: 42px;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 34px;
+    font-family: DIN, DIN;
+    font-style: normal;
+    line-height: 42px;
+    text-align: left;
+  }
+}

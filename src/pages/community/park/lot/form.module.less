@@ -1,0 +1,114 @@
+/*
+ * @Author: liuyue
+ * @Date: 2022-02-21 08:40:22
+ * @LastEditors: linqibin
+ * @LastEditTime: 2022-12-16 10:25:58
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+.add-form {
+  :global {
+    .ant-row {
+      place-content: flex-end;
+    }
+    .ant-form-item-label {
+      text-align: right;
+    }
+    .form-span-text {
+      display: inline-block;
+      margin: 2px 0 8px 8px;
+      color: #757171;
+      font-weight: 600;
+      font-size: 14px;
+      font-family: PingFangSC-Semibold, PingFang SC;
+      line-height: 20px;
+    }
+    .ant-col-14 {
+      flex: 0 0 76%;
+      max-width: 76%;
+    }
+    .ant-col-4 {
+      flex: 0 0 24%;
+      max-width: 24%;
+    }
+    .ant-form-item-extra {
+      position: absolute;
+      height: 0;
+      margin-left: 102%;
+      color: #757171;
+      transform: translateY(5px);
+    }
+  }
+  .line {
+    width: 638px;
+    height: 1px;
+    margin-bottom: 10px;
+    margin-left: 14px;
+    background-color: #d9d9d9;
+  }
+}
+
+.button-item {
+  margin-top: 8px;
+  button:not([disabled]) {
+    color: #f78d5c;
+    background-color: #fff;
+    border-color: #f78d5c;
+  }
+  button {
+    i {
+      font-weight: 500;
+      font-size: 12px;
+    }
+  }
+}
+
+.park-modal {
+  :global {
+    .ant-modal-body {
+      // padding: 30px 100px 18px;
+      .ant-form-item {
+        padding-right: 60px;
+      }
+    }
+  }
+  .dashed {
+    // width: 758px;
+    height: 8px;
+    margin-bottom: 30px;
+    border-bottom: 1px dashed #f0f0f0;
+  }
+}
+
+// @media screen and (max-height: 640px) {
+//   .park-modal {
+//     top: -18px !important;
+//     :global {
+//       .ant-modal-content {
+//         //transform: scale(0.83) !important;
+//       }
+//       .ant-modal-body {
+//         max-height: 508px !important;
+//         padding: 26px 100px 16px !important;
+//         overflow: auto;
+//         .ant-form-item {
+//           margin-bottom: 8px;
+//           &:nth-of-type(4) {
+//             margin-bottom: 7px;
+//           }
+//         }
+
+//         .form-span-text {
+//           margin: 0px 0 6px 8px;
+//         }
+//       }
+//       .ant-modal-footer {
+//         height: 50px;
+//         padding: 9px 32px;
+//       }
+//     }
+//   }
+// }

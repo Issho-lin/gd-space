@@ -1,0 +1,45 @@
+.container {
+  display: flex;
+  align-items: center;
+  height: calc(100% - 80px);
+}
+
+.empty_description {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.add_button {
+  height: 36px;
+  margin-top: 40px;
+  color: #579cf9;
+  background: #f4f8ff;
+  border: 1px dashed #579cf9;
+  border-radius: 6px;
+  &:hover,
+  &:focus {
+    color: #579cf9 !important;
+    background: #f4f8ff;
+    border: 1px dashed #579cf9 !important;
+  }
+}
+
+html[theme='dark'] {
+  .add_button {
+    color: #579cf9 !important;
+    background: transparent;
+  }
+}
+
+.form {
+  :global {
+    .ant-upload-list-item-done {
+      display: none;
+    }
+    .ant-form-item-extra {
+      margin-top: 10px;
+    }
+  }
+}

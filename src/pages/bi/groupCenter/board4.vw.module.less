@@ -1,0 +1,61 @@
+/*
+ * @Author: linqibin
+ * @Date: 2021-11-29 09:20:44
+ * @LastEditors: linqibin
+ * @LastEditTime: 2022-03-25 11:39:15
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+
+.charts {
+  display: flex;
+  > div {
+    flex: 1;
+  }
+}
+.statis {
+  display: flex;
+  justify-content: space-between;
+  &:before,
+  &:after {
+    display: block;
+    content: '';
+  }
+  > li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    .name {
+      color: #00b2f1;
+      font-weight: 600;
+      font-size: 14px;
+      font-family: PingFangSC-Semibold, PingFang SC;
+    }
+    .num {
+      color: #00edbb;
+      font-weight: 600;
+      font-size: 20px;
+      font-family: PingFangSC-Semibold, PingFang SC;
+      .up,
+      .down {
+        margin-left: 5px;
+        font-size: 14px;
+      }
+      .down {
+        color: #ff696d;
+      }
+    }
+    &:nth-of-type(2) {
+      .num {
+        color: #ff696d;
+      }
+    }
+    &:last-of-type {
+      .num {
+        color: #8aa5c7;
+      }
+    }
+  }
+}

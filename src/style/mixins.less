@@ -1,0 +1,148 @@
+/*
+ * @Author: linqibin
+ * @Date: 2021-11-29 09:20:44
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-03-05 09:53:15
+ * @Description: 常用样式代码片段
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+// 清除浮动
+.clearfix() {
+  &::before,
+  &::after {
+    display: table;
+    content: '';
+  }
+  &::after {
+    clear: both;
+    overflow: hidden;
+  }
+}
+// 单行超出...
+.lineEllipsis() {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  word-break: break-all;
+}
+
+// 多行溢出...
+.multLineEllipsis(@lines: 2) {
+  display: -webkit-box;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  -webkit-line-clamp: @lines;
+  -webkit-box-orient: vertical;
+}
+
+// 取消鼠标双击选中文字
+.cancelUserSelect() {
+  user-select: none;
+}
+
+// 隐藏滚动条
+.hideScrollBar() {
+  overflow: auto;
+  -ms-overflow-style: none !important;
+  scrollbar-width: none !important;
+  &::-webkit-scrollbar {
+    display: none !important;
+  }
+}
+
+// 自定义Y滚动条
+.customScrollBar(@barWidth: 6px, @color:  var(--color-scroll-block), @bgc: var(--color-scroll-bg)) {
+  overflow-x: hidden;
+  overflow-y: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: thin;
+  scrollbar-color: @color @bgc;
+  &::-webkit-scrollbar {
+    width: @barWidth;
+  }
+  &::-webkit-scrollbar-thumb {
+    background: @color;
+    border-radius: 10px;
+    box-shadow: inset 0 0 5px @color;
+  }
+  &::-webkit-scrollbar-track {
+    background: @bgc;
+  }
+}
+
+// 自定义X滚动条
+.customScrollXBar(@barWidth: 6px, @color:  var(--color-scroll-block), @bgc: var(--color-scroll-bg)) {
+  overflow-x: auto;
+  overflow-y: hidden;
+  -ms-overflow-style: none;
+  scrollbar-width: thin;
+  scrollbar-color: @color @bgc;
+  &::-webkit-scrollbar {
+    height: @barWidth;
+  }
+  &::-webkit-scrollbar-thumb {
+    background: @color;
+    border-radius: 10px;
+    box-shadow: inset 0 0 5px @color;
+  }
+  &::-webkit-scrollbar-track {
+    background: @bgc;
+  }
+}
+
+// 箭头
+.arrowDir(@dir) when(@dir = bottom) {
+  transform: rotate(135deg);
+}
+.arrowDir(@dir) when(@dir = top) {
+  transform: rotate(-45deg);
+}
+.arrowDir(@dir) when(@dir = left) {
+  transform: rotate(-135deg);
+}
+.arrowDir(@dir) when(@dir = right) {
+  transform: rotate(45deg);
+}
+
+.arrow(@dir: right, @width: 10px, @border: 2px, @color: #ccc) {
+  @borderStyle: @border solid @color;
+  position: relative;
+  &::after {
+    position: absolute;
+    top: 50%;
+    display: block;
+    width: @width;
+    height: @width;
+    border-top: @borderStyle;
+    border-right: @borderStyle;
+    content: '';
+    .arrowDir(@dir);
+  }
+}
+
+// 等腰三角形
+.triangle(@dir: right, @border: 10px, @color: #ccc) {
+  @solidBorder: @border solid @color;
+  @transparentBorder: @border solid transparent;
+  position: relative;
+  &::after {
+    position: absolute;
+    top: 35%;
+    display: block;
+    width: 0;
+    height: 0;
+    border-top: @solidBorder;
+    border-right: @solidBorder;
+    border-bottom: @transparentBorder;
+    border-left: @transparentBorder;
+    content: '';
+    .arrowDir(@dir);
+  }
+}
+
+.statisPanel() {
+  background: var(--color-panel-bg);
+  border: var(--panel-border);
+  box-shadow: var(--panel-box-shadow);
+}

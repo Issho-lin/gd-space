@@ -1,0 +1,124 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-02-10 14:25:27
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-02-28 15:33:10
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+html[theme=light] {
+  --color-camera-bg: #e5e6ea;
+  --color-camera-desc: #928c8c;
+}
+html[theme=dark] {
+  --color-camera-bg: #1a3790;
+  --color-camera-desc: rgba(255, 255, 255, 0.5);
+}
+
+.uploader {
+  position: relative;
+  width: 106px;
+  height: 106px;
+}
+.selector {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 106px;
+  height: 106px;
+  background-color: var(--color-camera-bg);
+  // border: 1px dashed #d9d9d9;
+  border-radius: 4px;
+  .preview-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      background-color: #fff;
+    }
+    .mask {
+      position: absolute;
+      top: 0;
+      left: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.4);
+      opacity: 0;
+      transition: opacity 300ms;
+      :global {
+        .icon-close {
+          position: absolute;
+          top: -9px;
+          right: -18px;
+          width: 18px;
+          height: 18px;
+          color: #fff;
+          font-size: 12px !important;
+          text-align: center;
+          background-color: #5c5c5c;
+          border-radius: 100%;
+        }
+      }
+      &.show-mask {
+        opacity: 1;
+      }
+      i {
+        cursor: pointer;
+        &:first-of-type {
+          margin-right: 10px;
+        }
+      }
+    }
+  }
+  .camera {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    color: var(--color-camera-desc);
+    cursor: pointer;
+    &.has-preview {
+      display: none;
+    }
+    i {
+      height: 25px;
+      margin-top: 6px;
+      margin-bottom: 6px;
+      line-height: 25px;
+      color: var(--color-camera-desc) !important;
+    }
+  }
+}
+
+.upload-button {
+  position: absolute;
+  right: -16px;
+  bottom: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2F73E6;
+  font-weight: 400;
+  font-size: 14px;
+  transform: translateX(100%);
+  //   transform: translate(16px, 80px);
+  cursor: pointer;
+  > img {
+    width: 13px;
+    height: 13px;
+    margin-right: 4px;
+  }
+}

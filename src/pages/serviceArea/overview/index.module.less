@@ -1,0 +1,79 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-03-21 21:56:10
+ * @LastEditors: linqibin
+ * @LastEditTime: 2025-05-15 17:09:51
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+@contentWidth: 1440 - 170 - 22;
+
+.park-overview {
+  .hideScrollBar();
+}
+
+.bg {
+  position: relative;
+  // padding-top: 30px;
+  // background: var(--color-main-bg);
+  // border-radius: 12px;
+  // box-shadow: 3px 2px 7px 0px rgba(0, 0, 0, 0.05);
+}
+
+.top {
+  display: flex;
+  width: 100%;
+  height: 120px;
+  margin-bottom: 36px;
+}
+
+.content_top {
+  display: flex;
+  height: calc((100% - 156px) / 2 - 14px);
+  min-height: 283.5px;
+  border-bottom: 1px solid var(--color-hr-border);
+  .t_left {
+    width: 30%;
+    height: 100%;
+    border-right: 1px solid var(--color-hr-border);
+  }
+  .t_center {
+    position: relative;
+    width: 40%;
+    height: 100%;
+    border-right: 1px solid var(--color-hr-border);
+  }
+  .t_right {
+    width: 30%;
+    height: 100%;
+  }
+}
+.content_bottom {
+  display: flex;
+  height: calc((100% - 156px) / 2 + 14px);
+  min-height: 311.5px;
+  .b_left {
+    position: relative;
+    width: 40%;
+    height: 100%;
+    padding-top: 20px;
+    border-right: 1px solid var(--color-hr-border);
+  }
+  .b_center {
+    width: 30%;
+    height: 100%;
+    padding-top: 20px;
+    border-right: 1px solid var(--color-hr-border);
+  }
+  .b_right {
+    width: 30%;
+    height: 100%;
+    padding-top: 20px;
+    > div {
+      height: calc(100% - 42px) !important;
+    }
+  }
+}

@@ -1,0 +1,138 @@
+html[theme='light'] {
+  .listInfo {
+    --color-card-bg: #fafafa;
+    --color-tab-item: #3b3939;
+    --color-tab-border: #d9d9d9;
+    --color-tab-active: var(--color-primary);
+    --color-tab-active-bg: #fef1ef;
+  }
+}
+
+html[theme='dark'] {
+  .listInfo {
+    --color-card-bg: transparent;
+    --color-tab-item: #ffffff;
+    --color-tab-border: var(--color-primary);
+    --color-tab-active: var(--color-primary);
+    --color-tab-active-bg: var(--color-primary);
+  }
+}
+
+.listInfo {
+  .filter {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 30px;
+    margin-bottom: 16px;
+    .right {
+      display: flex;
+    }
+  }
+  .card-box {
+    display: flex;
+    align-items: center;
+    height: 74px;
+    margin-bottom: 8px;
+    background: var(--color-card-bg);
+  }
+  .card {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding-right: 46px;
+    padding-left: 38px;
+    .statistical {
+      margin-left: 16px;
+      color: var(--color-label);
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      .bigFont {
+        color: var(--color-theme-font);
+        font-weight: 600;
+        font-size: 20px;
+        font-family: PingFangSC-Semibold, PingFang SC;
+        &.total {
+          margin-right: 52px;
+          color: var(--color-primary);
+        }
+        .unit {
+          margin-left: 4px;
+          color: var(--color-theme-font);
+          font-size: 14px;
+        }
+      }
+    }
+    .date {
+      display: flex;
+      .tabs {
+        display: flex;
+        margin-right: 8px;
+        > a {
+          padding: 4px 12px;
+          color: var(--color-tab-item);
+          line-height: 20px;
+          border: 1px solid var(--color-tab-border);
+          &:first-of-type {
+            border-right: 0;
+            border-radius: 4px 0px 0px 4px;
+          }
+          &:last-of-type {
+            border-left: 0;
+            border-radius: 0px 4px 4px 0px;
+          }
+          &.active {
+            color: var(--color-tab-item);
+            background: var(--color-tab-active-bg);
+            border: 1px solid var(--color-tab-active);
+          }
+        }
+      }
+    }
+  }
+}
+
+.pay-record-modal {
+  :global {
+    .ant-modal-body {
+      height: 340px;
+      padding: 28px 60px 0px;
+      .ant-form-item {
+        margin: 0;
+      }
+      .ant-form-item {
+        margin-bottom: 10px;
+      }
+      .ant-col:nth-of-type(5) {
+        margin-bottom: 40px;
+      }
+      .ant-col:nth-last-of-type(2) {
+        font-weight: 600;
+        font-family: PingFangSC-Semibold, 'PingFang SC';
+      }
+
+      #payTypeName {
+        position: absolute;
+        top: 5px;
+        display: flex;
+        flex-direction: row-reverse;
+        padding-left: 12px;
+        vertical-align: middle;
+        span {
+          margin-left: 4px;
+        }
+      }
+
+      &::before {
+        position: absolute;
+        top: 218px;
+        right: 60px;
+        display: block;
+        width: 560px;
+        height: 1px;
+        background-color: #dadada;
+        content: '';
+      }
+    }
+  }
+}

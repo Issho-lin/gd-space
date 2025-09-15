@@ -1,0 +1,24 @@
+.handle-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 22px;
+  color: #74e0a3;
+  background: #f0fff7;
+  border: 1px solid #74e0a3;
+  border-radius: 13px;
+  &.resolved {
+    color: #c5c5c5;
+    background: #f4f4f4;
+    border-color: #c5c5c5;
+  }
+}
+html[theme='dark'] {
+  .handle-status {
+    background: transparent;
+    &.resolve {
+      background: transparent;
+    }
+  }
+}

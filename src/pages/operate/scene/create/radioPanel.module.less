@@ -1,0 +1,35 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 168px;
+  height: 130px;
+  .name {
+    margin-top: 7px;
+    color: #222222;
+    font-weight: 500;
+    font-size: 14px;
+    font-family: PingFangSC-Medium, PingFang SC;
+    line-height: 20px;
+  }
+  .desc {
+    margin-top: 10px;
+    color: rgba(34, 34, 34, 0.5);
+    font-weight: 400;
+    font-size: 11px;
+    font-family: PingFangSC-Regular, PingFang SC;
+    line-height: 16px;
+    white-space: normal;
+  }
+}
+html[theme='dark'] {
+  .panel {
+    .name {
+      color: #ffffff;
+    }
+    .desc {
+      color: rgba(255, 255, 255, 0.5);
+    }
+  }
+}

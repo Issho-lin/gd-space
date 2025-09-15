@@ -1,0 +1,28 @@
+.keyboard {
+  display: flex;
+  flex-wrap: wrap;
+  width: 632px;
+  padding: 16px;
+  .key {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    margin: 5px;
+    color: var(--color-label);
+    font-size: 14px;
+    border: 1px solid #e1e6eb;
+    border-radius: 2px;
+    cursor: pointer;
+    user-select: none;
+    &.disabled {
+      color: #ddd;
+      pointer-events: none;
+    }
+    &:active {
+      color: #ea5532 !important;
+      border-color: #ea5532;
+    }
+  }
+}

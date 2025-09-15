@@ -1,0 +1,157 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-04-07 11:15:42
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-12-13 11:41:40
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+.info-window {
+  position: relative;
+  width: 320px;
+  padding-bottom: 1px;
+  //padding: 10px 24px 16px;
+  background: #ffffff;
+  border-radius: 4px;
+  box-shadow: 3px 4px 13px 0px rgba(0, 0, 0, 0.25);
+
+  .device-name {
+    margin-bottom: 8px;
+    padding: 10px 20px 0px;
+    color: #3b3939;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .video {
+    width: calc(100% - 40px);
+    height: 170px;
+    margin: auto;
+    background-color: #3b3939;
+
+    video {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  .link {
+    width: calc(100% - 48px);
+    margin: auto;
+    padding: 10px 0;
+    color: #1046ff;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    // border-bottom: 1px solid var(--color-hr-border);
+    // border-bottom: 1px solid #dfdfdf;
+  }
+
+  .alarm {
+    max-height: 320px;
+    margin-top: 10px;
+    padding: 0 24px;
+    .customScrollBar(6px);
+
+    .event-name {
+      color: #1d81f6;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+      transform: translateX(-6px);
+    }
+
+    &-item {
+      margin-top: 10px;
+      margin-bottom: 10px;
+
+      .content {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+
+        .event {
+          position: relative;
+          width: 100%;
+          padding-left: 10px;
+          color: var(--color-theme-font);
+          font-weight: 400;
+          font-size: 14px;
+          line-height: 20px;
+
+          &::before {
+            position: absolute;
+            top: 8px;
+            left: 0;
+            width: 5px;
+            height: 5px;
+            margin-right: 8px;
+            background: #fd1919;
+            border-radius: 50%;
+            content: '';
+          }
+        }
+
+        .link {
+          float: right;
+          width: fit-content;
+          margin-top: 0;
+          padding: 0;
+          border: none;
+        }
+      }
+
+      .time {
+        padding-left: 12px;
+        color: var(--color-label);
+        font-size: 12px;
+        line-height: 17px;
+      }
+    }
+  }
+
+  .close-icon {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+  }
+
+  .pageList {
+    display: flex;
+    width: fit-content;
+    margin: auto;
+    margin-bottom: 10px;
+
+    .page {
+      width: 10px;
+      height: 10px;
+      margin-right: 6px;
+      background-color: #ccc;
+      border-radius: 10px;
+      cursor: pointer;
+
+      &:nth-last-of-type(1) {
+        margin-right: 0;
+      }
+    }
+
+    .selectPage {
+      width: 30px;
+    }
+  }
+}
+
+html[theme='dark'] {
+  .info-window {
+    background: #000000;
+    .device-name {
+      color: #ffffff;
+    }
+  }
+}

@@ -1,0 +1,234 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-04-27 14:34:31
+ * @LastEditors: linqibin
+ * @LastEditTime: 2022-07-12 14:37:30
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+.left-layout-tree {
+  position: absolute;
+  left: 0;
+  width: 260px;
+  height: calc(100% - 54px);
+  padding-right: 12px;
+  padding-bottom: 20px;
+  padding-left: 10px;
+  overflow: auto;
+  // background-color: #fff;
+  border-radius: 6px;
+  .customScrollBar(4px, #e5e5e5, #ffffff);
+  .all {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+    margin-bottom: 8px;
+    padding-left: 10px;
+    font-size: 16px;
+    line-height: 60px;
+    border-bottom: 1px solid #d9d9d9;
+    cursor: pointer;
+    i {
+      margin-right: 8px;
+    }
+    &.active {
+      color: #ea5532;
+      i {
+        color: #ea5532 !important;
+      }
+    }
+  }
+}
+
+.tree {
+  :global {
+    .ant-tree-icon__customize {
+      display: flex !important;
+      align-items: center;
+      margin-right: 10px;
+      .iconfont {
+        font-size: 15px !important;
+      }
+    }
+    .ant-tree-treenode {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      margin: 1px 0;
+      padding: 0;
+      padding-left: 6px;
+      border-radius: 4px;
+      &.root-node {
+        &:hover,
+        &.ant-tree-treenode-selected {
+          background: #faf2f0;
+          .ant-tree-switcher {
+            background: #faf2f0;
+          }
+          .ant-input-affix-wrapper {
+            border-color: transparent !important;
+          }
+          .ant-tree-node-content-wrapper {
+            &:hover {
+              background-color: transparent;
+            }
+            &.ant-tree-node-selected {
+              background-color: transparent !important;
+            }
+          }
+        }
+      }
+      &.leaf-node {
+        &:hover,
+        &.ant-tree-treenode-selected {
+          .ant-tree-node-content-wrapper {
+            background: #faf2f0;
+          }
+          .ant-input-affix-wrapper {
+            border-color: transparent !important;
+          }
+        }
+      }
+      .ant-tree-node-content-wrapper {
+        display: flex;
+        align-items: center;
+        .ant-tree-title {
+          display: flex;
+          align-items: center;
+        }
+      }
+    }
+    .ant-tree-switcher_open,
+    .ant-tree-switcher_close {
+      width: auto !important;
+    }
+    .ant-tree-indent-unit {
+      width: 10px;
+      opacity: 0;
+    }
+    .ant-tree-node-content-wrapper {
+      display: flex;
+      flex: 1;
+      align-items: center;
+      line-height: 36px;
+    }
+    .ant-tree-switcher {
+      // width: auto;
+      line-height: 36px;
+    }
+    .ant-tree-title {
+      flex: 1;
+    }
+    .ant-tree-switcher-leaf-line {
+      &::after {
+        height: 18px;
+      }
+    }
+    .ant-tree-treenode-leaf-last {
+      .ant-tree-switcher-leaf-line {
+        &::before {
+          height: 18px !important;
+        }
+      }
+    }
+  }
+  .confirm-icon {
+    color: #52c41a;
+    cursor: pointer;
+  }
+  .title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    // width: 180px;
+    padding-right: 5px;
+    .name {
+      width: 157px;
+      .lineEllipsis();
+    }
+    .action {
+      display: none;
+      :global {
+        .iconfont {
+          margin-left: 10px;
+        }
+      }
+    }
+    // &.active,
+    &:hover {
+      // .name {
+      //   width: 110px;
+      // }
+      .action {
+        display: block;
+      }
+    }
+    &.active {
+      font-weight: 600;
+      .action,
+      .count {
+        font-weight: 400;
+      }
+    }
+  }
+}
+
+:global(.darker) {
+  .tree {
+    :global {
+      .ant-tree-treenode {
+        &.root-node {
+          &:hover,
+          &.ant-tree-treenode-selected {
+            background: var(--dark-tree-selected-bgc);
+            .ant-tree-switcher {
+              background: var(--dark-tree-selected-bgc);
+            }
+          }
+        }
+        &.leaf-node {
+          &:hover,
+          &.ant-tree-treenode-selected {
+            .ant-tree-node-content-wrapper {
+              background: var(--dark-tree-selected-bgc);
+            }
+          }
+        }
+      }
+    }
+  }
+  .title {
+    &.active {
+      font-weight: 400;
+    }
+  }
+  .left-layout-tree {
+    .customScrollBar(4px, #5e6878, transparent);
+    .all {
+      height: 50px;
+      margin-bottom: 0;
+      color: #c4d4ec;
+      border-top: 1px solid;
+      border-bottom: 0;
+      border-image: linear-gradient(270deg, rgba(35, 39, 56, 1), rgba(78, 163, 229, 1)) 1 1;
+      :global {
+        .icon-product {
+          color: #c4d4ec !important;
+        }
+      }
+      &.active {
+        color: var(--dark-tree-selected-color);
+        :global {
+          .icon-product {
+            color: var(--dark-tree-selected-color) !important;
+          }
+        }
+      }
+    }
+  }
+}

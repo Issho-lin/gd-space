@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="38px" height="47px" viewBox="0 0 38 47" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>编组 54</title>
+    <defs>
+        <linearGradient x1="36.5673028%" y1="21.9387783%" x2="83.563702%" y2="114.350722%" id="linearGradient-1">
+            <stop stop-color="#E6E6E6" offset="0%"></stop>
+            <stop stop-color="#AFAFAF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="主页面" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-54" transform="translate(0.659210, 0.975461)">
+            <polygon id="三角形备份-5" fill="#8F8F8F" transform="translate(18.000000, 42.578548) scale(1, -1) translate(-18.000000, -42.578548) " points="18 39.3285482 24.328125 45.8285482 11.671875 45.8285482"></polygon>
+            <rect id="矩形备份-23" stroke="#8D8D8E" fill="url(#linearGradient-1)" x="0" y="0" width="36" height="36" rx="18"></rect>
+        </g>
+    </g>
+</svg>

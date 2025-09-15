@@ -1,0 +1,143 @@
+/*
+ * @Author: linqibin
+ * @Date: 2023-01-16 09:45:06
+ * @LastEditors: linqibin
+ * @LastEditTime: 2023-01-16 12:00:09
+ * @Description: 
+ * 
+ * Copyright (c) 2023 by 智慧空间研究院/金地空间科技, All Rights Reserved. 
+ */
+
+@import url('~@/style/mixins.less');
+
+@contentWidth: 1440 - 170 - 22;
+
+.park-overview {
+  background-color: #e5eef7 !important;
+  .hideScrollBar();
+}
+
+.bg {
+  position: relative;
+  padding-top: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 3px 2px 7px 0px rgba(0, 0, 0, 0.05);
+}
+
+.content {
+  height: calc(100% - 6px);
+  min-height: fit-content;
+  //padding: 12px 8px 0px 8px;
+  background-color: #e5eef7;
+
+  .top {
+    display: flex;
+    width: 100%;
+    // height: 120px;
+    height: percentage(138px / 949px);
+    min-height: 117.2px;
+    margin-bottom: 16px;
+  }
+
+  .left {
+    display: inline-block;
+    width: calc(((100% - 64px) / 5) * 2 + 16px);
+    // width: percentage(658px / 1682px);
+    // height: calc(100% - 136px);
+    height: percentage(795px / 949px);
+    margin-right: 16px;
+    vertical-align: top;
+
+    .l-top {
+      width: 100%;
+      // height: calc((100% - 16px) * 0.55);
+      height: percentage(400px / 795px);
+      min-height: 339.72px;
+      // min-height: 340px;
+      margin-bottom: 16px;
+      .bg;
+    }
+
+    .l-bottom {
+      width: 100%;
+      // height: calc((100% - 16px) * 0.45);
+      height: percentage(370px / 795px);
+      min-height: 314.23px;
+      // min-height: 290px;
+      .bg;
+    }
+  }
+
+  .right {
+    display: inline-block;
+    width: calc(((100% - 64px) / 5) * 3 + 32px);
+    // width: percentage(996px / 1682px);
+    // height: calc(100% - 136px);
+    height: percentage(795px / 949px);
+
+    .r-top {
+      width: 100%;
+      // height: calc((100% - 16px) * 0.55);
+      height: percentage(400px / 795px);
+      min-height: 339.72px;
+      // min-height: 340px;
+      margin-bottom: 16px;
+      .bg;
+
+      .incontent {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: calc(100% - 30px);
+      }
+
+      .pay-static {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 35%;
+        height: 100%;
+
+        .subtitle {
+          margin-top: 30px;
+          color: #171717;
+          font-weight: 400;
+          font-size: 14px;
+          font-family: PingFangSC-Regular, PingFang SC;
+        }
+      }
+
+      .income-chart {
+        width: 65%;
+        height: 100%;
+      }
+    }
+
+    .r-bottom,
+    .r-b-right {
+      display: flex;
+      width: 100%;
+      // height: calc((100% - 16px) * 0.45);
+      height: percentage(370px / 795px);
+      // min-height: 290px;
+      min-height: 314.23px;
+
+      .r-b-left,
+      .r-b-right {
+        width: calc((100% - 16px) / 2);
+        height: 100%;
+        .bg;
+      }
+      .r-b-right {
+        flex-direction: column;
+      }
+
+      .r-b-left {
+        margin-right: 16px;
+      }
+    }
+  }
+}

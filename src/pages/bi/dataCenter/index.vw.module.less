@@ -1,0 +1,121 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-02-11 09:16:03
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-05-23 17:26:53
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+.bi-layout {
+  position: relative;
+  min-height: 100vh;
+  //   flex: auto;
+  background-color: #22569b;
+  background-image: url(../../../assets/img/dataCenter/4.jpg);
+  background-position: 0 0;
+  background-size: cover;
+  .row {
+    display: flex;
+    flex-flow: row wrap;
+    padding: 0 20px 20px;
+  }
+  .header {
+    position: relative;
+    width: 100%;
+    height: 70px;
+    font-size: 28px;
+    line-height: 65px;
+    text-align: center;
+    background-image: url('../../../assets/img/dataCenter/2.png');
+    background-position: center;
+    background-size: contain;
+    .guide {
+      position: absolute;
+      top: 50%;
+      right: 10px;
+      z-index: 99;
+      transform: translateY(-50%);
+    }
+    .title {
+      text-shadow: 0 0 1.094vw #00a8ff;
+      background: linear-gradient(180deg, #fff 55%, #00a8ff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .bottom-line {
+      position: absolute;
+      bottom: 6/19.2vw;
+      width: 100%;
+      height: 0.104vw;
+      overflow: hidden;
+      background: -webkit-gradient(
+        linear,
+        left top,
+        right top,
+        from(rgba(3, 97, 117, 0.59)),
+        color-stop(#04deff),
+        to(rgba(138, 165, 199, 0))
+      );
+      background: linear-gradient(90deg, rgba(3, 97, 117, 0.59), #04deff, rgba(138, 165, 199, 0));
+      .light-spot {
+        position: absolute;
+        top: 0;
+        left: -5.208vw;
+        width: 5.208vw;
+        height: 0.104vw;
+        background: -webkit-gradient(
+          linear,
+          left top,
+          right top,
+          from(rgba(0, 222, 255, 0)),
+          color-stop(#00deff),
+          to(rgba(2, 22, 34, 0))
+        );
+        background: linear-gradient(90deg, rgba(0, 222, 255, 0), #00deff, rgba(2, 22, 34, 0));
+        -webkit-animation: move-left 5s linear infinite normal;
+        animation: move-left 5s linear infinite normal;
+      }
+    }
+  }
+
+  .layout-left,
+  .layout-right {
+    width: 450px;
+    > div {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      height: 290px;
+      padding: 12px 14px;
+      background: rgba(0, 168, 255, 0.07);
+      &:nth-of-type(2) {
+        margin: 20px 0;
+      }
+    }
+  }
+  .layout-center {
+    flex: 1;
+  }
+  .layout-left {
+    > div {
+      &:first-of-type {
+        height: 180px;
+      }
+      &:nth-of-type(2) {
+        height: 400px;
+      }
+      &:last-of-type {
+        height: 350px;
+      }
+    }
+  }
+  .layout-right {
+    > div {
+      &:first-of-type {
+        height: 350px;
+      }
+    }
+  }
+}

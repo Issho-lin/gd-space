@@ -1,0 +1,51 @@
+@import url('~@/style/mixins.less');
+
+.tools {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  width: 42px;
+  height: calc(100% - 32px);
+  &_top {
+    flex: 1;
+    padding: 10px 0;
+    background-color: rgba(17, 17, 17, 0.75);
+    .hideScrollBar();
+    .list {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-evenly;
+      min-height: 100%;
+      .item {
+        height: 30px;
+        cursor: pointer;
+      }
+    }
+  }
+  &_btm {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 12px;
+    // height: 168px;
+    padding: 10px 0;
+    background-color: rgba(17, 17, 17, 0.55);
+    > span {
+      height: 28px;
+      line-height: 28px;
+    }
+    i {
+      cursor: pointer;
+      &.disabled {
+        // pointer-events: none;
+        cursor: not-allowed;
+        opacity: 0.8;
+      }
+    }
+  }
+}

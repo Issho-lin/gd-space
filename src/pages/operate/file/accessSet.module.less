@@ -1,0 +1,175 @@
+@import url('~@/style/mixins.less');
+
+.file-access-modal {
+  :global {
+    .ant-modal-body {
+      position: relative;
+      padding: 0 40px 22px;
+    }
+  }
+
+  .top {
+    display: flex;
+    justify-content: space-between;
+    height: 64px;
+    margin-bottom: 18px;
+    padding: 15px 0;
+    border-bottom: 1px solid #d9d9d9;
+    .file-chooser::file-selector-button {
+      width: 0;
+      height: 32px;
+      color: #fff;
+      font-weight: 500;
+      background-color: #ea6732;
+      border: none;
+      border-color: #ea6732;
+      border-radius: 4px;
+      // display: flex;
+      // align-items: center;
+      // justify-content: center;
+      outline: none;
+      opacity: 0;
+    }
+    .file-chooser-label {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 74px;
+      height: 32px;
+      color: #fff;
+      background-color: #ea6732;
+      border: none;
+      border-color: #ea6732;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .file-chooser-form {
+      display: flex;
+      align-items: center;
+    }
+
+    .uploader {
+      display: flex;
+      align-items: center;
+      .tip {
+        margin-left: 10px;
+      }
+    }
+  }
+
+  .left {
+    width: 240px;
+    height: 423px;
+    background: #ffffff;
+    border: 1px solid #c6c3c3;
+    border-radius: 4px;
+
+    .left_t {
+      display: flex;
+      align-items: center;
+      height: 37px;
+      margin-bottom: 6px;
+      padding-left: 14px;
+      color: #3b3939;
+      font-weight: 400;
+      font-size: 16px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      line-height: 37px;
+      border-bottom: 1px solid #dadada;
+
+      span {
+        margin-left: 8px;
+      }
+    }
+  }
+
+  .left_b {
+    padding: 0 4px 0 8px;
+
+    :global {
+      .ant-tree {
+        max-height: 368px;
+        padding-right: 16px;
+        .customScrollBar();
+
+        .ant-tree-switcher {
+          width: auto;
+        }
+
+        .ant-tree-indent-unit {
+          width: 12px;
+        }
+
+        .ant-tree-node-content-wrapper {
+          white-space: nowrap;
+        }
+      }
+    }
+  }
+
+  .right {
+    position: absolute;
+    top: 80px;
+    right: 40px;
+    width: calc(100% - 335px);
+
+    .filter {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      margin-bottom: 7px;
+      color: #757171;
+      font-weight: 600;
+
+      font-size: 14px;
+      font-family: PingFangSC-Semibold, PingFang SC;
+    }
+
+    :global {
+      .ant-table-body {
+        .customScrollBar();
+      }
+    }
+  }
+}
+
+.file-list {
+  background-color: #fff;
+  .file-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-width: 260px;
+    line-height: 22px;
+    // width: 300px;
+    :global {
+      .ant-dropdown-menu-title-content {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .anticon-delete {
+        visibility: hidden;
+      }
+    }
+    .file-left {
+      display: flex;
+      align-items: center;
+      .file-name {
+        // max-width: 250px;
+        // overflow: hidden;
+        // white-space: nowrap;
+        margin-right: 8px;
+        margin-left: 4px;
+      }
+    }
+    &:hover {
+      :global {
+        .anticon-delete {
+          visibility: visible;
+        }
+      }
+    }
+  }
+}

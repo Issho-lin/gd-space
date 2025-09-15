@@ -1,0 +1,118 @@
+@import url('~@/style/mixins.less');
+
+.panel {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 99;
+  width: 380px;
+  height: 63px;
+  max-height: 100%;
+  overflow: hidden;
+  background: var(--color-main-card);
+  border-radius: 6px 6px 0px 0px;
+  box-shadow: 2px 0px 15px 0px rgba(0, 0, 0, 0.23);
+  transition: all 200ms linear;
+  &.open {
+    height: 488px;
+    .overlay_icon {
+      transform: rotate(180deg);
+    }
+  }
+  .header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 63px;
+    padding: 0 15px 0 24px;
+    .progress {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 65px;
+      height: 3px;
+      background-color: #ea5532;
+    }
+    &_right {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      background: rgba(119, 119, 119, 0.33);
+      border-radius: 50%;
+      cursor: pointer;
+    }
+    &_left {
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+      .inhand_icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 34px;
+        height: 34px;
+        // background: #fdeeeb;
+        border-radius: 50%;
+        :global {
+          .iconfont {
+            height: 22px;
+            line-height: 22px;
+          }
+        }
+      }
+      .tip {
+        display: inline-block;
+        height: 22px;
+        margin-right: 26px;
+        margin-left: 14px;
+        color: var(--color-h3);
+        font-weight: 400;
+        font-size: 16px;
+        font-family: PingFangSC, PingFang SC;
+        line-height: 22px;
+      }
+      .overlay_icon {
+        cursor: pointer;
+        transition: all 200ms linear;
+      }
+    }
+  }
+  .content {
+    height: calc(100% - 63px);
+    border-top: 1px solid rgba(203, 203, 203, 0.34);
+    .hideScrollBar();
+    .list {
+      padding: 13px 45px;
+      &_item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        line-height: 36px;
+        &_left,
+        &_right {
+          display: flex;
+          align-items: center;
+        }
+        .device_name {
+          width: 150px;
+          margin-left: 20px;
+          color: var(--color-label);
+          font-weight: 400;
+          font-size: 13px;
+          font-family: PingFangSC, PingFang SC;
+          .multLineEllipsis(1);
+        }
+        .rst_text {
+          margin-left: 10px;
+          color: #74e0a3;
+          font-weight: 400;
+          font-size: 13px;
+          font-family: PingFangSC, PingFang SC;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+.list-card-uploader {
+  .ant-upload-list-picture-card {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .ant-upload-list-picture-card,
+  .ant-upload-select {
+    border: 0 !important;
+    .ant-upload {
+      width: 107px !important;
+      height: 77px !important;
+      background: var(--color-upload-card);
+      border: 1px solid var(--color-upload-border);
+      border-radius: 8px;
+    }
+    .ant-upload-list-item-thumbnail {
+      > img {
+        object-fit: cover;
+        border-radius: 8px;
+      }
+    }
+  }
+  .ant-upload-list-item-container {
+    width: 107px !important;
+    height: 77px !important;
+  }
+  .ant-upload-list-item {
+    width: 107px !important;
+    height: 77px !important;
+    background: var(--color-upload-card);
+    border: 1px solid var(--color-upload-border);
+    border-radius: 8px;
+  }
+  // .ant-upload-select {
+  //   padding: 0;
+  //   background: #f2f7fb;
+  //   border: 0;
+  //   border-radius: 8px;
+  // }
+}

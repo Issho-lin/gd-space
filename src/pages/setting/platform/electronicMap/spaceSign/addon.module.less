@@ -1,0 +1,32 @@
+.list {
+  user-select: none;
+  .item {
+    cursor: move;
+    &.disabled {
+      color: #cccccc;
+      // pointer-events: none;
+      cursor: not-allowed;
+      opacity: 0.8;
+    }
+  }
+
+  .tree {
+    background-color: transparent;
+    :global {
+      .ant-tree-node-content-wrapper.ant-tree-node-selected {
+        color: var(--color-h3);
+        background-color: transparent;
+      }
+    }
+  }
+}
+
+html[theme='dark'] {
+  .list {
+    .item {
+      &.disabled {
+        opacity: 0.5;
+      }
+    }
+  }
+}

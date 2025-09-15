@@ -1,0 +1,72 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-04-06 15:46:37
+ * @LastEditors: linqibin
+ * @LastEditTime: 2022-04-25 17:43:02
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+.execute {
+  background-color: #fff;
+  .content {
+    display: flex;
+    padding-right: 16px;
+  }
+  .split-screen {
+    flex: 1;
+    background-color: #222121;
+  }
+}
+.header {
+  padding-bottom: 14px;
+  padding-left: 28px;
+  .tag {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 28px;
+    margin-left: 10px;
+    color: #ffffff;
+    font-weight: 400;
+    font-size: 14px;
+    background: #4283f1;
+    border-radius: 18px;
+  }
+  .title {
+    display: flex;
+    align-items: center;
+  }
+}
+
+.tool {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  height: 40px;
+  padding-right: 24px;
+  background: #acaeb2;
+  :global {
+    .iconfont {
+      margin-left: 24px;
+      cursor: pointer;
+    }
+  }
+}
+
+.video-box {
+  position: relative;
+  height: 100%;
+  .cut-down {
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    z-index: 999;
+    color: #ffffff;
+    font-size: 12px;
+    span {
+      color: yellow;
+    }
+  }
+}

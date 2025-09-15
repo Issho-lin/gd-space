@@ -1,0 +1,147 @@
+@import url('~@/style/mixins.less');
+
+.desc {
+  margin-left: 16px;
+  color: #ea6732;
+}
+
+.box {
+  border: 1px solid var(--color-box-border);
+  :global {
+    .ant-col-8,
+    .ant-col-14 {
+      border-right: 1px solid var(--color-box-border);
+      &:last-of-type {
+        border-right: 0;
+      }
+    }
+    .ant-checkbox-checked + span {
+      color: var(--color-primary);
+    }
+  }
+  .title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 20px;
+    padding-left: 20px;
+    line-height: 40px;
+    background-color: var(--color-box-header);
+  }
+  .body {
+    height: calc(75vh - 260px + 52px);
+    margin-top: 20px;
+    padding-bottom: 20px;
+    .customScrollBar();
+  }
+  .check-body {
+    height: calc(75vh - 260px);
+    margin-top: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    .customScrollBar();
+  }
+  .checked-body {
+    height: calc(75vh - 260px + 52px);
+    margin-top: 20px;
+    padding-bottom: 20px;
+    .customScrollBar();
+  }
+  .checked-item {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding-right: 20px;
+    padding-left: 20px;
+    line-height: 36px;
+    background-color: transparent;
+    transition: all 300ms;
+    .close-icon {
+      visibility: hidden;
+      cursor: pointer;
+      opacity: 0;
+      transition: all 300ms;
+    }
+    &:hover {
+      background-color: #f5f7fa;
+      .close-icon {
+        visibility: visible;
+        opacity: 1;
+        transition: all 300ms;
+        &:hover {
+          color: var(--color-primary) !important;
+        }
+      }
+    }
+  }
+}
+
+.classify-list {
+  &-item {
+    padding-right: 20px;
+    padding-left: 20px;
+    line-height: 36px;
+    cursor: pointer;
+    transition: all 300ms;
+    &:hover {
+      background-color: #f5f7fa;
+    }
+    &-active {
+      color: var(--color-primary);
+      background-color: #fef2ef;
+    }
+  }
+}
+
+.error-form {
+  border-color: red;
+  :global {
+    .ant-select-selector {
+      border-color: red !important;
+    }
+  }
+}
+
+
+html[theme=dark] {
+  .checked-item {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding-right: 20px;
+    padding-left: 20px;
+    line-height: 36px;
+    background-color: transparent;
+    transition: all 300ms;
+    .close-icon {
+      visibility: hidden;
+      cursor: pointer;
+      opacity: 0;
+      transition: all 300ms;
+    }
+    &:hover {
+      background-color: #1f2f60;
+      .close-icon {
+        visibility: visible;
+        opacity: 1;
+      }
+    }
+  }
+  .classify-list {
+    &-item {
+      padding-right: 20px;
+      padding-left: 20px;
+      line-height: 36px;
+      cursor: pointer;
+      transition: all 300ms;
+      &:hover {
+        background-color: #1f2f60;
+      }
+      &-active {
+        color: var(--color-primary);
+        background-color: #1f2f60;
+      }
+    }
+  }
+}

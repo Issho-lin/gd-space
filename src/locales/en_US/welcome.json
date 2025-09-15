@@ -1,0 +1,16 @@
+{
+  "title": "Welcome to the Tianshu platform",
+  "title2": "",
+  "tips": ", Welcome!",
+  "try": "Try it now",
+  "name1": "Refined management",
+  "desc1": "Fine-grained management and control of physical areas, from the overall building to the unit space, from the control of people to the service of people, to build a window for interaction between people and space.",
+  "name2": "Digital twins",
+  "desc2": "Digital twin technology creates virtual models of physical world entities, such as equipment, systems, or processes, that dynamically reflect, monitor, and analyze data in real time to predict maintenance needs, optimize energy efficiency, and improve building design.",
+  "name3": "Intelligent scene management and control",
+  "desc3": "Deeply explore the business scenarios of building space management, integrate IoT and AI, and realize comprehensive intelligence in energy saving, consumption reduction, environmental safety, and equipment operation and maintenance.",
+  "name4": "Closed-loop security control",
+  "desc4": "Integrate BIM, mobile APP, remote diagnosis, and automatically associate the work order system to form the whole process management of early warning, pre-planning, in-process control, and real-time feedback.",
+  "name5": "Command cockpit",
+  "desc5": "Through the electronic map, the operation information is digitized and visualized, and the building operation data is displayed in an all-round way, so that the space operation is clear, the equipment data collection is more accurate, the real-time is higher, and the business prediction and decision-making assistance are provided."
+}

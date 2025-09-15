@@ -1,0 +1,23 @@
+.help {
+  color: #c0c4cc;
+}
+
+.pass {
+  display: flex;
+  align-items: center;
+  &::before {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    margin-right: 6px;
+    background-color: #1890ff;
+    border-radius: 50%;
+    content: '';
+  }
+}
+
+:global {
+  .icon-edit {
+    cursor: pointer;
+  }
+}

@@ -1,0 +1,124 @@
+.checkAdd {
+  .operation {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+
+    z-index: 9;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 100%;
+    height: 40px;
+    padding-top: 30px;
+    padding-right: 40px;
+
+    padding-bottom: 30px;
+    background-color: var(--color-panel-bg);
+  }
+  .content {
+    margin-top: 16px;
+    padding-bottom: 60px;
+
+    .title {
+      width: 100%;
+      height: 50px;
+      padding-left: 26px;
+      color: var(--color-h3);
+      font-weight: 600;
+      font-size: 14px;
+      font-family: PingFangSC-Medium, PingFang SC;
+      line-height: 50px;
+      background: var(--color-box-header);
+    }
+
+    .basic {
+      padding: 16px 20px;
+      border: 1px solid var(--color-border);
+
+      :global {
+        .ant-col {
+          padding: 0 4px;
+        }
+
+        .ant-picker {
+          width: 100%;
+        }
+
+        .ant-form-item {
+          margin-bottom: 16px;
+        }
+
+        .ant-form-item-label {
+          margin-bottom: 6px;
+        }
+      }
+    }
+
+    .materiel {
+      .materielOperation {
+        display: flex;
+        flex: 1;
+        justify-content: flex-end;
+        padding: 10px 0;
+        padding-right: 10px;
+      }
+    }
+  }
+}
+
+.thead {
+  background-color: var(--color-box-header);
+  :global {
+    .ant-col {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 16px;
+    }
+  }
+}
+
+.tbody {
+  border: 1px solid var(--color-box-border);
+  .tr {
+    width: 100%;
+    // border-bottom: 1px solid #f2f7fb;
+    // &:last-of-type {
+    //     border-bottom: 0;
+    // }
+  }
+  .td {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 16px;
+  }
+  :global {
+    .ant-form-item {
+      width: 100%;
+      margin-bottom: 0 !important;
+    }
+    .file-uploader {
+      text-align: center;
+    }
+    .file-uploader .ant-upload-list {
+      min-width: unset;
+    }
+  }
+}
+
+.required {
+  display: flex;
+  align-items: center;
+  &::before {
+    display: inline-block;
+    margin-right: 4px;
+    color: #ff4d4f;
+    font-size: 14px;
+    font-family: SimSun, sans-serif;
+    line-height: 1;
+    content: '*';
+  }
+}

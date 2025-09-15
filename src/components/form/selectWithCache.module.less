@@ -1,0 +1,49 @@
+.project_selector {
+  height: 36px;
+
+  :global {
+    .ant-select-selector {
+      position: relative;
+      height: 36px;
+      padding-left: 42px !important;
+      background: #f2f6fb !important;
+      border: 1px solid #c6deff !important;
+      border-radius: 4px !important;
+      .ant-select-selection-item {
+        font-weight: 600;
+      }
+
+      &::before {
+        position: absolute;
+        top: 8px;
+        left: 10px;
+        display: block;
+        width: 21px;
+        height: 21px;
+
+        background: url('~@/assets/img/common/project.png');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        content: '';
+      }
+    }
+
+    .ant-select-selection-search-input {
+      height: 40px;
+      padding-left: 30px !important;
+      line-height: 34px;
+    }
+  }
+}
+
+html[theme='dark'] {
+  .project_selector {
+    :global {
+      .ant-select-selector {
+        background: #1a3790 !important;
+        border: 0 !important;
+      }
+    }
+  }
+}

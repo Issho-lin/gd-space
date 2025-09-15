@@ -1,0 +1,173 @@
+@import url('~@/style/mixins.less');
+
+.postButton {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.transfer {
+  width: 560px;
+  height: 429px;
+  margin: auto;
+  // background: #ffffff;
+  border: 1px solid var(--color-box-border);
+  border-radius: 4px;
+
+  .top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 46px;
+    padding: 0 20px;
+    color: #2f73e6;
+    font-weight: 400;
+    font-size: 14px;
+    font-family: PingFangSC-Regular, PingFang SC;
+    background: var(--color-box-header);
+    border-radius: 4px 4px 0px 0px;
+
+    .disabled {
+      color: #ccc;
+      cursor: not-allowed;
+    }
+
+    div {
+      cursor: pointer;
+    }
+  }
+
+  .data {
+    position: relative;
+    display: flex;
+    width: 100%;
+
+    :global {
+      .ant-checkbox-wrapper {
+        display: flex;
+        margin-bottom: 12px;
+      }
+    }
+
+    .title {
+      margin-bottom: 8px;
+      color: var(--color-h3);
+      font-weight: 600;
+      font-size: 14px;
+      font-family: PingFangSC-Medium, PingFang SC;
+    }
+
+    .source {
+      position: relative;
+      width: 50%;
+      height: 370px;
+      padding: 28px 0 0 43px;
+      border-right: 1px solid var(--color-box-border);
+
+      :global {
+        .ant-checkbox-group {
+          max-height: 270px;
+          margin-top: 10px;
+        }
+      }
+    }
+
+    .target {
+      position: relative;
+      width: 50%;
+      height: 370px;
+      padding: 28px 0 0 66px;
+    }
+
+    .noData {
+      position: absolute;
+      top: 46%;
+      left: 50%;
+
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 304px;
+      transform: translate(-50%, -50%);
+
+      img {
+        width: 120px;
+      }
+
+      .text {
+        color: #a3acc0;
+        font-size: 14px;
+      }
+    }
+
+    .operation {
+      position: absolute;
+      top: 40%;
+      left: 45%;
+
+      :global {
+        .ant-btn {
+          width: 34px !important;
+          min-width: 34px;
+          height: 34px !important;
+          margin-bottom: 7px;
+          color: #ea5532;
+          line-height: 34px;
+          background: #fef1ef;
+          border: 1px solid #ea5532;
+          border-radius: 100% !important;
+
+          span {
+            font-size: 18px;
+          }
+        }
+
+        .ant-btn[disabled],
+        .ant-btn[disabled]:hover,
+        .ant-btn[disabled]:focus,
+        .ant-btn[disabled]:active {
+          color: #d9d9d9;
+          text-shadow: none;
+          background: #ffffff;
+          border: 1px solid #d9d9d9;
+          box-shadow: none;
+        }
+      }
+    }
+  }
+
+  :global {
+    .ant-checkbox-group {
+      width: 80%;
+      max-height: 300px;
+      overflow-y: auto;
+      .customScrollBar();
+    }
+  }
+}
+html[theme=dark] {
+  .transfer {
+    .operation {
+      :global {
+        .ant-btn {
+          color: var(--color-theme-font);
+          background: var(--color-primary);
+          border: 1px solid var(--color-primary);
+          font-weight: 600;
+        }
+  
+        .ant-btn[disabled],
+        .ant-btn[disabled]:hover,
+        .ant-btn[disabled]:focus,
+        .ant-btn[disabled]:active {
+          color: #1f4aac !important;
+          text-shadow: none;
+          background: #162a7c;
+          border: 1px solid #162a7c;
+          box-shadow: none;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 132px;
+  padding-right: 40px;
+  padding-left: 40px;
+  background-color: var(--color-panel-bg);
+  border: var(--panel-border);
+  border-radius: var(--panel-border-radius);
+  box-shadow: var(--panel-box-shadow);
+  .item {
+    display: flex;
+    align-items: center;
+    &:first-of-type {
+      margin-bottom: 18px;
+    }
+  }
+  .bar {
+    height: 18px;
+    border-radius: 16px;
+  }
+  .label {
+    width: 84px;
+    height: 31px;
+    margin-right: 20px;
+    color: var(--color-panel-label);
+    font-weight: 400;
+    font-size: 14px;
+    font-family: PingFangSC, PingFang SC;
+    line-height: 31px;
+  }
+  .num {
+    display: flex;
+    align-items: center;
+    height: 32px;
+    margin-left: 12px;
+    color: var(--color-panel-num);
+    font-weight: bold;
+    font-size: 28px;
+    font-family: DINAlternate, DINAlternate;
+    line-height: 32px;
+    .unit {
+      width: 28px;
+      height: 31px;
+      margin-left: 12px;
+      color: var(--color-panel-label);
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC, PingFang SC;
+      line-height: 31px;
+    }
+  }
+}

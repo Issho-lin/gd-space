@@ -1,0 +1,43 @@
+.volume-bar {
+  position: relative;
+  width: 100px;
+  height: 7px;
+  margin-left: 12px;
+  background: #f3f1f0;
+  border-radius: 6px;
+  cursor: pointer;
+  &-inner {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 100%;
+    background: #f46143;
+    border-radius: 6px;
+  }
+  &-pointer {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    background: #f46143;
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+    box-shadow: 1px 1px 4px 0px rgba(0, 0, 0, 0.2);
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    // border: 2px solid #ffffff;
+  }
+}
+
+.volume {
+  display: flex;
+  align-items: center;
+  margin-left: 38px;
+  :global {
+    .iconfont {
+      cursor: pointer;
+    }
+  }
+}

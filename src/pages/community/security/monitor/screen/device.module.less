@@ -1,0 +1,142 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-03-30 14:25:51
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-07-18 17:35:52
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+html[theme='light'] {
+  .title {
+    --color-title-bg: #efefef;
+  }
+  .list,
+  .group-list {
+    // --color-avtive-item: #3b3939;
+    // --color-active-bg: #faf2f0;
+    // --color-active-before: var(--color-primary);
+    --color-avtive-item: var(--color-primary);
+    --color-active-bg: transparent;
+    --color-active-before: transparent;
+  }
+}
+html[theme='dark'] {
+  .title {
+    --color-title-bg: #00124a;
+  }
+  .list,
+  .group-list {
+    --color-avtive-item: var(--color-primary);
+    --color-active-bg: transparent;
+    --color-active-before: transparent;
+  }
+}
+
+.device-list {
+  flex: 1;
+  .hideScrollBar();
+}
+.title {
+  display: flex;
+  align-items: center;
+  height: 32px;
+  margin-top: 8px;
+  margin-bottom: 8px;
+  padding-left: 16px;
+  color: var(--color-theme-font);
+  font-weight: 600;
+  font-size: 14px;
+  background: var(--color-title-bg);
+  border-radius: 2px;
+  i {
+    margin-right: 6px;
+    font-weight: 400;
+  }
+}
+.list {
+  .item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 28px;
+    margin-bottom: 3px;
+    padding-left: 36px;
+    color: var(--color-theme-font);
+    line-height: 28px;
+    border-radius: 2px;
+    cursor: pointer;
+    .multLineEllipsis(1);
+    // &.disabled {
+    //   pointer-events: none;
+    //   color: rgba(0, 0, 0, 0.25);
+    //   cursor: not-allowed;
+    // }
+    &.active {
+      color: var(--color-avtive-item);
+      background: var(--color-active-bg);
+      &::before {
+        position: absolute;
+        top: 50%;
+        left: 0;
+        width: 3px;
+        height: 17px;
+        background: var(--color-active-before);
+        transform: translateY(-50%);
+        content: '';
+      }
+    }
+  }
+}
+
+.group-list {
+  :global {
+    .ant-tree {
+      .ant-tree-switcher {
+        width: auto !important;
+      }
+    }
+    .ant-tree-treenode {
+      width: 100%;
+      margin: 1px 0;
+      padding: 0;
+      padding-left: 22px;
+      border-radius: 2px;
+      &.ant-tree-treenode-selected {
+        position: relative;
+        color: var(--color-avtive-item);
+        background: var(--color-active-bg);
+        &::before {
+          position: absolute;
+          top: 50%;
+          left: 0;
+          width: 3px;
+          height: 17px;
+          background: var(--color-active-before);
+          transform: translateY(-50%);
+          content: '';
+        }
+      }
+      .ant-tree-node-content-wrapper {
+        &.ant-tree-node-selected {
+          background: transparent;
+        }
+      }
+      .ant-tree-node-content-wrapper {
+        line-height: 28px;
+      }
+      .ant-tree-switcher {
+        width: auto;
+        line-height: 28px;
+      }
+      .ant-tree-indent-unit {
+        width: 12px;
+      }
+      .ant-tree-title {
+        .multLineEllipsis(1);
+      }
+    }
+  }
+}

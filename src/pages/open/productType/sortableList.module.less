@@ -1,0 +1,126 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-01-12 14:14:44
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-04-01 17:27:18
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+.list-item {
+  display: flex;
+  justify-content: space-between;
+  height: 36px;
+  margin-top: 2px;
+  padding-right: 10px;
+  padding-left: 10px;
+  color: #3b3939;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 36px;
+  border-radius: 4px;
+  cursor: pointer;
+
+  .content {
+    display: flex;
+    align-items: center;
+
+    .icon {
+      margin-right: 10px;
+    }
+  }
+
+  .action {
+    display: flex;
+
+    .count {
+      color: #757171;
+    }
+  }
+
+  :global {
+    .ant-input-affix-wrapper {
+      border-radius: 4px;
+    }
+  }
+
+  &:hover,
+  &.active {
+    color: #3b3939;
+    background: #faf2f0;
+
+    :global {
+      .ant-input-affix-wrapper {
+        border-color: transparent !important;
+      }
+    }
+  }
+
+  &.active {
+    .content {
+      span {
+        font-weight: 600;
+        font-family: PingFangSC-Semibold, PingFang SC;
+      }
+    }
+  }
+
+  // &.active {
+  //   color: #ffffff;
+  //   background: #faf2f0;
+  //   :global {
+  //     .ant-input-affix-wrapper {
+  //       border-color: transparent !important;
+  //     }
+  //   }
+  // }
+
+  // .text {
+  //   margin-left: 6px;
+  // }
+  :global {
+    .iconfont {
+      margin-left: 18px;
+    }
+
+    .icon-document {
+      margin-left: 0;
+    }
+  }
+
+  .confirm-icon {
+    color: #52c41a;
+    cursor: pointer;
+  }
+}
+
+html[theme='dark'] {
+  .list-item {
+    color: #d9d9d9;
+
+    .action {
+      .count {
+        color: var(--color-label) !important;
+      }
+    }
+
+    &:hover,
+    &.active {
+      color: var(--color-h3) !important;
+      background: var(--color-tree-node-selected);
+
+      i {
+        color: var(--color-h3) !important;
+      }
+
+      :global {
+        .icon-confirm {
+          color: #52c41a !important;
+          cursor: pointer;
+        }
+      }
+    }
+  }
+}

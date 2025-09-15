@@ -1,0 +1,62 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-01-20 17:22:06
+ * @LastEditors: linqibin
+ * @LastEditTime: 2022-03-01 14:17:42
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+.person-type-options {
+  :global {
+    .rc-virtual-list-holder-inner {
+      flex-direction: row !important;
+      flex-wrap: wrap;
+      align-items: center;
+      padding: 18px 15px;
+      // justify-content: center;
+      .ant-select-item-option {
+        width: calc(50% - 5px) !important;
+        height: 26px;
+        margin-right: 10px;
+        margin-bottom: 8px;
+        border: 1px solid #d9d9d9;
+        border-radius: 2px !important;
+        &:nth-of-type(2n) {
+          margin-right: 0;
+        }
+        .ant-select-item-option-content {
+          color: #403e3e;
+          text-align: center;
+          // font-weight: 400;
+        }
+        &:hover {
+          background-color: transparent;
+          border-color: #ef7258;
+        }
+        &.ant-select-item-option-active {
+          background-color: transparent;
+        }
+        &.ant-select-item-option-selected {
+          border-color: #ef7258;
+        }
+      }
+    }
+  }
+}
+
+.form {
+  :global {
+    .ant-form-item {
+      margin-bottom: 16px;
+      &.ant-form-item-with-help {
+        margin-bottom: 0;
+      }
+      .ant-col-14 {
+        .ant-form-item-control-input-content {
+          display: flex;
+        }
+      }
+    }
+  }
+}

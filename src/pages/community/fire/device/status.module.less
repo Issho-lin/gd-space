@@ -1,0 +1,110 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-12-22 09:34:54
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-02-29 17:25:49
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 智慧空间研究院/金地空间科技, All Rights Reserved. 
+ */
+.status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 22px;
+  border: 1px solid #74e0a3;
+  border-radius: 13px;
+  &.online {
+    color: #74e0a3;
+    background: #f0fff7;
+    border: 1px solid #74e0a3;
+  }
+  &.loss {
+    color: #f4ae43;
+    background: #fdf3e2;
+    border: 1px solid #f4ae43;
+  }
+  &.offline {
+    color: #c5c5c5;
+    background: #f4f4f4;
+    border: 1px solid #c5c5c5;
+  }
+  &.fault {
+    color: #fb3232;
+    background: #ffecec;
+    border: 1px solid #fb3232;
+  }
+}
+
+.handle-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 22px;
+  color: #74e0a3;
+  background: #f0fff7;
+  border: 1px solid #74e0a3;
+  border-radius: 13px;
+  &.resolved {
+    color: #c5c5c5;
+    background: #f4f4f4;
+    border-color: #c5c5c5;
+  }
+}
+
+html[theme=dark] {
+  .status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 22px;
+    border: 1px solid #74e0a3;
+    border-radius: 13px;
+    &.online {
+      color: #fff;
+      color: #59bb84;
+      background-color: transparent;
+      border: 1px solid #74e0a3;
+    }
+    &.loss {
+      color: #f4ae43;
+      color: #fdf3e2;
+      background-color: transparent;
+      border: 1px solid #f4ae43;
+    }
+    &.offline {
+      color: #1e46a5;
+      color: #102872;
+      background-color: transparent;
+      border: 1px solid #1e46a5;
+    }
+    &.fault {
+      color: #fb3232;
+      color: #ffecec;
+      background-color: transparent;
+      border: 1px solid #fb3232;
+    }
+  }
+  
+  .handle-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 22px;
+    color: #74e0a3;
+    color: #f0fff7;
+    background-color: transparent;
+    border: 1px solid #74e0a3;
+    border-radius: 13px;
+    &.resolved {
+      color: #c5c5c5;
+      color: #f4f4f4;
+      background-color: transparent;
+      border-color: #c5c5c5;
+    }
+  }
+}

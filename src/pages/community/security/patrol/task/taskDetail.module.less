@@ -1,0 +1,115 @@
+/*
+ * @Author: liuyue
+ * @Date: 2022-02-24 14:48:50
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-02-29 15:39:52
+ * @Description:
+ *
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved.
+ */
+@import url('~@/style/mixins.less');
+.task-detail {
+  position: relative;
+  margin-bottom: 32px;
+  .content {
+    display: flex;
+    .info {
+      display: flex;
+      width: 100%;
+      padding: 16px 10px 18px 24px;
+      background-color: var(--color-drawer-card);
+      border-radius: 4px;
+      .label {
+        width: 100px;
+        min-width: fit-content;
+        color: var(--color-label);
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC-Regular, PingFang SC;
+      }
+      .value {
+        flex: 1;
+        color: var(--color-theme-font);
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC-Regular, PingFang SC;
+        &.ellipsis {
+          .lineEllipsis();
+        }
+      }
+      :global {
+        .ant-row {
+          width: 100%;
+          margin-right: 0;
+          margin-left: 0;
+        }
+        .ant-col {
+          display: flex;
+        }
+      }
+    }
+  }
+  .title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 25px;
+    margin-top: 24px;
+    margin-bottom: 16px;
+    color: var(--color-h3);
+    font-weight: 600;
+    font-size: 14px;
+    font-family: PingFangSC-Semibold, PingFang SC;
+  }
+  .executivePepole {
+    display: flex;
+    flex-wrap: wrap;
+    .executive_item {
+      position: relative;
+      box-sizing: content-box;
+      min-width: 60px;
+      height: 26px;
+      margin-right: 12px;
+      margin-bottom: 8px;
+      padding: 0 12px;
+      color: var(--color-label);
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      line-height: 26px;
+      text-align: center;
+      background: var(--color-drawer-card);
+      border: 1px solid #d9d9d9;
+      border-radius: 13px;
+    }
+  }
+  .cycleInfo {
+    display: flex;
+    margin-bottom: 15px;
+    .label {
+      margin-right: 6px;
+      color: var(--color-label);
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+    }
+    .value {
+      color: var(--color-theme-font);
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+    }
+  }
+}
+.task-edit {
+  display: none;
+}
+.isEdit {
+  .task-detail {
+    display: none;
+  }
+  .task-edit {
+    display: block;
+    background: red;
+  }
+}

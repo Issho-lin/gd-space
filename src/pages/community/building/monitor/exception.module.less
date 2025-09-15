@@ -1,0 +1,170 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-04-26 16:03:00
+ * @LastEditors: linqibin
+ * @LastEditTime: 2022-07-12 10:13:07
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+.exception {
+  width: 242px;
+  height: calc(100% - 148px - 16px - 24px);
+  margin: auto;
+  // margin-top: 24px;
+  // overflow: hidden;
+  .title {
+    display: flex;
+    align-items: center;
+    margin-bottom: 14px;
+    .icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      background-color: #f9a314;
+      border-radius: 50%;
+    }
+    .text {
+      margin-left: 10px;
+      color: #3b3939;
+      font-weight: 600;
+      font-size: 16px;
+      line-height: 22px;
+    }
+  }
+  .list {
+    height: calc(100% - 14px - 31px);
+    padding-top: 10px;
+    padding-left: 4px;
+    .hideScrollBar();
+    :global {
+      .ant-timeline-item {
+        padding-bottom: 10px;
+      }
+      .ant-timeline-item-tail {
+        top: 15px;
+        border-left: 1px solid #ea5532;
+      }
+      .ant-timeline-item-head {
+        top: 5px;
+      }
+      .ant-timeline-item-content {
+        margin-left: 14px;
+        &:hover {
+          background-color: #f1f3f7;
+        }
+      }
+      .ant-timeline-item-last {
+        padding-bottom: 0;
+        .ant-timeline-item-tail {
+          display: block;
+          height: calc(100% - 20px);
+        }
+        > .ant-timeline-item-content {
+          min-height: unset;
+        }
+      }
+    }
+  }
+}
+
+.item {
+  position: relative;
+  padding: 8px 12px;
+  // background-color: #F1F3F7;
+  border-radius: 4px;
+  cursor: pointer;
+  .arrow(right, 6px, 1px, #D2D2D2);
+  &::after {
+    right: 10px;
+  }
+  .title {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    .status {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 20px;
+      margin-right: 6px;
+      color: #ffffff;
+      font-weight: 400;
+      font-size: 12px;
+      line-height: 17px;
+      background: #f9a314;
+      border-radius: 12px;
+    }
+    .name {
+      color: #313131;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+      .multLineEllipsis();
+    }
+  }
+  .desc {
+    height: 17px;
+    margin-bottom: 3px;
+    color: #757171;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 17px;
+  }
+  .time {
+    height: 17px;
+    color: #757171;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 17px;
+  }
+}
+
+:global(.darker) {
+  .exception {
+    .title {
+      .text {
+        color: var(--dark-normal-font-color);
+      }
+    }
+    .list {
+      :global {
+        .ant-timeline-item-content {
+          margin-left: 14px;
+          border-radius: 4px;
+          &:hover {
+            background-color: #545d7f;
+          }
+        }
+      }
+    }
+  }
+  .item {
+    .title {
+      .name {
+        color: var(--dark-normal-font-color);
+      }
+    }
+    .desc,
+    .time {
+      color: #b6bcc9;
+    }
+  }
+
+  :global {
+    .ant-timeline-item-head {
+      background-color: transparent;
+      &-blue {
+        border-color: #656d7e;
+      }
+    }
+    .ant-timeline-item-tail {
+      border-color: #656d7e !important;
+    }
+  }
+}

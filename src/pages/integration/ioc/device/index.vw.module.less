@@ -1,0 +1,224 @@
+/*
+ * @Author: linqibin
+ * @Date: 2023-02-28 17:51:41
+ * @LastEditors: liuyue
+ * @LastEditTime: 2024-09-27 16:04:29
+ * @Description: 
+ * 
+ * Copyright (c) 2023 by 智慧空间研究院/金地空间科技, All Rights Reserved. 
+ */
+.device-ioc {
+  position: relative;
+  height: 1080px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #151e36 0%, #12192e 100%);
+  // background-image: url('~@/assets/img/ioc/b.png');
+  // background-image: url('~@/assets/img/ioc/d.png');
+  background-repeat: no-repeat;
+  background-position: bottom;
+  background-size: cover;
+  // &.iot-project {
+  //   background-image: url('~@/assets/img/ioc/d.png');
+  // }
+  // &.yuefangcheng {
+  //   background-image: url('~@/assets/img/ioc/b.png');
+  // }
+
+  .header {
+    position: absolute;
+    top: 0;
+    z-index: 4;
+    width: 100%;
+  }
+  .left {
+    position: absolute;
+    top: 78px;
+    left: 16px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 390px;
+    height: calc(100% - 78px);
+    padding: 23px 0 14px;
+    animation: leftToShow 500ms linear forwards;
+
+    .energy {
+      position: relative;
+      width: 387px;
+      height: calc(537px + 29px);
+      border: 1px solid #4b79c9;
+    }
+    .abnormal {
+      position: relative;
+      width: 387px;
+      height: calc(355px + 28px);
+      border: 1px solid #4b79c9;
+    }
+  }
+  .right {
+    position: absolute;
+    top: 78px;
+    right: 16px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 390px;
+    height: calc(100% - 78px);
+    padding: 23px 0 14px;
+    animation: rightToShow 500ms linear forwards;
+    .device {
+      width: 387px;
+      height: calc(526px + 29px);
+      border: 1px solid #4b79c9;
+    }
+    .alarm {
+      position: relative;
+      width: 387px;
+      height: calc(367px + 27px);
+      border: 1px solid #4b79c9;
+    }
+  }
+  .bottom {
+    position: absolute;
+    bottom: 14px;
+    left: 50%;
+    z-index: 2;
+    width: 1002px;
+    height: 206px;
+    padding-top: 18px;
+    padding-right: 24px;
+    padding-left: 24px;
+    background: rgba(0, 0, 0, 0.55);
+    border: 1px solid #4b79c9;
+    border-radius: 13px;
+    transform: translateX(-50%);
+    animation: bottomToShow 500ms linear forwards;
+  }
+
+  .topCover {
+    position: absolute;
+    left: 0;
+    z-index: 2;
+    width: 100%;
+    height: 230px;
+    background: linear-gradient(180deg, #000000 0%, rgba(13, 18, 50, 0) 100%);
+    transform: none;
+    pointer-events: none;
+  }
+
+  .leftCover {
+    position: absolute;
+    left: 0;
+    z-index: 2;
+    width: 634px;
+    height: 100%;
+    background: linear-gradient(
+      90deg,
+      rgba(13, 18, 50, 0.95) 0%,
+      rgba(13, 18, 50, 0.55) 51%,
+      rgba(13, 18, 50, 0) 100%
+    );
+    opacity: 0.82;
+    pointer-events: none;
+  }
+
+  .rightCover {
+    position: absolute;
+    right: 0;
+    z-index: 2;
+    width: 634px;
+    height: 100%;
+    background: linear-gradient(
+      90deg,
+      rgba(13, 18, 50, 0) 0%,
+      rgba(13, 18, 50, 0.55) 51%,
+      rgba(13, 18, 50, 0.95) 100%
+    );
+    opacity: 0.82;
+    pointer-events: none;
+  }
+
+  .bottomCover {
+    position: absolute;
+    bottom: 0;
+    z-index: 2;
+    width: 100%;
+    height: 298px;
+    background: linear-gradient(180deg, rgba(13, 18, 50, 0) 0%, rgba(0, 0, 0, 0.42) 100%);
+    transform: none;
+    opacity: 0.7;
+    pointer-events: none;
+  }
+
+  // &.lincaoyuan {
+
+  // }
+}
+
+@keyframes leftToShow {
+  from {
+    left: -100px;
+    opacity: 0;
+  }
+  to {
+    left: 16px;
+    opacity: 1;
+  }
+}
+
+@keyframes rightToShow {
+  from {
+    right: -100px;
+    opacity: 0;
+  }
+  to {
+    right: 16px;
+    opacity: 1;
+  }
+}
+
+@keyframes bottomToShow {
+  from {
+    bottom: -100px;
+    opacity: 0;
+  }
+  to {
+    bottom: 14px;
+    opacity: 1;
+  }
+}
+
+@keyframes leftToShow {
+  from {
+    left: -100px;
+    opacity: 0;
+  }
+  to {
+    left: 16px;
+    opacity: 1;
+  }
+}
+
+@keyframes rightToShow {
+  from {
+    right: -100px;
+    opacity: 0;
+  }
+  to {
+    right: 16px;
+    opacity: 1;
+  }
+}
+
+@keyframes bottomToShow {
+  from {
+    bottom: -100px;
+    opacity: 0;
+  }
+  to {
+    bottom: 14px;
+    opacity: 1;
+  }
+}

@@ -1,0 +1,78 @@
+@import url('~@/style/mixins.less');
+
+.content {
+  display: flex;
+  height: 100%;
+  .left {
+    width: 260px;
+    height: 470px;
+    margin-right: 10px;
+
+    border: 1px solid var(--color-box-border);
+    border-radius: 4px;
+
+    .title {
+      padding: 10px;
+      background-color: var(--color-no-picture);
+    }
+    .scrollview {
+      height: calc(100% - 42px);
+      padding-top: 20px;
+      padding-bottom: 20px;
+      .customScrollBar(5px, #dae4ed);
+    }
+  }
+  .play_type {
+    // margin-bottom: 20px;
+    label {
+      .required {
+        color: red;
+      }
+    }
+  }
+  .right {
+    // flex: 1;
+    width: calc(100% - 260px);
+    .search {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+      // .title {
+      //   font-weight: 550;
+      //   font-size: 14px;
+      // }
+      .input-group {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+      }
+    }
+    .tip {
+      padding-left: 10px;
+      color: #1e1e1e;
+      font-size: 14px;
+      transform: translateY(-45px);
+      pointer-events: none;
+      .num {
+        color: #ea5532;
+        font-weight: 600;
+      }
+    }
+    :global {
+      .ant-table-body {
+        .customScrollBar();
+      }
+    }
+  }
+}
+
+.table_check_box_container {
+  position: relative;
+}
+.check_all_with_table {
+  position: absolute;
+  top: 12px;
+  left: 9px;
+  z-index: 99;
+}

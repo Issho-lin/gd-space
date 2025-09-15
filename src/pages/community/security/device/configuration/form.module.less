@@ -1,0 +1,77 @@
+/*
+ * @Author: liuyue
+ * @Date: 2022-04-06 15:30:57
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-02-29 16:56:09
+ * @Description:
+ *
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved.
+ */
+@import url('~@/style/mixins.less');
+
+.add-form {
+  :global {
+    .ant-row {
+      place-content: flex-end;
+    }
+    .ant-form-item-label {
+      text-align: right;
+    }
+    .form-span-text {
+      display: inline-block;
+      margin-top: 10px;
+      margin-bottom: 16px;
+      margin-left: 10px;
+      color: var(--color-h3);
+      font-weight: 600;
+      font-size: 14px;
+      font-family: PingFangSC-Semibold, PingFang SC;
+      line-height: 20px;
+    }
+    .ant-col-14 {
+      flex: 0 0 76%;
+      max-width: 76%;
+    }
+    .ant-col-4 {
+      flex: 0 0 24%;
+      max-width: 24%;
+    }
+    .ant-form-item-extra {
+      position: absolute;
+      height: 0;
+      margin-left: 102%;
+      color: #757171;
+      transform: translateY(5px);
+    }
+  }
+  .line {
+    width: 638px;
+    height: 1px;
+    margin-bottom: 10px;
+    margin-left: 14px;
+    background-color: #d9d9d9;
+  }
+}
+
+.button-item {
+  margin-top: 8px;
+  button:not([disabled]) {
+    color: #f78d5c;
+    background-color: #fff;
+    border-color: #f78d5c;
+  }
+  button {
+    i {
+      font-weight: 500;
+      font-size: 12px;
+    }
+  }
+}
+
+.park-modal {
+  :global {
+    .ant-modal-body {
+      padding: 46px 100px;
+    }
+  }
+}

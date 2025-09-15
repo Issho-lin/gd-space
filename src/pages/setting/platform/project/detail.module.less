@@ -1,0 +1,92 @@
+@import url('~@/style/mixins.less');
+.projectDetail {
+  position: relative;
+  .content {
+    display: flex;
+    margin-bottom: 26px;
+    .info {
+      display: flex;
+      width: 100%;
+      padding: 16px 10px 18px 24px;
+      background-color: var(--color-drawer-card);
+      border-radius: 4px;
+      .label {
+        flex: 2;
+        min-width: fit-content;
+        color: var(--color-label);
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC-Regular, PingFang SC;
+      }
+      .value {
+        flex: 5;
+        color: var(--color-theme-font);
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC-Regular, PingFang SC;
+        &.ellipsis {
+          .lineEllipsis();
+        }
+      }
+      :global {
+        .ant-row {
+          width: 100%;
+          margin-right: 0;
+          margin-left: 0;
+        }
+        .ant-col {
+          display: flex;
+        }
+      }
+    }
+  }
+  .title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 25px;
+    margin-top: 24px;
+    margin-bottom: 16px;
+    color: var(--color-h3);
+    font-weight: 600;
+    font-size: 14px;
+    font-family: PingFangSC-Semibold, PingFang SC;
+  }
+  :global {
+    .ant-table-body {
+      .customScrollBar();
+    }
+  }
+}
+
+:global {
+  .add-authPeople-modal {
+    .projectTab {
+      &.disabled {
+        .ant-table-cell {
+          color: #afafaf;
+          background: #ffffff;
+          .deviceStatus_0,
+          .deviceStatus_1,
+          .deviceStatus_2 {
+            color: #afafaf;
+          }
+        }
+      }
+    }
+    .ant-table-cell-scrollbar {
+      background-color: transparent !important;
+    }
+    .ant-btn {
+      transition: all 300ms linear;
+    }
+    .error {
+      margin: 8px 0 0 10px;
+      color: #ff4d4f;
+      font-size: 12px;
+    }
+    .rc-virtual-list-scrollbar-horizontal {
+      display: none !important;
+    }
+  }
+}

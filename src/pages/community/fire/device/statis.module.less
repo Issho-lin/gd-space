@@ -1,0 +1,80 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-12-21 10:29:37
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-04-01 15:59:43
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 智慧空间研究院/金地空间科技, All Rights Reserved. 
+ */
+html[theme='light'] {
+  .device-statis {
+    --color-value: #1e1e1e;
+    --color-label: #9f9f9f;
+  }
+}
+html[theme='dark'] {
+  .device-statis {
+    --color-value: var(--color-panel-num);
+    --color-label: var(--color-label);
+    border: var(--panel-border);
+    box-shadow: var(--panel-box-shadow);
+  }
+}
+.device-statis {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  height: 250px;
+  margin: 18px 0 30px;
+  background: var(--color-panel-bg);
+  border-radius: 8px;
+  &::after {
+    position: absolute;
+    bottom: -30px;
+    display: block;
+    width: 100%;
+    height: 1px;
+    background-color: var(--color-hr-border);
+    content: '';
+  }
+  &-item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 20%;
+    &::after {
+      position: absolute;
+      top: 50%;
+      right: 0;
+      width: 1px;
+      height: 54px;
+      background-color: rgba(151, 151, 151, 0.18);
+      transform: translateY(-50%);
+      content: '';
+    }
+    &:nth-of-type(5n) {
+      &::after {
+        display: none;
+      }
+    }
+  }
+  &-value {
+    height: 32px;
+    color: var(--color-value);
+    // font-weight: bold;
+    font-size: 28px;
+    font-family: DINAlternate-Bold, DINAlternate;
+    line-height: 32px;
+  }
+  &-label {
+    height: 31px;
+    color: var(--color-label);
+    font-weight: 400;
+    font-size: 14px;
+    font-family: PingFangSC-Regular, PingFang SC;
+    line-height: 31px;
+  }
+}

@@ -1,0 +1,42 @@
+.form {
+  .title {
+    margin-bottom: 16px;
+    color: var(--color-h3);
+    font-weight: 600;
+    font-size: 16px;
+    font-family: PingFangSC-Semibold, PingFang SC;
+    line-height: 22px;
+  }
+  .extra {
+    position: absolute;
+    padding-left: 10px;
+    color: #757171;
+    font-size: 14px;
+    line-height: 32px;
+  }
+  :global {
+    .ant-form-item {
+      margin-bottom: 16px !important;
+      &.ant-form-item-has-error {
+        margin-bottom: 0 !important;
+      }
+      &.base-form-item {
+        .ant-form-item-explain-connected {
+          display: flex;
+          > div:first-of-type {
+            width: 208px;
+          }
+        }
+      }
+      &.recharge-count-form-item {
+        .ant-form-item-control-input-content {
+          display: flex;
+          align-items: center;
+          // > div:first-of-type {
+          //   width: 180px;
+          // }
+        }
+      }
+    }
+  }
+}

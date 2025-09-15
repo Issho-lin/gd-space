@@ -1,0 +1,189 @@
+/*
+ * @Author: liuyue
+ * @Date: 2022-02-21 08:40:22
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-01-31 11:08:30
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+
+.pay {
+  position: relative;
+  width: 100%;
+  height: auto;
+  // border: 1px solid #d9d9d9;
+  .title {
+    position: absolute;
+    top: 14px;
+    left: 20px;
+    height: 20px;
+    color: #3b3939;
+    font-weight: 600;
+    font-size: 16px;
+    font-family: PingFangSC-Semibold, PingFang SC;
+  }
+  .filter {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 20px;
+    // height: 105px;
+    // padding: 32px 0;
+    // padding-left: 22%;
+    // line-height: 105px;
+    :global {
+      .ant-form-inline {
+        justify-content: center;
+        width: 100%;
+        .ant-form-item {
+          &:first-of-type,
+          &:nth-of-type(2) {
+            width: 26.9%;
+          }
+        }
+        .ant-col-16 {
+          max-width: unset;
+        }
+      }
+      .ant-input-prefix {
+        display: none;
+      }
+    }
+  }
+  .result {
+    display: block;
+    // height: 200px;
+    background-color: #fafafa;
+    transition: all linear 1s;
+    &.hide {
+      display: none;
+    }
+    :global {
+      .ant-btn-primary {
+        margin-top: 20px;
+        margin-left: 0;
+      }
+      .ant-form-inline .ant-form-item {
+        margin-left: -11px;
+        &:nth-of-type(2) {
+          margin-left: 24px;
+        }
+      }
+    }
+    .cashAmount {
+      height: 60px;
+      color: #f46143;
+      font-weight: 600;
+      font-size: 44px;
+      font-family: PingFangSC-Semibold, PingFang SC;
+      line-height: 60px;
+    }
+    .label {
+      color: #757171;
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      line-height: 20px;
+    }
+    .value {
+      color: #3b3939;
+      color: #f46143;
+      font-weight: 600;
+      font-size: 14px;
+      font-family: PingFangSC-Semibold, PingFang SC;
+    }
+    .rules {
+      margin-top: 10px;
+      color: #2f73e6;
+      font-weight: 400;
+      font-size: 12px;
+      font-family: PingFangSC-Regular, PingFang SC;
+    }
+    .row {
+      display: flex;
+      width: 100%;
+      .col {
+        &:nth-of-type(1) {
+          width: 356px;
+          padding-top: 42px;
+          padding-left: 103px;
+          background-color: #fef3f1;
+        }
+        &:nth-of-type(2) {
+          width: calc(100% - 356px);
+          // padding-left: 80px;
+          padding-left: percentage((63px / 1282px));
+        }
+      }
+    }
+  }
+  .mainInfo {
+    position: relative;
+    padding: 30px 0;
+    .item {
+      margin-bottom: 19px;
+      color: #757171;
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      .label {
+        padding-left: 10px;
+        color: #757171;
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC-Regular, PingFang SC;
+      }
+      .value {
+        color: #3b3939;
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC-Regular, PingFang SC;
+      }
+    }
+    .pay-form-item {
+      margin-bottom: 0 !important;
+      :global {
+        .ant-col-6 {
+          flex: unset !important;
+          width: 80px !important;
+          max-width: unset !important;
+        }
+      }
+    }
+  }
+}
+
+// @media screen and (max-width: 1400px) {
+//   .filter {
+//     height: 97px !important;
+//     padding: 29px 0 !important;
+//     padding-left: 15% !important;
+//     :global {
+//       .ant-form .ant-form-item {
+//         &:nth-of-type(2) {
+//           margin-left: 60px !important;
+//         }
+//       }
+//     }
+//   }
+// }
+
+// @media screen and (min-width: 1400px) and (max-width: 1600px) {
+//   .filter {
+//     padding-left: 18% !important;
+//     :global {
+//       .ant-form .ant-form-item {
+//         &:nth-of-type(2) {
+//           margin-left: 150px !important;
+//         }
+//       }
+//     }
+//   }
+// }
+
+.divider {
+  height: 1px;
+  margin-top: 30px;
+  background-color: rgba(203, 203, 203, 0.51);
+}

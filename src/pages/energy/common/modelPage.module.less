@@ -1,0 +1,117 @@
+.card {
+  box-shadow: 4px 4px 7px -1px rgba(224, 115, 85, 1) !important;
+}
+.card-color {
+  background: #f7fbff;
+  border-color: #e6efff;
+  box-shadow: 4px 4px 7px -1px rgba(0, 0, 0, 0.05);
+  :global {
+    .ant-card-actions {
+      background-color: transparent;
+      border-color: #e6efff;
+    }
+    .ant-card-head {
+      border-color: #e6efff;
+    }
+  }
+}
+.title {
+  color: var(--color-theme-font);
+
+  font-weight: 600;
+  font-size: 16px;
+}
+.card-image {
+  width: 100%;
+  object-fit: contain;
+}
+.setTop {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: 20px;
+  padding: 2px;
+  color: #3b3939;
+  font-size: 10px;
+  line-height: 20px;
+  background-color: #e0ebfc;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  background-color: white;
+  border-radius: 8px;
+}
+.txt {
+  margin: 0 4px;
+  font-weight: 400;
+}
+.createArea {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border: 1px dashed #e8e8e8;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.15s ease-in;
+}
+.iconArea {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: #c8dff2;
+  border-radius: 50%;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.03);
+  transition: all 0.15s ease-in;
+}
+
+.icon {
+  color: white;
+  background-color: transparent;
+  transition: all 0.15s ease-in;
+}
+.textArea {
+  margin-top: 10px;
+  color: var(--color-theme-font);
+  font-weight: 400;
+  font-size: 14px;
+  transition: all 0.15s ease-in;
+}
+.createArea:hover {
+  border-color: #e07355;
+  .iconArea {
+    background: #e07355;
+  }
+  .icon {
+    color: white;
+  }
+  .textArea {
+    color: #e07355;
+  }
+}
+html[theme='dark'] {
+  .card-color {
+    background: var(--color-panel-bg);
+    border-color: var(--color-box-border);
+    :global {
+      .ant-card-actions {
+        background-color: transparent;
+        border-color: rgba(230, 239, 255, 0.3);
+      }
+      .ant-card-head {
+        border-color: rgba(230, 239, 255, 0.3);
+      }
+    }
+  }
+}

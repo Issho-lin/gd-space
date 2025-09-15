@@ -1,0 +1,152 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-01-05 12:16:43
+ * @LastEditors: liuyue
+ * @LastEditTime: 2024-03-04 11:36:31
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  // padding: 0 24px;
+  margin-bottom: 10px;
+
+  &:last-of-type {
+    margin-top: 15px;
+  }
+
+  .text {
+    display: flex;
+    align-items: center;
+    height: 20px;
+    color: #3b3939;
+    font-weight: 600;
+    font-size: 14px;
+    font-family: PingFangSC-Semibold, PingFang SC;
+    line-height: 20px;
+
+    &::before {
+      width: 4px;
+      height: 14px;
+      margin-right: 6px;
+      background: #f46143;
+      content: '';
+    }
+  }
+
+  button {
+    color: #f46143;
+    border: 1px solid #f46143;
+    border-radius: 4px;
+  }
+}
+
+.function-define {
+  padding: 0 20px;
+}
+
+.all-list {
+  width: 310px;
+  height: 351px;
+  padding-top: 24px;
+  padding-left: 20px;
+  background: #f5f5f5;
+  border-radius: 6px;
+
+  .item {
+    cursor: pointer;
+  }
+}
+
+.selected-list {
+  width: 310px;
+  height: 351px;
+  padding-top: 24px;
+  padding-left: 20px;
+  border: 1px solid #e9e9e9;
+  border-radius: 6px;
+}
+
+.item {
+  position: relative;
+  margin-bottom: 23px;
+
+  .name {
+    display: flex;
+    align-items: center;
+    height: 22px;
+    color: #3b3939;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22px;
+
+    .tip {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px;
+      height: 21px;
+      margin-left: 12px;
+      color: #ea5532;
+      font-weight: 400;
+      font-size: 12px;
+      border: 1px solid #ef7258;
+      border-radius: 11px;
+    }
+  }
+
+  .info {
+    margin-top: 7px;
+    color: #757171;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 17px;
+  }
+
+  .close-icon {
+    position: absolute;
+    top: 50%;
+    right: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    color: #979797;
+    background: #f0efef;
+    border-radius: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+  }
+}
+
+.list-title {
+  margin-bottom: 15px;
+  color: #757171;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 22px;
+}
+
+html[theme='dark'] {
+  .list-title,
+  .function-define .title .text {
+    color: var(--color-h3) !important;
+  }
+
+  .all-list,
+  .selected-list {
+    background: #010d44;
+
+    .name {
+      color: var(--color-h3) !important;
+    }
+
+    .info {
+      color: var(--color-label) !important;
+    }
+  }
+}

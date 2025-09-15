@@ -1,0 +1,36 @@
+@import url('~@/style/mixins.less');
+
+.transfer-icon {
+  position: absolute;
+  top: calc(50% + 32px);
+  left: 50%;
+  color: var(--color-primary);
+  // background-color: var(--color-primary-bg);
+  font-size: 30px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+}
+
+// .user-list {
+// max-height: calc(75vh - 73px + 60px - 64px - 32px - 48px);
+// .customScrollBar();
+.userItem {
+  :global {
+    .ant-checkbox-wrapper {
+      display: flex;
+      justify-content: flex-start;
+      width: 100%;
+      span:last-child {
+        flex: 1;
+        max-width: 100%;
+      }
+    }
+  }
+  .userName {
+    width: 100%;
+    line-height: 32px;
+    .lineEllipsis();
+  }
+}
+// }

@@ -1,0 +1,102 @@
+@px: 1920/375px;
+
+.page {
+  min-height: 100vh;
+  padding-top: 24 * @px;
+  background: linear-gradient(180deg, #e4ebf8 0%, #ffffff 100%);
+}
+.top {
+  width: 348 * @px;
+  height: 300 * @px;
+  margin: auto;
+  padding-top: 26 * @px;
+  background-image: url('~@/assets/img/webview/invite.png');
+  background-size: contain;
+
+  .project {
+    height: 25 * @px;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 18 * @px;
+    font-family: PingFangSC, PingFang SC;
+    font-style: normal;
+    line-height: 25 * @px;
+    text-align: center;
+  }
+  .qrcode {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 156 * @px;
+    height: 156 * @px;
+    margin: 17 * @px auto 19 * @px;
+    background: #ffffff;
+    border-radius: 20px;
+  }
+  .pass_time {
+    color: #ffffff;
+    font-weight: 400;
+    font-size: 14 * @px;
+    font-family: PingFangSC, PingFang SC;
+    font-style: normal;
+    line-height: 20 * @px;
+    text-align: center;
+    &_label {
+      margin-bottom: 4 * @px;
+    }
+  }
+  :global {
+    #qrcode {
+      width: 140 * @px !important;
+      height: 140 * @px !important;
+    }
+  }
+}
+
+.card {
+  width: 348 * @px;
+  margin: 12 * @px auto;
+  padding: 16 * @px 12 * @px;
+  background: #ffffff;
+  border-radius: 8 * @px;
+  &_item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12 * @px 8 * @px;
+    font-weight: 400;
+    font-size: 14 * @px;
+    font-family: PingFangSC, PingFang SC;
+    font-style: normal;
+    line-height: 20 * @px;
+    border-bottom: 1px solid rgba(241, 241, 241, 1);
+    &:last-of-type {
+      border-bottom: 0;
+    }
+    &_label {
+      color: #a8a6a6;
+    }
+    &_value {
+      color: #333333;
+    }
+    &_image {
+      width: 76 * @px;
+    }
+  }
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #e4ebf8 0%, #ffffff 100%);
+  &_icon {
+    width: 120 * @px;
+  }
+  &_desc {
+    margin-top: 20 * @px;
+    color: #333333;
+    font-size: 14 * @px;
+  }
+}

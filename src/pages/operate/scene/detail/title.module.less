@@ -1,0 +1,35 @@
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 50px;
+  padding-right: 28px;
+  padding-left: 28px;
+  color: var(--color-h3);
+  font-weight: 550;
+  font-size: 14px;
+  font-family: PingFangSC-Medium, PingFang SC;
+  background: var(--color-box-header);
+  .desc {
+    display: flex;
+    align-items: center;
+    margin-left: 12px;
+    color: var(--color-label);
+    font-weight: 400;
+    font-size: 12px;
+    opacity: 0.6;
+    &::before {
+      display: block;
+      width: 1px;
+      height: 19px;
+      margin-right: 14px;
+      background-color: var(--color-label);
+      opacity: 0.2;
+      content: '';
+    }
+  }
+  .left {
+    display: flex;
+    align-items: center;
+  }
+}

@@ -1,0 +1,39 @@
+.content {
+  width: 100%;
+  margin: auto;
+  border: 1px solid var(--color-box-border);
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 50px;
+  padding-right: 28px;
+  padding-left: 28px;
+  color: var(--color-h3);
+  font-weight: 550;
+  font-size: 14px;
+  font-family: PingFangSC-Medium, PingFang SC;
+  background: var(--color-box-header);
+}
+
+.box {
+  width: 95%;
+  max-width: 1200px;
+  margin: auto;
+  padding-top: 58px;
+  padding-bottom: 50px;
+  :global {
+    .ant-steps-horizontal {
+      padding-top: 40px;
+    }
+    .ant-steps-item-title {
+      transform: translateY(-90px);
+    }
+    .ant-steps-item-description {
+      white-space: nowrap;
+      transform: translateY(-20px);
+    }
+  }
+}

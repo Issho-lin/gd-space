@@ -1,0 +1,28 @@
+html[theme='light'] {
+  .add-form {
+    --color-btn-bg: #fef2f0;
+  }
+}
+html[theme='dark'] {
+  .add-form {
+    --color-btn-bg: transparent;
+  }
+}
+
+.add-form {
+  :global {
+    .ant-btn {
+      width: 110px;
+      height: 32px;
+      margin-top: 16px;
+      color: var(--color-primary) !important;
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      background: var(--color-btn-bg) !important;
+      border: 1px solid var(--color-primary);
+      border-radius: 6px;
+      transform: translateX(-10px);
+    }
+  }
+}

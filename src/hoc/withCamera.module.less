@@ -1,0 +1,112 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-03-16 09:46:26
+ * @LastEditors: linqibin
+ * @LastEditTime: 2022-03-29 11:20:05
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+.camera {
+  position: relative;
+  .video {
+    background-color: #000;
+    border-radius: 10px;
+  }
+  .take-icon {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background-color: #db6e41;
+    border-radius: 50%;
+    transform: translateX(-50%);
+    cursor: pointer;
+  }
+  .icon-group {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    height: 50px;
+    transform: translateX(-50%);
+    .reset-icon,
+    .confirm-icon {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      // background-color: #db6e41;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+    .reset-icon {
+      background-color: #b5b2b2;
+      animation: resetIcon 300ms forwards;
+    }
+    .confirm-icon {
+      background-color: #72c040;
+      animation: confirmIcon 300ms forwards;
+    }
+  }
+
+  .preview-photo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    img {
+      border-radius: 10px;
+    }
+  }
+  .tool {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 100%;
+    height: 0;
+    padding-right: 20px;
+    overflow: hidden;
+    background-color: rgba(0, 0, 0, 0.8);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    transition: height 100ms linear;
+    i {
+      cursor: pointer;
+      transition: all 100ms linear;
+    }
+  }
+  &:hover {
+    .tool {
+      height: 30px;
+    }
+  }
+}
+
+@keyframes resetIcon {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(-150%);
+  }
+}
+@keyframes confirmIcon {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(50%);
+  }
+}

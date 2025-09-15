@@ -1,0 +1,101 @@
+/*
+ * @Author: liuyue
+ * @Date: 2022-02-24 14:48:50
+ * @LastEditors: liuyue
+ * @LastEditTime: 2022-12-16 17:31:59
+ * @Description:
+ *
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved.
+ */
+@import url('~@/style/mixins.less');
+
+.title {
+  height: 25px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+
+  h3 {
+    padding-left: 18px;
+    color: var(--color-h3);
+    font-weight: 600;
+    font-size: 18px;
+    font-family: PingFangSC-Semibold, PingFang SC;
+    transform: translateX(-16px);
+  }
+}
+
+.park-detail {
+  position: relative;
+  margin-bottom: 32px;
+
+  .content {
+    display: flex;
+
+    .info {
+      position: relative;
+      display: flex;
+      width: 100%;
+      margin-bottom: 13px;
+      padding: 30px 10px 30px 24px;
+      background: var(--color-drawer-card);
+      border-radius: 8px;
+
+      &::after {
+        position: absolute;
+        top: -8px;
+        left: 50px;
+
+        width: 0;
+        height: 0;
+        border-right: 6px solid transparent;
+        border-bottom: 8px solid var(--color-drawer-card);
+        border-left: 6px solid transparent;
+        content: '';
+      }
+
+      .label {
+        color: var(--color-label);
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC-Regular, PingFang SC;
+      }
+
+      .value {
+        flex: 1;
+        color: var(--color-theme-font);
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC-Regular, PingFang SC;
+
+        &.ellipsis {
+          .lineEllipsis();
+        }
+      }
+
+      :global {
+        .ant-row {
+          width: 100%;
+          margin-right: 0;
+          margin-left: 0;
+        }
+
+        .ant-col {
+          display: flex;
+        }
+      }
+    }
+  }
+
+  :global {
+    .ant-tabs-tab {
+      // color: #757171;
+      font-size: 14px;
+    }
+
+    .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+      // color: #3b3939;
+      font-weight: 600;
+      font-family: PingFangSC-Semibold, PingFang SC;
+    }
+  }
+}

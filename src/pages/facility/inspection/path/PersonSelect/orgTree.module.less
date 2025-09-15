@@ -1,0 +1,29 @@
+@import url('~@/style/mixins.less');
+
+.tree {
+  :global {
+    .ant-tree-node-content-wrapper.ant-tree-node-selected {
+      color: var(--color-primary);
+      background-color: transparent;
+    }
+    .ant-tree-switcher {
+      margin-right: 4px;
+    }
+    .ant-tree-checkbox {
+      // margin-left: 4px;
+      margin-right: 4px;
+      .ant-tree-checkbox-inner {
+        border-color: #cfe2f5;
+      }
+    }
+  }
+}
+
+.tree-content {
+  height: calc(60vh - 220px + 52px);
+  margin-top: 20px;
+  padding-right: 20px;
+  padding-bottom: 20px;
+  padding-left: 20px;
+  .customScrollBar();
+}

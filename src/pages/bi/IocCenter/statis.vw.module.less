@@ -1,0 +1,46 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-06-09 18:39:50
+ * @LastEditors: liuyue
+ * @LastEditTime: 2022-06-15 08:56:56
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+.statis {
+  position: absolute;
+  top: 85px;
+  left: 434px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  color: #ffffff;
+  //pointer-events: none;
+  .item {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 24px;
+
+    &:nth-last-of-type(1) {
+      margin-bottom: 0 !important;
+    }
+    .value {
+      color: #ffffff;
+      font-weight: bold;
+      font-size: 26px;
+      line-height: 36px;
+    }
+    .label {
+      height: 22px;
+      color: #ffffff;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 22px;
+    }
+  }
+  &.project {
+    .item {
+      margin-bottom: 30px;
+    }
+  }
+}

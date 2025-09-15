@@ -1,0 +1,17 @@
+@import url('~@/style/mixins.less');
+
+.virtual-table-cell {
+  padding: 16px;
+}
+
+.bordered-cell {
+  border-right: 1px solid var(--color-box-border);
+  border-bottom: 1px solid var(--color-box-border);
+  .lineEllipsis();
+  &.virtual-table-cell-last {
+    border-right: none;
+  }
+}
+.virtual_empty_box {
+  padding: 40px;
+}

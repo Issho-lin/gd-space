@@ -1,0 +1,61 @@
+.card-color {
+  background: #f7fbff;
+  border-color: #e6efff;
+  box-shadow: 4px 4px 7px -1px rgba(0, 0, 0, 0.05);
+  :global {
+    .ant-card-body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .ant-card-actions {
+      background-color: transparent;
+      border-color: #e6efff;
+      a {
+        color: #2f73e6 !important;
+      }
+    }
+    .ant-card-head {
+      border-color: #e6efff;
+    }
+    .ant-card-actions > li > span:hover {
+      color: unset;
+    }
+    .ant-image-error {
+      height: 100px !important;
+      .ant-image-img {
+        height: 100px !important;
+      }
+    }
+    .ant-image .ant-image-img {
+      width: 100%;
+      height: 100% !important;
+      object-fit: contain;
+    }
+  }
+}
+
+:global {
+  .ant-image-preview-img {
+    background-color: #f7fbff;
+  }
+}
+
+html[theme='dark'] {
+  .card-color {
+    background: var(--color-panel-bg);
+    border-color: var(--color-box-border);
+    :global {
+      .ant-card-actions {
+        background-color: transparent;
+        border-color: rgba(230, 239, 255, 0.3);
+        a {
+          color: rgba(255, 255, 255, 0.65) !important;
+        }
+      }
+      .ant-card-head {
+        border-color: rgba(230, 239, 255, 0.3);
+      }
+    }
+  }
+}

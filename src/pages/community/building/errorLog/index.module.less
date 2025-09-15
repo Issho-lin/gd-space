@@ -1,0 +1,38 @@
+/*
+ * @Author: liuyue
+ * @Date: 2022-04-27 14:46:06
+ * @LastEditors: linqibin
+ * @LastEditTime: 2022-07-12 15:13:21
+ * @Description: 
+ *
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved.
+ */
+.errorLog {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 6px;
+  .filter {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 16px;
+  }
+}
+
+.errLog-modal {
+  :global {
+    .ant-modal-body {
+      padding: 40px 60px;
+      .ant-form-item {
+        margin: 0;
+      }
+      .ant-form-item {
+        margin-bottom: 16px;
+      }
+      .ant-col:nth-last-of-type(2) .ant-col:nth-last-of-type(1),
+      .ant-col:nth-last-of-type(1) .ant-col:nth-last-of-type(1) {
+        font-weight: 600;
+        font-family: PingFangSC-Semibold, 'PingFang SC';
+      }
+    }
+  }
+}

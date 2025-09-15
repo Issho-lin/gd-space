@@ -1,0 +1,35 @@
+.statis {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32px 0 20px;
+  &_item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: percentage(386 / 1668);
+    height: 135px;
+    background: var(--color-panel-item);
+    border-radius: 8px;
+  }
+  &_label {
+    height: 31px;
+    margin-bottom: 2px;
+    color: var(--color-panel-label);
+    font-weight: 400;
+    font-size: 14px;
+    font-family: PingFangSC, PingFang SC;
+    font-style: normal;
+    line-height: 31px;
+  }
+  &_value {
+    height: 32px;
+    color: var(--color-panel-num);
+    font-weight: bold;
+    font-size: 28px;
+    font-family: DINAlternate, DINAlternate;
+    font-style: normal;
+    line-height: 32px;
+  }
+}

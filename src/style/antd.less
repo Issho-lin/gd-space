@@ -1,0 +1,125 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-03-25 11:05:28
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-08-23 14:24:35
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('./mixins.less');
+
+.ant-select-tree-list-holder,
+.ant-cascader-menu {
+  .customScrollBar();
+}
+textarea {
+  .hideScrollBar();
+}
+.ant-card-body,
+.virtual-grid,
+.ant-table-body {
+  .customScrollBar();
+}
+.ant-table-cell-scrollbar {
+  width: 6px !important;
+}
+.ant-table-content {
+  .customScrollXBar();
+  transition: all 500ms;
+  scrollbar-color: transparent transparent;
+}
+.ant-table-content:hover {
+  .customScrollXBar();
+}
+
+/*****************************slider********************************/
+.ant-slider-handle::after {
+  width: 14px !important;
+  height: 14px !important;
+  background: #f46143 !important;
+  border: solid 3px #fff !important;
+  box-shadow: 1px 1px 4px 0px rgba(0, 0, 0, 0.2) !important;
+  inset-inline-start: -2px !important;
+  inset-block-start: -2px !important;
+}
+
+.ant-slider-track {
+  background: #f46143 !important;
+}
+
+.ant-slider-rail {
+  background-color: #f0f0f0 !important;
+}
+
+.ant-drawer-header {
+  border-bottom: none !important;
+}
+
+.ant-drawer-header-title {
+  position: relative;
+  min-height: 18px !important;
+}
+
+.ant-drawer-close {
+  position: absolute;
+  right: 0px;
+  margin: 0;
+}
+
+.ant-cascader-dropdown .ant-cascader-menu {
+  height: fit-content;
+  max-height: 180px;
+}
+
+.ant-modal .ant-modal-header {
+  padding: 13px 25px;
+}
+.ant-modal .ant-modal-close {
+  top: 14px;
+}
+.ant-modal .ant-modal-content {
+  padding: 0;
+}
+.ant-modal .ant-modal-body {
+  padding: 34px 24px;
+}
+.ant-modal .ant-modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 0;
+  border-top: 1px solid var(--color-hr-border);
+  .ant-btn:not(.ant-btn-sm) {
+    width: 130px;
+    height: 40px;
+    margin-left: 12px;
+    border-radius: 6px;
+    &:first-of-type {
+      margin-left: 0;
+    }
+  }
+}
+
+.ant-modal-confirm.ant-modal .ant-modal-body {
+  padding: 34px 24px;
+}
+
+.ant-modal-confirm-title {
+  color: var(--color-h3) !important;
+}
+.ant-modal-confirm-content {
+  color: var(--color-h3) !important;
+}
+
+.ant-message-top {
+  top: 75px !important;
+}
+
+.ant-divider {
+  border-block-start: 1px solid var(--color-box-border);
+}
+
+.ant-modal div[aria-hidden='true'] {
+  display: none !important;
+}

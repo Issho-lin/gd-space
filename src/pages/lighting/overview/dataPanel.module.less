@@ -1,0 +1,96 @@
+.data-panel {
+  display: flex;
+  justify-content: space-between;
+  // height: percentage(120px / 194.5px);
+  height: 120px;
+  margin-top: 12px;
+  &-item {
+    position: relative;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    margin-right: 14px;
+    background: var(--color-panel-item);
+    border-radius: 8px;
+    &:nth-last-of-type(1) {
+      margin-right: 0;
+    }
+    .name {
+      height: 31px;
+      color: var(--color-panel-label);
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      line-height: 31px;
+    }
+    .value {
+      position: relative;
+      height: 32px;
+      margin-top: 2px;
+      color: var(--color-theme-font);
+      font-weight: bold;
+      font-size: 28px;
+      font-family: DINAlternate-Bold, DINAlternate;
+      line-height: 32px;
+      .unit {
+        margin-left: 6px;
+        font-size: 16px;
+      }
+      @media screen and (max-width: 1600px) {
+        font-size: 20px;
+      }
+    }
+    .percent {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      height: 21px;
+      font-weight: bold;
+      font-size: 18px;
+      font-family: DINAlternate-Bold, DINAlternate;
+      line-height: 21px;
+    }
+    :global {
+      .icon-back {
+        position: absolute;
+        top: 0;
+        left: -20px;
+        display: none;
+      }
+    }
+    .value {
+      :global {
+        .icon-back {
+          top: 2px;
+        }
+      }
+    }
+  }
+  .green {
+    .value,
+    .percent {
+      color: #56cf8a;
+    }
+    :global {
+      .icon-back {
+        display: inline-block;
+        transform: rotate(-90deg);
+      }
+    }
+  }
+  .red {
+    .value,
+    .percent {
+      color: #ff0000;
+    }
+    :global {
+      .icon-back {
+        display: inline-block;
+        transform: rotate(90deg);
+      }
+    }
+  }
+}

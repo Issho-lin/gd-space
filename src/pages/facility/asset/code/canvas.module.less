@@ -1,0 +1,219 @@
+.canvas {
+  display: flex;
+  width: 100%;
+  height: 100%;
+
+  .left {
+    width: 214px;
+    height: 462px;
+    padding: 40px 15px 50px;
+    background: #f3f8ff;
+
+    .title {
+      margin-bottom: 6px;
+      color: var(--color-h3);
+      font-weight: 600;
+      font-size: 14px;
+      font-family: PingFangSC-Medium, PingFang SC;
+    }
+
+    .item {
+      width: 184px;
+      height: 40px;
+      margin-bottom: 12px;
+      color: #579cf9;
+      font-weight: 400;
+
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      line-height: 40px;
+      text-align: center;
+      background: rgba(194, 219, 255, 0.33);
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 300ms linear;
+
+      &.disable {
+        color: #757171;
+        background-color: #f3f1f0;
+        cursor: not-allowed;
+      }
+    }
+
+    .top {
+      margin-bottom: 60px;
+    }
+  }
+
+  .right {
+    width: 826px;
+    height: 462px;
+    margin-left: 15px;
+    background: #ffffff;
+    border: 1px solid #d9d9d9;
+    border-radius: 4px;
+
+    .top {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      height: 46px;
+      background: #f3f8ff;
+      border-radius: 3px 3px 0px 0px;
+
+      .title {
+        margin-left: 24px;
+        color: var(--color-h3);
+        font-weight: 600;
+        font-size: 14px;
+        font-family: PingFangSC-Medium, PingFang SC;
+      }
+
+      .tip {
+        margin-left: 15px;
+        color: var(--color-label);
+        font-weight: 400;
+        font-size: 12px;
+        font-family: PingFangSC-Regular, PingFang SC;
+      }
+    }
+
+    :global {
+      .content {
+        height: 226px;
+        padding: 30px 20px;
+
+        .item {
+          position: relative;
+          display: inline-block;
+          width: fit-content;
+          height: 40px;
+          margin-right: 10px;
+          margin-bottom: 10px;
+          padding: 10px 10px;
+          color: #579cf9;
+          font-weight: 400;
+
+          font-size: 14px;
+          font-family: PingFangSC-Regular, PingFang SC;
+          vertical-align: middle;
+          background: #f4f8ff;
+          border: 1px dotted #579cf9;
+          border-radius: 6px;
+          cursor: pointer;
+
+          .serial {
+            display: flex;
+            align-items: center;
+            transform: translateY(-3px);
+
+            .ant-input {
+              width: 65px;
+              height: 26px;
+              margin: 0 6px;
+              padding-right: 3px;
+              color: #579cf9;
+              font-weight: 400;
+
+              font-size: 14px;
+              font-family: PingFangSC-Regular, PingFang SC;
+              background: transparent;
+              border: 1px solid #579cf9;
+            }
+          }
+
+          &:nth-last-of-type(1) {
+            margin-right: 0px;
+          }
+
+          .delete {
+            position: absolute;
+            top: -7px;
+            right: -7px;
+
+            display: none;
+            width: 14px;
+            height: 14px;
+            color: #fff;
+            font-size: 12px;
+            line-height: 12px;
+            text-align: center;
+            background: #579cf9;
+            border-radius: 100%;
+          }
+
+          &:hover {
+            .delete {
+              display: block;
+            }
+          }
+        }
+      }
+    }
+
+    .preview {
+      position: relative;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: calc(100% - 40px);
+      height: 172px;
+      margin-left: 10px;
+      margin-left: 18px;
+      padding: 0 20px;
+      background: #f3f8ff;
+
+      .tip {
+        position: absolute;
+        top: 21px;
+        left: 41px;
+        color: var(--color-label);
+        font-weight: 400;
+        font-size: 12px;
+        font-family: PingFangSC-Regular, PingFang SC;
+      }
+
+      .info {
+        color: var(--color-h3);
+        font-weight: 500;
+        font-size: 16px;
+        font-family: PingFangSC-Medium, PingFang SC;
+      }
+    }
+  }
+}
+html[theme=dark] {
+  .canvas {
+    .left {
+      background: transparent;
+      border: 1px solid var(--color-box-border);
+      .item {
+        color: #ffffff;
+        &.disable {
+          color: var(--color-label);
+          opacity: 0.6;
+          background: rgba(194, 219, 255, 0.33);
+        }
+      }
+    }
+    .right {
+      background: transparent;
+      border: 1px solid var(--color-box-border);
+      .top {
+        background: var(--color-box-header);
+      }
+      .preview {
+        background: var(--color-box-header);
+      }
+      :global {
+        .content {
+          .item {
+            background: #1a3790;
+            color: #ffffff;
+          }
+        }
+      }
+    }
+  }
+}

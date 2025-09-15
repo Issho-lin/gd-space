@@ -1,0 +1,27 @@
+.table-actions {
+  a {
+    color: #2f73e6;
+  }
+  :global(.ant-divider-vertical) {
+    margin: 0 !important;
+  }
+}
+
+:global {
+  .table-actions-overlay {
+    padding: 10px 16px;
+
+    .ant-dropdown-menu-item {
+      padding-right: 16px;
+      padding-left: 16px;
+
+      &:hover {
+        background-color: #e6f3ff;
+
+        .ant-dropdown-menu-title-content {
+          color: #1046ff;
+        }
+      }
+    }
+  }
+}

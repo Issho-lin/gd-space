@@ -1,0 +1,87 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-04-28 16:39:43
+ * @LastEditors: liuyue
+ * @LastEditTime: 2022-08-22 10:18:35
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+.current {
+  display: flex;
+  width: 100%;
+  height: calc(100% - 22px - 24px);
+  margin-top: 24px;
+  .statis {
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    img {
+      width: 66px;
+      margin-bottom: 32px;
+    }
+    .label {
+      height: 20px;
+      color: #3b3939;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+    }
+    .data {
+      margin-top: 14px;
+      margin-bottom: 24px;
+      color: #bfc1cb;
+
+      word-wrap: break-word;
+      word-break: break-all;
+      .num {
+        display: inline-block;
+        height: 37px;
+        margin-right: 10px;
+        color: #3b3939;
+        font-weight: 600;
+        font-size: 26px;
+        line-height: 37px;
+      }
+      .rate {
+        display: inline-block;
+        height: 20px;
+        color: #ef7258;
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 20px;
+        transform: translateY(-1px);
+        :global {
+          .iconfont {
+            margin-right: 2px;
+            font-size: 12px !important;
+          }
+        }
+      }
+    }
+  }
+  .charts {
+    display: flex;
+    width: 60%;
+    height: 100%;
+  }
+}
+@media screen and (min-width: 1800px) {
+  .current .statis {
+    width: 30% !important;
+  }
+  .current .charts {
+    width: 70%;
+  }
+}
+
+:global(.darker) {
+  .current .statis .label,
+  .current .statis .data .rate {
+    color: #bfc1cb;
+  }
+
+  .current .statis .data .num {
+    color: #5bb6f0;
+  }
+}

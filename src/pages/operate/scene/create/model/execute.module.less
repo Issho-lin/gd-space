@@ -1,0 +1,75 @@
+.execute-model {
+  max-width: 1400px;
+  margin: auto;
+  padding-top: 44px;
+  padding-bottom: 38px;
+  .device,
+  .order,
+  .message {
+    width: 1000px;
+    margin: auto;
+    .title {
+      height: 40px;
+      color: var(--color-h3);
+      font-weight: 550;
+      font-size: 18px;
+      font-family: PingFangSC-Medium, PingFang SC;
+      line-height: 40px;
+    }
+  }
+  .tree {
+    margin-bottom: 32px;
+    :global {
+      .ant-btn {
+        margin-top: 10px;
+      }
+    }
+  }
+  .divider {
+    height: 0;
+    margin-top: 6px;
+    margin-bottom: 20px;
+    border-bottom: 1px dashed rgba(204, 221, 250, 0.83);
+  }
+  .order {
+    margin-bottom: 36px;
+  }
+  .order,
+  .message {
+    &-tags {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-top: 7px;
+      margin-bottom: 18px;
+      .tag {
+        margin-right: 18px;
+        padding: 6px 26px;
+        color: #292929;
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC-Regular, PingFang SC;
+        line-height: 20px;
+        background: #f2f2f2;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+      > i {
+        cursor: pointer;
+      }
+    }
+  }
+}
+html[theme='dark'] {
+  .execute-model {
+    .order,
+    .message {
+      &-tags {
+        .tag {
+          color: #ffffff;
+          background: #2f76ff;
+        }
+      }
+    }
+  }
+}

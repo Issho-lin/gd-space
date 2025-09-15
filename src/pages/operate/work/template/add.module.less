@@ -1,0 +1,58 @@
+.addTemp {
+  ::global {
+    .ant-form-item-control-input-content {
+      position: relative;
+    }
+  }
+
+  .right {
+    position: absolute;
+    top: -32px;
+    right: 0;
+    z-index: 2;
+
+    width: 76px;
+    height: 24px;
+    color: #6b9df1;
+    font-weight: 400;
+
+    font-size: 14px;
+    font-family: PingFangSC-Regular, PingFang SC;
+    text-align: center !important;
+    border: 1px solid #6b9df1;
+    border-radius: 12px;
+  }
+
+  .pamarate {
+    width: calc(100% + 20px);
+    margin-top: 16px;
+    .item {
+      display: inline-block;
+      min-width: 76px;
+      height: 24px;
+      margin: 0 13px 12px 0;
+      padding: 0 10px;
+      color: #989898;
+      font-weight: 400;
+
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      line-height: 24px;
+
+      text-align: center;
+      background: #efefef;
+      border-radius: 12px;
+
+      cursor: pointer;
+    }
+  }
+}
+
+html[theme='dark'] {
+  .pamarate {
+    .item {
+      color: var(--color-label);
+      background: var(--color-drawer-card);
+    }
+  }
+}

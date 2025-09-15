@@ -1,0 +1,54 @@
+@import url('~@/style/mixins.less');
+
+.content {
+  display: flex;
+  height: 100%;
+  margin-top: 10px;
+  margin-bottom: 30px;
+
+  .left {
+    width: 190px;
+    max-height: 368px;
+    margin-right: 24px;
+    padding: 26px;
+    border: 1px solid var(--color-box-border);
+
+    border-radius: 4px;
+    .customScrollBar();
+
+    :global {
+      .ant-tree-switcher {
+        display: none;
+      }
+
+      // .ant-tree .ant-tree-node-content-wrapper.ant-tree-node-selected {
+      //   color: rgb(234, 85, 50);
+      //   background: rgba(244, 97, 67, 0.06);
+      // }
+    }
+  }
+
+  .right {
+    flex: 1;
+
+    .search {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+
+      .title {
+        color: #1e1e1e;
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC-Regular, PingFang SC;
+      }
+    }
+
+    .tip {
+      padding-left: 10px;
+      transform: translateY(-40px);
+      pointer-events: none;
+    }
+  }
+}

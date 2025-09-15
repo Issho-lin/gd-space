@@ -1,0 +1,50 @@
+.statis {
+  position: absolute;
+  top: 30px;
+  right: 20px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  width: 100px;
+  &_item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: percentage(386 / 1668);
+    width: 100px;
+    height: 100px;
+    margin-bottom: 12px;
+    padding-bottom: 4px;
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 8px;
+  }
+  &_label {
+    height: 31px;
+    margin-bottom: 2px;
+    color: rgba(255, 255, 255, 1);
+    font-weight: 400;
+    font-size: 14px;
+    font-family: PingFangSC, PingFang SC;
+    font-style: normal;
+    line-height: 31px;
+  }
+  &_value {
+    height: 32px;
+    color: rgba(255, 255, 255, 1);
+    font-weight: bold;
+    font-size: 28px;
+    font-family: DINAlternate, DINAlternate;
+    font-style: normal;
+    line-height: 32px;
+  }
+}
+@media screen and (max-height: 820px) {
+  .statis {
+    flex-direction: row;
+    width: auto;
+    &_item {
+      margin-left: 12px;
+    }
+  }
+}

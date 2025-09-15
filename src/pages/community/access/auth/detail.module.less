@@ -1,0 +1,133 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-01-17 15:51:41
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-02-28 16:06:16
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+.title {
+  height: 20px;
+  margin-bottom: 16px;
+  color: var(--color-h3);
+  font-weight: 600;
+  font-size: 14px;
+  font-family: PingFangSC-Semibold, PingFang SC;
+  line-height: 20px;
+}
+.user-info {
+  margin-bottom: 32px;
+  .content {
+    display: flex;
+    .form {
+      display: flex;
+      width: 1025px;
+      padding-top: 22px;
+      padding-bottom: 22px;
+      padding-left: 40px;
+      background-color: var(--color-drawer-card);
+      // border: 1px dashed #d9d9d9;
+      border-radius: 4px;
+      :global {
+        .ant-col-12 {
+          margin-top: 8px;
+          margin-bottom: 8px;
+        }
+      }
+    }
+    .photo {
+      display: flex;
+      align-items: flex-start;
+      margin-left: 40px;
+      .label {
+        height: 20px;
+        color: var(--color-label);
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 20px;
+      }
+      .uploader {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 106px;
+        height: 106px;
+        border: 1px dashed #d9d9d9;
+        border-radius: 4px;
+        .preview-img {
+          position: relative;
+          width: 100%;
+          height: 100%;
+          img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+          }
+          .mask {
+            position: absolute;
+            top: 0;
+            left: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+            opacity: 0;
+            transition: opacity 300ms;
+            &.show-mask {
+              opacity: 1;
+            }
+            i {
+              cursor: pointer;
+            }
+          }
+        }
+        .camera,
+        .upload-button {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 80px;
+          height: 32px;
+          color: #3b3939;
+          font-weight: 400;
+          font-size: 14px;
+          line-height: 20px;
+          border: 1px solid #d9d9d9;
+          border-radius: 4px;
+          cursor: pointer;
+          > i {
+            margin-right: 4px;
+          }
+        }
+        .camera {
+          margin-bottom: 10px;
+        }
+      }
+    }
+  }
+}
+
+.device-info {
+  .filter-form {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 16px;
+  }
+}
+
+.ic-card {
+  display: flex;
+  > label {
+    white-space: nowrap;
+  }
+  &-value {
+    .lineEllipsis();
+  }
+}

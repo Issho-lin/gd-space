@@ -1,0 +1,169 @@
+@import url('~@/style/mixins.less');
+
+.rightList {
+  position: absolute;
+  left: 250px;
+  width: calc(100% - 270px);
+  height: calc(100vh - 250px);
+  padding-left: 20px;
+  overflow: hidden;
+  .top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+    border-bottom: 1px solid #d9d9d9;
+    .title {
+      height: 22px;
+      color: var(--color-h3);
+      font-weight: 600;
+      font-size: 16px;
+      font-family: PingFangSC-Semibold, PingFang SC;
+    }
+    :global {
+      .ant-btn {
+        color: #ea5532;
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC-Regular, PingFang SC;
+        background-color: #fff;
+        border: 1px solid #f46143;
+        // border-radius: 4px;
+      }
+      .ant-btn[disabled],
+      .ant-btn[disabled]:hover,
+      .ant-btn[disabled]:focus,
+      .ant-btn[disabled]:active {
+        color: rgba(0, 0, 0, 0.25);
+        border-color: #d9d9d9;
+      }
+    }
+  }
+  .list {
+    height: calc(100vh - 270px);
+    .customScrollBar(4px, #c3cbda, #F6F7FB);
+    .listItem {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 50px;
+      border-bottom: 1px solid #efefef;
+      .info {
+        display: flex;
+        align-items: center;
+        color: #3b3939;
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC-Regular, PingFang SC;
+        .num {
+          width: 18px;
+          height: 18px;
+          margin-right: 10px;
+          color: #ffffff;
+          line-height: 18px;
+          text-align: center;
+          background: #4283f1;
+          border-radius: 100%;
+        }
+      }
+      .oprate {
+        display: flex;
+        align-items: center;
+        .opratelink {
+          margin-left: 10px;
+          padding-left: 10px;
+          line-height: 14px;
+          border-left: 1px solid var(--color-hr-border);
+        }
+        :global {
+          .ant-btn {
+            margin: 0;
+            color: #1046ff;
+            font-weight: 400;
+            font-size: 14px;
+            font-family: PingFangSC-Regular, PingFang SC;
+            background-color: #fff;
+            border: 1px solid #f46143;
+            border: none;
+            border-radius: 4px;
+          }
+          [ant-click-animating-without-extra-node='true']::after,
+          .ant-click-animating-node {
+            --antd-wave-shadow-color: transparent;
+            box-shadow: none;
+          }
+        }
+      }
+    }
+  }
+}
+
+html[theme='dark'] {
+  .rightList {
+    position: absolute;
+    left: 250px;
+    width: calc(100% - 270px);
+    height: calc(100vh - 210px);
+    padding-left: 20px;
+    overflow: hidden;
+    .top {
+      border-bottom: 0;
+      .newStd {
+        background: linear-gradient(159deg, #33c1fb 0%, #2e78fe 100%) !important;
+      }
+      :global {
+        .ant-btn {
+          padding: 6px 17px;
+          color: #fff;
+          font-weight: 400;
+          font-size: 14px;
+          font-family: PingFangSC-Regular, PingFang SC;
+          border: none;
+        }
+        .ant-btn[disabled],
+        .ant-btn[disabled]:hover,
+        .ant-btn[disabled]:focus,
+        .ant-btn[disabled]:active {
+          color: rgba(0, 0, 0, 0.25);
+          border-color: #d9d9d9;
+        }
+      }
+    }
+    .list {
+      height: calc(100vh - 270px);
+      .customScrollBar(4px, #c3cbda, #F6F7FB);
+      .listItem {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 50px;
+        padding: 0 27px;
+        background: #010d44;
+        border: 1px solid #053d85;
+        border-bottom: none;
+        &:nth-last-of-type(1) {
+          border-bottom: 1px solid #053d85;
+        }
+        .info {
+          display: flex;
+          align-items: center;
+          color: #ffffff;
+          font-weight: 400;
+          font-size: 14px;
+          font-family: PingFangSC-Regular, PingFang SC;
+          .num {
+            width: 18px;
+            height: 18px;
+            margin-right: 10px;
+            color: #2d5fca;
+            line-height: 18px;
+            text-align: center;
+            background: transparent;
+            border: 1px solid #2d5fca;
+            border-radius: 100%;
+          }
+        }
+      }
+    }
+  }
+}

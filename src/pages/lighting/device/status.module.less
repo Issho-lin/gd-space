@@ -1,0 +1,51 @@
+.sub-dev-status {
+  display: flex;
+  align-items: center;
+  color: var(--color-theme-font);
+  &::before {
+    width: 8px;
+    height: 8px;
+    margin-right: 8px;
+    border-radius: 50%;
+    content: '';
+  }
+  &.green {
+    &::before {
+      background-color: #74e0a3;
+    }
+  }
+  &.yellow {
+    &::before {
+      background-color: #ffa944;
+    }
+  }
+  &.red {
+    &::before {
+      background-color: #ee765d;
+    }
+  }
+  &.grey {
+    color: #9a9a9a;
+    &::before {
+      background-color: #d7d7d7;
+    }
+  }
+}
+
+.switch-status {
+  padding: 1px 22px;
+  font-weight: 400;
+  font-size: 14px;
+  font-family: PingFangSC-Regular, PingFang SC;
+  border-radius: 13px;
+  &.green {
+    color: #74e0a3;
+    background: #f0fff7;
+    border: 1px solid #74e0a3;
+  }
+  &.grey {
+    color: #9a9a9a;
+    background: #f8fafd;
+    border: 1px solid #9a9a9a;
+  }
+}

@@ -1,0 +1,40 @@
+.item {
+  display: flex;
+  margin-bottom: 25px;
+
+  .label {
+    min-width: 70px;
+    margin-right: 12px;
+    color: var(--color-label);
+    font-weight: 400;
+    font-size: 14px;
+    font-family: PingFangSC-Regular, PingFang SC;
+    text-align: right;
+  }
+
+  .value {
+    max-width: 600px;
+    color: var(--color-theme-font);
+    font-weight: 400;
+    font-size: 14px;
+    font-family: PingFangSC-Regular, PingFang SC;
+
+    .msg {
+      display: inline-block;
+      width: 118px;
+      height: 86px;
+      margin-right: 14px;
+      margin-bottom: 13px;
+      overflow: hidden;
+      line-height: 86px;
+      text-align: center;
+      background: #f2f7fb;
+      border-radius: 8px;
+
+      .preview-img {
+        width: 118px !important;
+        height: 86px !important;
+      }
+    }
+  }
+}

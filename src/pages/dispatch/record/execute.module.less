@@ -1,0 +1,18 @@
+@import url(~@/style/mixins.less);
+
+.row {
+  display: flex;
+  flex-wrap: nowrap;
+  height: 100%;
+  .left {
+    flex: 1;
+    height: 100%;
+  }
+  .right {
+    width: 340px;
+    height: 100%;
+    padding: 0 16px;
+    border-left: 1px solid var(--color-box-border);
+    .customScrollBar();
+  }
+}

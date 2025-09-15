@@ -1,0 +1,151 @@
+/*
+ * @Author: linqibin
+ * @Date: 2023-02-28 17:51:41
+ * @LastEditors: linqibin
+ * @LastEditTime: 2025-04-02 15:35:33
+ * @Description: 
+ * 
+ * Copyright (c) 2023 by 智慧空间研究院/金地空间科技, All Rights Reserved. 
+ */
+@import url(~@/style/mixins.less);
+
+.item {
+  position: relative;
+  width: 163px;
+  height: 92px;
+  background: #27376a;
+  .name {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+    width: 135px;
+    height: 22px;
+    padding-left: 10px;
+    color: #ffffff;
+    font-weight: 400;
+    font-size: 12px;
+    font-family: PingFangSC-Regular, PingFang SC;
+    line-height: 22px;
+    background: linear-gradient(270deg, rgba(13, 18, 50, 0) 0%, #6084eb 100%);
+    .lineEllipsis();
+  }
+  .mask {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    transition: opacity 300ms;
+    pointer-events: none;
+    i {
+      cursor: pointer;
+    }
+    :global {
+      .icon-fullPage {
+        margin-right: 10px;
+      }
+    }
+  }
+  &:hover {
+    .mask {
+      opacity: 1;
+      pointer-events: all;
+    }
+  }
+  :global {
+    // .prism-player .prism-loading {
+    //   width: 20%;
+    // }
+    // .prism-player .prism-ErrorMessage .prism-error-operation {
+    //   display: none;
+    // }
+    video {
+      width: 100%;
+      height: 100%;
+    }
+    .xgplayer-enter {
+      .xgplayer-enter-spinner {
+        width: 20%;
+        background-image: url('~@/assets/img/gif/loading.gif');
+        background-repeat: no-repeat;
+        background-position: center center;
+        background-size: contain;
+        > div {
+          display: none;
+        }
+      }
+    }
+
+    .loading-item {
+      > div {
+        &:last-of-type {
+          display: none;
+        }
+      }
+    }
+  }
+
+  .play-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    background: rgba(36, 36, 36, 0.67);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    :global {
+      .iconfont {
+        font-size: 14px !important;
+      }
+    }
+  }
+
+  &.full {
+    .name {
+      z-index: 99999;
+      width: 30%;
+      height: 44px;
+      font-size: 24px;
+      line-height: 44px;
+    }
+    .play-icon {
+      width: 70px;
+      height: 70px;
+      :global {
+        .iconfont {
+          font-size: 30px !important;
+        }
+      }
+    }
+    &:hover {
+      .mask {
+        opacity: 0;
+        pointer-events: none;
+      }
+    }
+  }
+}
+
+.exit-full {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  z-index: 99999;
+  cursor: pointer;
+  > i {
+    margin-left: 20px;
+    font-size: 30px !important;
+  }
+}

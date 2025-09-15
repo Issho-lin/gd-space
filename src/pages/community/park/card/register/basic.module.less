@@ -1,0 +1,122 @@
+html[theme='light'] {
+  --color-basic-bg: #f2f7fb;
+  --color-basic-bgi: url('~@/assets/img/common/park.png');
+  --color-plate-bg: #ffffff;
+  --color-plate-item: #3b3939;
+  --color-plate-border: #cde4f4;
+}
+html[theme='dark'] {
+  --color-basic-bg: #1a3790;
+  --color-basic-bgi: url('~@/assets/img/common/park_dark.png');
+  --color-plate-bg: #2d4db1;
+  --color-plate-item: #ffffff;
+  --color-plate-border: #435eae;
+}
+
+.basic-form {
+  width: 100%;
+  height: 145px;
+  margin-bottom: 22px;
+  padding: 26px 50px 16px 30px;
+  background: var(--color-basic-bg);
+  background-image: var(--color-basic-bgi);
+  background-repeat: no-repeat;
+  background-position: right -35px bottom -20px;
+  background-size: 369px auto;
+  border-radius: 8px;
+  border-radius: 8px;
+
+  :global {
+    .ant-form-item {
+      margin-bottom: 2px !important;
+    }
+  }
+
+  .left {
+    transform: translateY(18px);
+  }
+
+  .plate {
+    margin-bottom: 16px !important;
+
+    label {
+      position: absolute;
+      top: -26px;
+      font-size: 12px;
+    }
+
+    .plateStr {
+      display: inline-block;
+      width: 25px;
+      height: 33px;
+      margin-right: 2px;
+      color: var(--color-plate-item);
+      font-weight: 600;
+
+      font-size: 20px;
+      font-family: PingFangSC-Semibold, PingFang SC;
+      text-align: center;
+      background: var(--color-plate-bg);
+      border: 1px solid var(--color-plate-border);
+      border-radius: 3px;
+    }
+  }
+}
+
+.car-form {
+  padding-top: 12px;
+  padding-right: 6px;
+  padding-bottom: 22px;
+  padding-left: 12px;
+
+  :global {
+    .ant-form-item {
+      margin-bottom: 2px !important;
+    }
+  }
+}
+
+.orange {
+  color: #ea5532;
+  font-weight: 600;
+  font-family: PingFangSC-Semibold, PingFang SC;
+}
+
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-no-picture);
+  border-radius: 8px;
+}
+
+.imgList {
+  :global {
+    .ant-row {
+      margin: 0 !important;
+    }
+  }
+}
+
+.previewImg {
+  flex: 0 0 16.2% !important;
+  max-width: 16.2% !important;
+  margin-top: 4px;
+  margin-right: 3px;
+  padding: 0 !important;
+  overflow: hidden;
+  border-radius: 8px;
+
+  &:nth-last-of-type(1) {
+    margin-right: 0 !important;
+  }
+}

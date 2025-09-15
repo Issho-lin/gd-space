@@ -1,0 +1,270 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-07-11 08:47:34
+ * @LastEditors: linqibin
+ * @LastEditTime: 2022-07-18 17:12:29
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+.device-card {
+  width: 314px;
+  height: 166px;
+  margin-bottom: 24px;
+  padding: 16px;
+  background: #353d54;
+  border: 1px solid #4b6288;
+  border-radius: 6px;
+  box-shadow: inset 0px 0px 11px 0px rgba(76, 133, 181, 0.49);
+
+  cursor: pointer;
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    padding-right: 4px;
+    // padding-left: 18px;
+    .left {
+      display: flex;
+      align-items: center;
+      > i {
+        margin-right: 6px;
+      }
+    }
+    .name {
+      height: 22px;
+      color: #7fb8ff;
+      font-weight: 600;
+      font-size: 16px;
+      line-height: 22px;
+    }
+    .status {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 41px;
+      height: 22px;
+      color: #2ea63f;
+      font-weight: 400;
+      font-size: 12px;
+      border: 1px solid #2ea63f;
+      border-radius: 13px;
+    }
+  }
+  &.fail {
+    .header {
+      .status {
+        color: #f9a314;
+        border-color: #f9a314;
+      }
+    }
+  }
+  &.alarm {
+    background: rgba(134, 75, 71, 0.2);
+    border: 1px solid #f84747;
+    box-shadow: inset 0px 0px 11px 0px rgba(218, 84, 74, 0.49);
+    .header {
+      .status {
+        color: #ff4446;
+        border-color: #ff4446;
+      }
+    }
+  }
+  .info {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-bottom: 22px;
+    padding-right: 10px;
+    &::after {
+      position: absolute;
+      bottom: -10px;
+      width: 100%;
+      height: 1px;
+      background-color: #43637e;
+      content: '';
+    }
+    .device {
+      display: flex;
+      align-items: center;
+      margin-right: 36px;
+      .signal {
+        display: flex;
+        align-items: center;
+        // overflow: hidden;
+        svg {
+          &:first-of-type {
+            animation: signal1 1.5s linear infinite;
+          }
+          &:last-of-type {
+            margin-left: -14px;
+            animation: signal2 1.5s linear infinite;
+          }
+        }
+        &.stop {
+          svg {
+            opacity: 0;
+            animation: none;
+          }
+        }
+      }
+    }
+    .icon {
+      display: flex;
+      align-items: center;
+      height: 26px;
+    }
+    .error {
+      display: flex;
+      flex: 1;
+      align-items: center;
+      justify-content: space-between;
+      &-item {
+        color: var(--dark-normal-font-color);
+        font-weight: 400;
+        font-size: 14px;
+        > i {
+          margin-left: 10px;
+          font-weight: 600;
+        }
+      }
+    }
+  }
+  .data-item {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    > li {
+      width: 50%;
+      height: 20px;
+      margin-bottom: 6px;
+      color: var(--dark-normal-font-color);
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+      &:nth-of-type(2n) {
+        padding-left: 10px;
+      }
+    }
+  }
+}
+
+.pad {
+  width: 314px;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: var(--dark-normal-font-color);
+  > img {
+    width: 150px;
+  }
+}
+
+@media screen and (max-width: 1920px) {
+  .device-card,
+  .pad {
+    width: 340px;
+  }
+  .collapsed {
+    .device-card,
+    .pad {
+      width: 314px;
+    }
+  }
+}
+@media screen and (max-width: 1750px) {
+  .device-card,
+  .pad {
+    width: 314px;
+  }
+  .collapsed {
+    .device-card,
+    .pad {
+      width: 340px;
+    }
+  }
+}
+@media screen and (max-width: 1540px) {
+  .device-card,
+  .pad {
+    width: 340px;
+  }
+  .collapsed {
+    .device-card,
+    .pad {
+      width: 314px;
+    }
+  }
+}
+@media screen and (max-width: 1440px) {
+  .device-card,
+  .pad {
+    width: 314px;
+  }
+  .collapsed {
+    .device-card,
+    .pad {
+      width: 378px;
+    }
+  }
+}
+
+@media screen and (max-width: 1280px) {
+  .device-card,
+  .pad {
+    width: 378px;
+  }
+  .collapsed {
+    .device-card,
+    .pad {
+      width: 340px;
+    }
+  }
+}
+
+.device-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.scroll-container {
+  height: calc(100vh - 108px - 100px - 64px);
+  .hideScrollBar();
+}
+
+@keyframes signal1 {
+  0% {
+    opacity: 0;
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes signal2 {
+  0% {
+    opacity: 0;
+  }
+  25% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}

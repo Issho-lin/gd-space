@@ -1,0 +1,80 @@
+/*
+ * @Author: linqibin
+ * @Date: 2023-02-28 17:51:41
+ * @LastEditors: linqibin
+ * @LastEditTime: 2023-03-01 10:32:35
+ * @Description: 
+ * 
+ * Copyright (c) 2023 by 智慧空间研究院/金地空间科技, All Rights Reserved. 
+ */
+.title {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 40px;
+  padding-right: 20px;
+  padding-left: 14px;
+  background: linear-gradient(270deg, #1e2961 0%, #5299e3 100%);
+  //   border: 1px solid #4b79c9;
+  box-shadow: inset 0px 0px 11px 0px #416ca8;
+  &::before {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    border-top: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-bottom: 6px solid #141d34;
+    border-left: 6px solid #141d34;
+    content: '';
+  }
+  &::after {
+    position: absolute;
+    top: -1px;
+    right: -1px;
+    border-top: 12px solid #4b79c9;
+    border-right: 12px solid #4b79c9;
+    border-bottom: 12px solid transparent;
+    border-left: 12px solid transparent;
+    content: '';
+  }
+  .triangle {
+    position: absolute;
+    top: -1px;
+    right: -1px;
+    z-index: 2;
+    border-top: 11px solid #141d34;
+    border-right: 11px solid #141d34;
+    border-bottom: 11px solid transparent;
+    border-left: 11px solid transparent;
+    &::after {
+      position: absolute;
+      top: -3px;
+      right: -3px;
+      z-index: 3;
+      border-top: 8px solid #4b79c9;
+      border-right: 8px solid #4b79c9;
+      border-bottom: 8px solid transparent;
+      border-left: 8px solid transparent;
+      transform: translate(50%, -50%);
+      content: '';
+    }
+  }
+}
+
+.text {
+  display: flex;
+  align-items: center;
+  color: #ffffff;
+  font-size: 18px;
+  font-family: AlibabaPuHuiTi_2_95_ExtraBold;
+  line-height: 28px;
+  &::before {
+    width: 9px;
+    height: 9px;
+    margin-right: 6px;
+    background: #ffffff;
+    border-radius: 50%;
+    content: '';
+  }
+}

@@ -1,0 +1,11 @@
+.label {
+  font-weight: 600;
+  &.required {
+    &::after {
+      display: inline-block;
+      margin-left: 6px;
+      color: red;
+      content: '*';
+    }
+  }
+}

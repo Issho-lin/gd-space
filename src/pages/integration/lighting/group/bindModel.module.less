@@ -1,0 +1,116 @@
+@import url('~@/style/mixins.less');
+
+.configuration {
+  max-height: 400px;
+  padding: 0 20px;
+  overflow-y: auto;
+  .customScrollBar();
+}
+.bind-form {
+  padding: 0 20px !important;
+}
+
+.configItem {
+  margin-bottom: 12px;
+
+  .data {
+    display: flex;
+    height: 30px;
+    margin-top: 20px;
+    padding-left: 30px;
+
+    .label {
+      margin-right: 10px;
+      color: var(--color-label);
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+    }
+
+    .value {
+      height: 20px;
+      color: var(--color-theme-font);
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+    }
+  }
+
+  .condition {
+    width: 100%;
+    height: fit-content;
+    padding: 12px 24px 15px;
+    background: #ffffff;
+    border: 1px solid rgba(217, 217, 217, 0.6);
+    border-radius: 4px;
+
+    .conditItem {
+      margin-bottom: 12px;
+      .status {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        > i {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 72px;
+          height: 26px;
+          color: #c5c5c5;
+          font-weight: 400;
+          font-size: 14px;
+          font-family: PingFangSC-Regular, PingFang SC;
+          background: #f4f4f4;
+          border: 1px solid #c5c5c5;
+          border-radius: 13px;
+          &.open {
+            color: #74e0a3;
+            background: #f0fff7;
+            border-color: #74e0a3;
+          }
+        }
+      }
+    }
+  }
+
+  .title,
+  .content {
+    display: flex;
+
+    div {
+      display: flex;
+      flex: 1;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+
+  .title {
+    height: 26px;
+  }
+
+  .content {
+    height: 52px;
+    background: #f2f7fb;
+    border-radius: 4px;
+  }
+}
+
+
+html[theme=dark] {
+  .configItem {
+    .condition {
+      background: transparent;
+      .conditItem {
+        .status {
+          >i {
+            background: transparent !important;
+          }
+        }
+      }
+    }
+    .content {
+      background: var(--color-drawer-card);
+    }
+  }
+}

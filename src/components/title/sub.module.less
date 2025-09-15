@@ -1,0 +1,18 @@
+.sub-title {
+  display: flex;
+  align-items: center;
+  color: var(--color-h3);
+  font-weight: 600;
+  font-size: 16px;
+  font-family: PingFangSC-Semibold, PingFang SC;
+  line-height: 22px;
+  &.indicator {
+    &::before {
+      width: 4px;
+      height: 15px;
+      margin-right: 7px;
+      background: var(--color-primary);
+      content: '';
+    }
+  }
+}

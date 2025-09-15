@@ -1,0 +1,3 @@
+
+VITE_APP_ENV=prod
+VITE_APP_IP=http://10.245.8.191:9081

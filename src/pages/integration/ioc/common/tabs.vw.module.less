@@ -1,0 +1,40 @@
+/*
+ * @Author: linqibin
+ * @Date: 2023-02-28 17:51:41
+ * @LastEditors: linqibin
+ * @LastEditTime: 2023-03-01 09:51:37
+ * @Description: 
+ * 
+ * Copyright (c) 2023 by 智慧空间研究院/金地空间科技, All Rights Reserved. 
+ */
+.tabs {
+  // border-radius: 5px;
+  position: absolute;
+  top: 8px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  .tab_item {
+    padding: 1px 8px;
+    color: #6084eb;
+    font-weight: 600;
+    font-size: 12px;
+    font-family: PingFangSC-Regular, PingFang SC;
+    line-height: 20px;
+    border: 1px solid #6084eb;
+    cursor: pointer;
+    &:first-of-type {
+      border-right: 0;
+      border-radius: 5px 0 0 5px;
+    }
+    &:last-of-type {
+      border-left: 0;
+      border-radius: 0 5px 5px 0;
+    }
+    &.active {
+      color: #ffffff;
+      background: #6084eb;
+    }
+  }
+}

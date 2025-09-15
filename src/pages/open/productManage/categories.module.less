@@ -1,0 +1,86 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-01-10 16:22:19
+ * @LastEditors: linqibin
+ * @LastEditTime: 2022-03-25 11:47:40
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+.category-list,
+.sub-category-list {
+  position: relative;
+  display: flex;
+  margin-bottom: 16px;
+  padding-right: 200px;
+  overflow: hidden;
+
+  .label {
+    width: 70px;
+    height: 20px;
+    color: #3b3939;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    white-space: nowrap;
+  }
+
+  .list {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+
+    .overflow {
+      position: absolute;
+      top: 0;
+      right: -40px;
+
+      a {
+        margin-left: 30px;
+      }
+    }
+  }
+
+  .item {
+    margin-bottom: 5px;
+    padding: 0 20px;
+
+    a {
+      color: #959494;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+    }
+
+    &.active {
+      a {
+        color: var(--color-primary);
+        font-weight: 600;
+        font-family: PingFangSC-Semibold, PingFang SC;
+      }
+    }
+  }
+}
+
+html[theme='dark'] {
+  .category-list .label,
+  .sub-category-list .label {
+    color: var(--color-label);
+  }
+
+  .category-list .item,
+  .sub-category-list .item {
+    a {
+      color: var(--color-label);
+    }
+
+    &.active {
+      a {
+        color: var(--color-primary);
+      }
+    }
+  }
+}

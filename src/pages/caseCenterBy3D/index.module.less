@@ -1,0 +1,342 @@
+@import url('~@/style/mixins.less');
+
+.caseCenterBy3D {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #f6f8ff;
+  box-shadow: 2px 1px 4px 0px rgba(0, 0, 0, 0.05);
+
+  .content {
+    display: flex;
+    width: 100vw;
+    height: calc(100vh - 54px);
+
+    .tree {
+      width: 250px;
+      padding-top: 25px;
+      padding-bottom: 10px;
+      background: #ffffff;
+      box-shadow: 3px 2px 7px 0px rgba(0, 0, 0, 0.05);
+      // .customScrollBar(1px, #f3f3f3, transparent);
+      .hideScrollBar();
+      :global {
+        .ant-menu-submenu-title,
+        .ant-menu-item {
+          width: 250px;
+          height: 54px;
+          margin: 0;
+          margin-bottom: 6px;
+          color: #121212;
+          font-weight: 600;
+          font-size: 14px;
+
+          font-family: PingFangSC, PingFang SC;
+          background: #efefef;
+          border: none;
+          border-radius: 0;
+
+          .ant-menu-item-icon {
+            color: #737373;
+            font-weight: 400;
+          }
+        }
+
+        .ant-menu-submenu .ant-menu-item,
+        .ant-menu-sub.ant-menu-inline {
+          font-weight: 400;
+          background: #ffffff;
+        }
+
+        .ant-menu-item-selected {
+          background: #dee8fb !important;
+          border-right: 4px solid #608add;
+          border-radius: 0;
+        }
+
+        .ant-menu .ant-menu-item-selected,
+        .ant-menu-submenu-selected > .ant-menu-submenu-title,
+        .ant-menu .ant-menu-submenu-selected > .ant-menu-submenu-title {
+          color: #121212;
+
+          .ant-menu-item-icon {
+            color: #356ad8;
+            font-weight: 400;
+          }
+        }
+      }
+    }
+    .main {
+      width: calc(100vw - 250px);
+      height: 100%;
+      .home {
+        width: 100%;
+        height: 100%;
+        padding: 30px 48px;
+        .customScrollBar(4px, #dfdbdb, transparent);
+        .banner {
+          display: flex;
+          align-items: center;
+          width: 100%;
+          height: 145px;
+          padding-left: 100px;
+
+          background: url('~@/assets/img/caseCenterBy3D/banner_bg.png');
+          background-repeat: no-repeat;
+          background-position: center;
+          background-size: cover;
+
+          p {
+            color: #ffffff;
+            font-weight: 400;
+            font-size: 16px;
+            font-family: PingFangSC, PingFang SC;
+            font-style: normal;
+            line-height: 33px;
+            text-align: left;
+          }
+        }
+
+        .title {
+          position: relative;
+          width: 100%;
+          margin-top: 30px;
+          margin-bottom: 40px;
+          color: #121212;
+          font-weight: 600;
+          font-size: 16px;
+
+          font-family: PingFangSC, PingFang SC;
+          font-style: normal;
+          line-height: 42px;
+          text-align: left;
+
+          &::after {
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            display: inline-block;
+            width: 84px;
+            height: 7px;
+            background: linear-gradient(270deg, #2e78fe 0%, #33bcfb 100%);
+            content: '';
+          }
+        }
+
+        .header {
+          display: flex;
+          align-items: center;
+          justify-content: space-around;
+          width: 100%;
+
+          .back {
+            min-width: 140px;
+            height: 34px;
+            color: #2f88fd;
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 34px;
+
+            text-align: center;
+
+            background: #f0f6ff;
+            border: 1px solid #97c4fe;
+            border-radius: 6px;
+            cursor: pointer;
+          }
+        }
+
+        .list {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: flex-start; /* 向上对齐 */
+          width: 100%;
+          margin: auto;
+
+          .card {
+            position: relative;
+            display: inline-block;
+            width: calc((100% - 54px) / 4);
+
+            margin-right: 18px;
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            background: #ffffff;
+            box-shadow: 3px 3px 10px 0px rgba(0, 0, 0, 0.03);
+
+            &:nth-of-type(4n) {
+              margin-right: 0px;
+            }
+
+            img {
+              width: 100%;
+              height: calc(100% * 0.6);
+              aspect-ratio: 5 / 3;
+            }
+
+            .subTitle {
+              display: -webkit-box;
+              margin: 10px 0 6px 0;
+              padding: 0 24px;
+              overflow: hidden;
+              color: #1a1a1a;
+              font-weight: 600;
+              font-size: 16px;
+              font-family: PingFangSC, PingFang SC;
+              white-space: normal;
+              text-overflow: ellipsis;
+              word-break: break-all; /* 强制单词换行 */
+              overflow-wrap: break-word; /* 允许长单词换行 */
+              -webkit-box-orient: vertical;
+              -webkit-line-clamp: 1; /* 显示的行数 */
+              line-clamp: 1; /* 显示的行数 */
+            }
+
+            .introduction {
+              display: -webkit-box;
+
+              height: 32px;
+              padding: 0 24px;
+              overflow: hidden;
+              color: #434343;
+              font-weight: 400;
+              font-size: 12px;
+              font-family: PingFangSC, PingFang SC;
+              line-height: 17px;
+              white-space: normal;
+              text-align: left;
+              text-overflow: ellipsis;
+              word-break: break-all; /* 强制单词换行 */
+              overflow-wrap: break-word; /* 允许长单词换行 */
+              -webkit-box-orient: vertical;
+              -webkit-line-clamp: 2; /* 显示的行数 */
+              line-clamp: 2; /* 显示的行数 */
+            }
+
+            .gotoDetail {
+              position: absolute;
+              bottom: 0;
+              left: 0;
+
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              width: 100%;
+              height: 100%;
+              text-align: center;
+              background-color: rgba(30, 30, 30, 0.68);
+
+              opacity: 0;
+              backdrop-filter: blur(3px);
+              transition: all 168ms linear;
+              p {
+                display: block;
+                width: 130px;
+                height: 40px;
+                color: #ffffff;
+                font-weight: 500;
+                font-size: 14px;
+
+                font-family: PingFangSC, PingFang SC;
+                line-height: 40px;
+                text-align: center;
+                background: linear-gradient(270deg, #2e7bfe 0%, #33bbfb 100%);
+                border-radius: 6px;
+                cursor: pointer;
+              }
+            }
+
+            &:hover {
+              .gotoDetail {
+                opacity: 1;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+html[theme='dark'] {
+  .caseCenterBy3D {
+    background: #0d2464;
+
+    .content {
+      .tree {
+        background: #00124a;
+        box-shadow: 3px 2 7px 0px rgba(0, 0, 0, 0.05);
+        :global {
+          .ant-menu-submenu-title,
+          .ant-menu-item {
+            color: #c3c9db;
+
+            background: #122b73;
+
+            .ant-menu-item-icon {
+              color: #6a81c7;
+            }
+          }
+
+          .ant-menu-submenu .ant-menu-item,
+          .ant-menu-sub.ant-menu-inline {
+            background: #00124a;
+          }
+
+          .ant-menu-item-selected {
+            background: linear-gradient(90deg, #2e7cfe 0%, #021d51 100%) !important;
+            border-right: 4px solid #2e7cfe;
+          }
+
+          .ant-menu .ant-menu-item-selected,
+          .ant-menu-submenu-selected > .ant-menu-submenu-title,
+          .ant-menu .ant-menu-submenu-selected > .ant-menu-submenu-title {
+            color: #ffffff;
+
+            .ant-menu-item-icon {
+              color: #ffffff;
+            }
+          }
+        }
+      }
+      .main {
+        .home {
+          .customScrollBar(4px, #020e2c, transparent);
+
+          .title {
+            color: #ffffff;
+          }
+
+          .header {
+            .back {
+              color: #ffffff;
+
+              background: linear-gradient(90deg, #33c1fb 0%, #2e78fe 100%);
+              border: none;
+
+              :global {
+                .iconfont {
+                  color: #ffffff !important;
+                }
+              }
+            }
+          }
+
+          .list {
+            .card {
+              background: #1a3684;
+
+              .subTitle {
+                color: #ffffff;
+              }
+
+              .introduction {
+                color: #b6bfd8;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

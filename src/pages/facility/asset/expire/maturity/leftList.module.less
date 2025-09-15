@@ -1,0 +1,59 @@
+@import url('~@/style/mixins.less');
+
+.left-list {
+  width: 230px;
+  height: calc(100vh - 210px);
+  overflow: hidden;
+  background: var(--color-drawer-card);
+  border-radius: 6px;
+  .all {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+    margin-right: 15px;
+    margin-left: 15px;
+    color: var(--color-h3);
+    font-weight: 600;
+    font-size: 16px;
+    font-family: PingFangSC-Semibold, PingFang SC;
+    line-height: 60px;
+    border-bottom: 1px solid var(--color-hr-border);
+  }
+  .list {
+    height: calc(100% - 60px);
+    padding: 12px 13px 12px 15px;
+    // .customScrollBar(4px, #c3cbda, #F6F7FB);
+    &-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 36px;
+      margin-top: 2px;
+      padding-right: 10px;
+      padding-left: 10px;
+      color: var(--color-theme-font);
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      line-height: 36px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 300ms;
+      &.active,
+      &:hover {
+        color: #fff;
+        background: #4283f1;
+      }
+      :global {
+        .iconfont {
+          margin-left: 10px;
+        }
+      }
+      .name {
+        width: calc(100% - 68px);
+        .lineEllipsis();
+      }
+    }
+  }
+}

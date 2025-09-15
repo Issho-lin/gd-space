@@ -1,0 +1,33 @@
+.status {
+  display: flex;
+  align-items: center;
+  color: #101010;
+  &::before {
+    width: 8px;
+    height: 8px;
+    margin-right: 8px;
+    border-radius: 50%;
+    content: '';
+  }
+  &.green {
+    &::before {
+      background-color: #74e0a3;
+    }
+  }
+  &.yellow {
+    &::before {
+      background-color: #ffa944;
+    }
+  }
+  &.red {
+    &::before {
+      background-color: #ee765d;
+    }
+  }
+  &.grey {
+    color: #9a9a9a;
+    &::before {
+      background-color: #d7d7d7;
+    }
+  }
+}

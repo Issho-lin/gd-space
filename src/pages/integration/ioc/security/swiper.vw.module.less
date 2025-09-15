@@ -1,0 +1,43 @@
+/*
+ * @Author: linqibin
+ * @Date: 2023-02-28 17:51:41
+ * @LastEditors: linqibin
+ * @LastEditTime: 2023-03-16 16:08:13
+ * @Description: 
+ * 
+ * Copyright (c) 2023 by 智慧空间研究院/金地空间科技, All Rights Reserved. 
+ */
+
+.swiper {
+  margin-top: 26px;
+  padding-left: 20px;
+  :global {
+    .slick-dots-bottom {
+      bottom: -18px;
+      li {
+        width: 9px;
+        height: 5px;
+        border-radius: 3px;
+        button {
+          height: 100%;
+          background: #26366a;
+          border-radius: 3px;
+        }
+        &.slick-active {
+          button {
+            background: #6084eb;
+          }
+        }
+      }
+    }
+    .ant-col-12 {
+      &:nth-of-type(-n + 2) {
+        margin-bottom: 12px;
+      }
+    }
+  }
+}
+
+.swiper-empty {
+  height: calc(100% - 50px);
+}

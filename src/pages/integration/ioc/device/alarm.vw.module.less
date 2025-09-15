@@ -1,0 +1,75 @@
+.realtime-alarm {
+  height: 80%;
+  margin-top: 4px;
+  padding-right: 20px;
+  padding-left: 20px;
+  .header {
+    display: flex;
+    align-items: center;
+    padding-right: 24px;
+    padding-left: 14px;
+    > span {
+      height: 27px;
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 14px;
+      font-family: PingFangSC-Semibold, PingFang SC;
+      line-height: 27px;
+      &:first-of-type,
+      &:nth-of-type(2) {
+        flex: 1;
+      }
+      &:last-of-type {
+        width: 100px;
+      }
+    }
+  }
+  .content {
+    height: 120px;
+    overflow: hidden;
+  }
+  .list {
+    animation: autoScroll 10s linear infinite;
+    > li {
+      display: flex;
+      align-items: center;
+      height: 27px;
+      margin-bottom: 3px;
+      padding-right: 24px;
+      padding-left: 14px;
+      color: #ffffff;
+      font-weight: 400;
+      font-size: 12px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      background: rgba(47, 78, 140, 0.23);
+      > span {
+        &:first-of-type,
+        &:nth-of-type(2) {
+          flex: 1;
+        }
+        &:last-of-type {
+          width: 100px;
+        }
+      }
+      .status {
+        padding: 0 13px;
+        color: #e44e2c;
+        font-weight: 400;
+        font-size: 12px;
+        font-family: PingFangSC-Regular, PingFang SC;
+        text-align: center;
+        border: 1px solid #e44e2c;
+        border-radius: 11px;
+      }
+    }
+  }
+}
+
+@keyframes autoScroll {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-50%);
+  }
+}

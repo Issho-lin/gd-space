@@ -1,0 +1,85 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-07-19 11:52:23
+ * @LastEditors: liuyue
+ * @LastEditTime: 2022-07-29 09:27:59
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+
+.item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+  padding: 10px 0;
+
+  &.completed {
+    margin-bottom: 10px;
+  }
+  &.error {
+    .name,
+    .load,
+    .status {
+      color: red;
+    }
+  }
+}
+
+.fileInfo {
+  display: flex;
+  align-items: center;
+
+  .fileIcon {
+    width: 24px;
+    height: 29px;
+    margin-right: 12px;
+
+    background-repeat: no-repeat;
+    background-size: contain;
+  }
+
+  .name {
+    max-width: 280px;
+    overflow: hidden;
+    color: #333333;
+    font-weight: 600;
+    font-size: 14px;
+    font-family: PingFangSC-Semibold, PingFang SC;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    word-break: break-all;
+  }
+
+  .load {
+    color: #999999;
+    font-weight: 400;
+    font-size: 12px;
+    font-family: PingFangSC-Regular, PingFang SC;
+  }
+}
+
+.status {
+  padding-right: 23px;
+  color: #999999;
+  font-weight: 400;
+  font-size: 12px;
+  font-family: PingFangSC-Regular, PingFang SC;
+
+  .completed {
+    width: 18px;
+    height: 18px;
+    background-image: url('~@/assets/img/uploadPanel/completed.png');
+
+    background-repeat: no-repeat;
+    background-size: contain;
+  }
+}
+
+.progress {
+  position: absolute;
+  bottom: -8px;
+  width: calc(100%);
+}

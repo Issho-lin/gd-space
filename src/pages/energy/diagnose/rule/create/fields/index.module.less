@@ -1,0 +1,37 @@
+.fields {
+  max-width: 1420px;
+  margin: auto;
+  margin-top: 20px;
+  border: 1px solid var(--color-box-border);
+  border-radius: 4px;
+  &-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 46px;
+    padding: 0 18px 0 26px;
+    color: var(--color-h3);
+    font-weight: 500;
+    font-size: 14px;
+    font-family: PingFangSC-Medium, PingFang SC;
+    background: var(--color-box-header);
+    border-radius: 4px 4px 0px 0px;
+  }
+  &-content {
+    width: 100%;
+    padding-top: 30px;
+    padding-right: 20px;
+    padding-bottom: 30px;
+    padding-left: 10px;
+  }
+  :global {
+    .ant-col-27 {
+      flex: 0 0 11.111111111%;
+      max-width: 11.111111111%;
+    }
+    .ant-col-213 {
+      flex: 0 0 88.888888889%;
+      max-width: 88.888888889%;
+    }
+  }
+}

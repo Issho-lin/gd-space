@@ -1,0 +1,40 @@
+@import url(~@/style/mixins.less);
+
+.list {
+  &_item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 36px;
+    margin-bottom: 4px;
+    padding-right: 5px;
+    padding-left: 10px;
+    white-space: nowrap;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 300ms;
+    .lineEllipsis();
+
+    &:hover {
+      background: #faf2f0;
+      > div {
+        //   opacity: 1;
+        //   pointer-events: unset;
+        display: block;
+      }
+    }
+    &.active {
+      color: #ea5532;
+    }
+  }
+}
+
+html[theme='dark'] {
+  .list {
+    &_item {
+      &:hover {
+        background: #1f2f60;
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+.upload-button,
+.upload-button:focus {
+  width: 100px;
+  height: 32px;
+  background: #fef2f0;
+  border: 1px dashed var(--color-primary);
+  border-radius: 6px;
+  > span {
+    margin-left: 0 !important;
+    color: var(--color-primary);
+  }
+}
+
+:global {
+  .file-uploader {
+    .ant-upload-list {
+      min-width: 300px;
+    }
+  }
+}
+
+html[theme='dark'] {
+  .upload-button,
+  .upload-button:focus {
+    background: transparent;
+  }
+}

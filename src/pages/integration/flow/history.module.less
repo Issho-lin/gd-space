@@ -1,0 +1,45 @@
+/*
+ * @Author: linqibin
+ * @Date: 2023-01-09 09:39:29
+ * @LastEditors: linqibin
+ * @LastEditTime: 2023-02-13 09:31:28
+ * @Description: 
+ * 
+ * Copyright (c) 2023 by 智慧空间研究院/金地空间科技, All Rights Reserved. 
+ */
+.tool {
+  position: absolute;
+  top: 22px;
+  left: 150px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  //   transform: translateY(-100%);
+  .export {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 22px;
+    margin-left: 8px;
+    color: #ffffff;
+    font-size: 12px;
+    background: #9ec3e8;
+    border-radius: 4px;
+  }
+  :global {
+    .ant-picker {
+      height: 22px;
+      .ant-picker-input > input,
+      .ant-picker-input > input::placeholder {
+        font-size: 12px;
+      }
+    }
+  }
+
+  @media screen and (max-width: 1280px) {
+    top: 60px;
+    right: 23px;
+    left: unset;
+  }
+}

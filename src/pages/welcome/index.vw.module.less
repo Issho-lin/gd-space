@@ -1,0 +1,135 @@
+@import url('~@/style/mixins.less');
+
+.main {
+  height: 100vh;
+  .hideScrollBar();
+}
+.welcome {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100vw;
+  height: 100vh;
+  min-height: 937px;
+  padding: 0 0 62px;
+  overflow: hidden;
+  background-image: url('~@/assets/img/welcome/bg.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  .logo {
+    // width: 301px;
+    height: 39px;
+    margin-top: 50px;
+    margin-left: 55px;
+    &.image {
+      background-image: url('~@/assets/img/login/new/logo.png');
+      background-repeat: no-repeat;
+      background-size: contain;
+    }
+  }
+  .title {
+    height: 67px;
+    // margin: 112px auto 19px;
+    margin: 82px auto 19px;
+    color: #151515;
+    font-weight: 600;
+    font-size: 48px;
+    font-family: PingFangSC, PingFang SC;
+    font-style: normal;
+    line-height: 67px;
+    letter-spacing: 11px;
+    text-align: center;
+    text-shadow: 6px 2px 14px rgba(255, 255, 255, 0.81);
+  }
+  .tips {
+    height: 46px;
+    color: rgba(21, 21, 21, 1);
+    // color: #f46143;
+    font-weight: 500;
+    font-size: 33px;
+    font-family: PingFangSC, PingFang SC;
+    font-style: normal;
+    line-height: 46px;
+    text-align: left;
+    text-align: center;
+    .username {
+      color: #f46143;
+    }
+  }
+  .button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 232px;
+    height: 54px;
+    margin: 38px auto 0;
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 20px;
+    font-family: PingFangSC, PingFang SC;
+    font-style: normal;
+    line-height: 28px;
+    text-align: center;
+    background: #f46143;
+    border-radius: 8px;
+    cursor: pointer;
+    &_text {
+      margin-right: 8px;
+      font-size: 20px;
+    }
+    &_arrow {
+      width: 33px;
+      height: 20px;
+    }
+  }
+  .list {
+    display: flex;
+    justify-content: center;
+    &_item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 296px;
+      height: 416px;
+      margin: 0 15px;
+      padding: 57px 39px 0;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid #ffffff;
+      border-radius: 23px;
+      box-shadow: inset 2px 2px 39px 3px rgba(255, 255, 255, 0.54);
+      &_icon {
+        width: 96px;
+        height: 96px;
+      }
+      &_title {
+        height: 27px;
+        margin: 25px 0 22px;
+        color: #000000;
+        font-weight: 600;
+        font-size: 22px;
+        font-family: PingFangSC, PingFang SC;
+        font-style: normal;
+        line-height: 27px;
+        text-align: center;
+      }
+      &_desc {
+        height: 112px;
+        color: #000000;
+        font-weight: 400;
+        font-size: 16px;
+        font-family: PingFangSC, PingFang SC;
+        font-style: normal;
+        line-height: 28px;
+        text-align: center;
+      }
+    }
+  }
+}
+
+@media screen and (min-height: 1000px) {
+  .welcome {
+    .title {
+      margin-top: 112px;
+    }
+  }
+}

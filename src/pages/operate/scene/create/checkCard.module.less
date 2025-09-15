@@ -1,0 +1,76 @@
+/*
+ * @Author: linqibin
+ * @Date: 2023-04-17 15:23:13
+ * @LastEditors: linqibin
+ * @LastEditTime: 2024-03-01 17:50:29
+ * @Description: 
+ * 
+ * Copyright (c) 2023 by 智慧空间研究院/金地空间科技, All Rights Reserved. 
+ */
+ html[theme=light] {
+  .check-card {
+    --color-item-bg: #f3f8ff;
+    --color-item-border: #f3f8ff;
+    --color-item-text: #6b9df1;
+  }
+ }
+
+ html[theme=dark] {
+  .check-card {
+    --color-item-bg: transparent;
+    --color-item-border: #6b9df1;
+    --color-item-text: #6b9df1;
+  }
+ }
+
+.check-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  min-height: 32px;
+  margin-bottom: 7px;
+  padding: 0 12px;
+  overflow: hidden;
+  color: var(--color-item-text);
+  font-weight: 400;
+
+  font-size: 12px;
+  font-family: PingFangSC-Regular, PingFang SC;
+
+  white-space: nowrap;
+  background: var(--color-item-bg);
+  border: 1px solid var(--color-item-border);
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  &.active {
+    border: 1px solid #6b9df1;
+    color: #6b9df1;
+  
+    &::after {
+      position: absolute;
+      right: -16px;
+      bottom: -2px;
+      z-index: 1;
+      display: block;
+      width: 36px;
+      height: 14px;
+      background: #6b9df1;
+      transform: rotate(135deg);
+      content: '';
+    }
+  
+    .icon {
+      position: absolute;
+      right: -1px;
+      bottom: -5px;
+      z-index: 2;
+      transform: scale(0.7);
+    }
+  }
+}
+
+

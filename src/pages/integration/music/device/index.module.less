@@ -1,0 +1,42 @@
+:global {
+  .action-switch {
+    &.ant-switch-checked {
+      background-color: #74e0a3;
+
+      &:focus {
+        box-shadow: 0 0 0 2px rgba(116, 224, 163, 0.2);
+      }
+    }
+  }
+}
+
+.select_trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100px;
+  height: 32px;
+  padding: 0 10px;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.table_check_box_container {
+  position: relative;
+}
+.check_all_with_table {
+  position: absolute;
+  top: 12px;
+  left: 9px;
+  z-index: 99;
+}
+
+.selected_count {
+  transform: translateY(-42px);
+  pointer-events: none;
+  &_num {
+    color: #ea5532;
+    font-weight: 600;
+  }
+}

@@ -1,0 +1,33 @@
+@import url('@/style/mixins.less');
+
+.ellipsis {
+  .lineEllipsis();
+}
+
+:global(.ant-modal-body .ant-form-item) {
+  &.form-text-item {
+    height: 20px;
+    margin-bottom: 20px !important;
+    label,
+    div {
+      height: 20px !important;
+      line-height: 20px;
+    }
+    :global {
+      .ant-form-item-control-input {
+        min-height: unset !important;
+      }
+    }
+  }
+}
+:global {
+  .input_text,
+  .select_text .ant-select-selection-item,
+  .select_text .ant-picker-input > input {
+    color: var(--color-theme-font) !important;
+  }
+  .select_text .ant-select-arrow,
+  .select_text .ant-picker-suffix {
+    display: none;
+  }
+}

@@ -1,0 +1,78 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-04-13 16:03:50
+ * @LastEditors: linqibin
+ * @LastEditTime: 2025-04-01 15:48:26
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+.prism-player .prism-loading {
+  background-image: url('~@/assets/img/gif/loading.gif');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: contain;
+}
+.prism-player .prism-loading .circle {
+  display: none;
+}
+.prism-player .prism-big-play-btn {
+  display: none !important;
+}
+.prism-button.prism-button-refresh,
+.prism-button.prism-button-orange {
+  display: none !important;
+}
+.prism-player .prism-ErrorMessage .prism-error-operation {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.prism-detect-info.prism-center {
+  display: none !important;
+}
+/* .prism-player .prism-ErrorMessage {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+} */
+
+/* video.js */
+div[data-vjs-player] > video {
+  width: 100%;
+}
+
+.vjs-loading-spinner {
+  background-image: url('~@/assets/img/gif/loading.gif');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: contain;
+  border: none;
+}
+.vjs-loading-spinner::before,
+.vjs-loading-spinner::after {
+  display: none;
+}
+.video-js .vjs-modal-dialog::before {
+  display: none;
+}
+
+/* .vjs-modal-dialog .vjs-modal-dialog-content {
+  padding-top: 50px;
+} */
+.easyplayer-controls,
+.easyplayer-contextmenu-btn {
+  display: none !important;
+}
+.easyplayer-container {
+  background-color: #000000;
+}
+.easyplayer-container .easyplayer-loading-logo .easyplayer-loading-img {
+  width: 50px !important;
+  height: 50px !important;
+  background: url('~@/assets/img/gif/loading.gif') !important;
+  background-repeat: no-repeat !important;
+  background-position: center center !important;
+  background-size: contain !important;
+}

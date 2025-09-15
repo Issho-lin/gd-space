@@ -1,0 +1,17 @@
+{
+  "quota": {
+    "plan": {
+      "plan_name_tips": "",
+      "energy_type_tips": "",
+      "energy_type": "",
+      "plan_name": "",
+      "allot_quota": "",
+      "start_date": "",
+      "end_date": "",
+      "quota_consume": "",
+      "plan_status": "",
+      "approval_status": "",
+      "create_time": ""
+    }
+  }
+}

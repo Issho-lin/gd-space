@@ -1,0 +1,185 @@
+/*
+ * @Author: linqibin
+ * @Date: 2022-01-05 12:13:48
+ * @LastEditors: liuyue
+ * @LastEditTime: 2024-03-04 11:53:35
+ * @Description: 
+ * 
+ * Copyright (c) 2022 by 研发中心/金地楼宇, All Rights Reserved. 
+ */
+@import url('~@/style/mixins.less');
+
+.card {
+  height: 160px;
+  padding-top: 12px;
+  padding-left: 24px;
+  background: #ffffff;
+  border-radius: 4px;
+
+  .title {
+    display: flex;
+    align-items: center;
+    color: #3b3939;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22px;
+
+    .icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 23px;
+      height: 23px;
+      margin-right: 6px;
+      background: #ffe9e5;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+  }
+
+  .info {
+    display: flex;
+    margin-top: 30px;
+
+    .img {
+      width: 66px;
+      height: 66px;
+      margin-right: 20px;
+      background: #ffffff;
+      border: 1px solid #e5e5e5;
+      border-radius: 9px;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 9px;
+      }
+    }
+
+    .form {
+      flex: 1;
+
+      :global {
+        .ant-form-item {
+          margin-bottom: 4px;
+        }
+      }
+
+      .confirm-icon {
+        color: #52c41a;
+        cursor: pointer;
+      }
+
+      .confirm-icon,
+      .editor-icon {
+        margin-left: 20px;
+      }
+    }
+
+    .button {
+      padding-top: 5px;
+      padding-right: 24px;
+    }
+  }
+}
+
+.modal {
+  padding: 16px 8px 84px;
+
+  .release-info {
+    margin-bottom: 10px;
+    color: #3b3939;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+
+    .name {
+      font-weight: 600;
+      font-family: PingFangSC-Semibold, PingFang SC;
+    }
+  }
+
+  .interpret {
+    margin-bottom: 52px;
+    color: #757171;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .confirm-info {
+    .desc {
+      margin-bottom: 18px;
+      color: #3b3939;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+    }
+
+    .list {
+      height: 126px;
+      padding: 23px;
+      border: 1px solid #d9d9d9;
+
+      .item {
+        display: flex;
+        margin-bottom: 16px;
+        color: #3b3939;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 20px;
+
+        &::before {
+          width: 6px;
+          height: 6px;
+          margin-top: 7px;
+          margin-right: 12px;
+          background: #ef7258;
+          border-radius: 6px;
+          content: '';
+        }
+      }
+    }
+  }
+}
+
+:global {
+  #productKey {
+    .lineEllipsis();
+  }
+}
+
+html[theme='dark'] {
+  .card {
+    background-color: var(--color-main-bg);
+
+    .title {
+      color: var(--color-h3) !important;
+    }
+  }
+
+  .modal {
+    .release-info {
+      color: var(--color-h3) !important;
+    }
+
+    .interpret {
+      color: var(--color-label) !important;
+    }
+
+    .confirm-info {
+      .desc {
+        color: var(--color-label) !important;
+      }
+
+      .list {
+        border: 1px solid #2866c5;
+
+        .item {
+          color: var(--color-label) !important;
+        }
+      }
+    }
+  }
+}
